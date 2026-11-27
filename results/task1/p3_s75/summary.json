@@ -1,0 +1,210 @@
+{
+  "condition": "p3_s75",
+  "spec": {
+    "kind": "prune",
+    "method": "wanda",
+    "sparsity": 0.75,
+    "nonuniform": true
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "storage": {
+    "accounting": {
+      "unique_parameters": 1543714304,
+      "eligible_weights": 1310195712,
+      "other_parameters": 233518592,
+      "tied_embeddings": true,
+      "fp16_total_bytes": 3087428608,
+      "fp16_other_bytes": 467037184,
+      "fp16_eligible_bytes": 2620391424
+    },
+    "dense_fp16_model_bytes": 3087428608,
+    "eligible_zeros": 982646784,
+    "eligible_sparsity": 0.75,
+    "nonzero_fraction": 0.25,
+    "sparse16_eligible_bytes": 818872320,
+    "sparse16_model_bytes": 1285909504,
+    "nominal_bits_per_eligible_weight": 16.0,
+    "dense_fp16_eligible_bytes": 2620391424
+  },
+  "compression_seconds": 100.4103057384491,
+  "calibration": {
+    "set": "c4calib",
+    "sequences": 128,
+    "tokens_per_sequence": 512
+  },
+  "quality": {
+    "wikitext2": {
+      "scored_tokens": 50000,
+      "mean_nll": 5.537303091583252,
+      "ppl": 253.99208156286866,
+      "windows": 437
+    },
+    "c4val": {
+      "scored_tokens": 50000,
+      "mean_nll": 5.281845297241211,
+      "ppl": 196.73257067846632,
+      "windows": 177
+    },
+    "hellaswag": {
+      "n": 512,
+      "acc": 0.28515625,
+      "acc_norm": 0.33984375,
+      "subset": "first512",
+      "format": "lm-eval-harness hellaswag v1.0: query = preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize()); continuation = ' ' + preprocess(ending); acc_norm divides the summed continuation log-likelihood by len(preprocess(ending)) in characters"
+    }
+  },
+  "resources": {
+    "prefill_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        103.79462600008083,
+        104.45523499993215,
+        101.73142700000426,
+        102.51487899995482,
+        99.70577800004321
+      ],
+      "median_ms": 102.51487899995482,
+      "mean_ms": 102.44038900000305,
+      "std_ms": 1.6661233720494038,
+      "peak_allocated_mb": 3103.40576171875,
+      "peak_reserved_mb": 3146.0
+    },
+    "prefill_2048": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        439.0853310001148,
+        438.672767999833,
+        440.7632190000186,
+        435.91787800005477,
+        435.197080999842
+      ],
+      "median_ms": 438.672767999833,
+      "mean_ms": 437.92725539997264,
+      "std_ms": 2.0703172444536206,
+      "peak_allocated_mb": 3553.04248046875,
+      "peak_reserved_mb": 3592.0
+    },
+    "decode_64_after_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "times_ms": [
+        2231.017285000007,
+        2345.6438229998184,
+        2239.2103519998727,
+        2223.141591000058,
+        2229.121209999903
+      ],
+      "median_ms": 2231.017285000007,
+      "ms_per_token": 34.85964507812511,
+      "peak_allocated_mb": 3126.017578125,
+      "peak_reserved_mb": 3166.0
+    },
+    "execution": "dense FP16 PyTorch/SDPA kernels; zeros and fake-quantized weights are not exploited"
+  },
+  "calib_rel_output_error_mean": 0.11379702843282294,
+  "provenance": {
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.1",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.10.1",
+      "peft": "0.17.1",
+      "datasets": "3.6.0",
+      "numpy": "2.1.3"
+    },
+    "python": "3.13.16",
+    "gpu": {
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "total_memory_gb": 14.56,
+      "count": 1,
+      "cuda": "13.0",
+      "cudnn": 92700
+    },
+    "revisions": {
+      "repos": {
+        "c4": "allenai/c4",
+        "wikitext": "Salesforce/wikitext",
+        "hellaswag": "Rowan/hellaswag",
+        "gsm8k": "openai/gsm8k",
+        "model_base": "Qwen/Qwen2.5-1.5B",
+        "model_target": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_draft": "Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "revisions": {
+        "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+        "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+        "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+        "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+        "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+      }
+    },
+    "git_commit": null,
+    "source_sha256": "47f97080d472bc7038e5c218d3dbbc8661f1c93d284ec1d8d5f0c0a73a116b59",
+    "seed": 6304,
+    "time": "2026-11-27T22:23:16+0000"
+  },
+  "allocation": {
+    "target": 0.75,
+    "M": 5,
+    "lambda": 0.15,
+    "block_sparsity": [
+      0.5334489077149456,
+      0.6627991855796265,
+      0.6277368003615023,
+      0.6987835871854384,
+      0.7679760720622919,
+      0.7488189919460353,
+      0.8114182058767638,
+      0.8334489077149456,
+      0.8228448983198475,
+      0.8294676035779023,
+      0.8080253342342456,
+      0.7813427125385906,
+      0.7727827907275862,
+      0.8060757887047982,
+      0.760675198466243,
+      0.7651236603592573,
+      0.7355311016876582,
+      0.7356277035470948,
+      0.7400652096668046,
+      0.7174001924360898,
+      0.7411817731243153,
+      0.7467666800689023,
+      0.7429991179941475,
+      0.756782943571072,
+      0.7947401903822555,
+      0.7882908072490118,
+      0.7715264889190179,
+      0.6983191459836109
+    ],
+    "dev": {
+      "scored_tokens": 16352,
+      "mean_nll": 5.199833282052654,
+      "ppl": 181.24202305815453,
+      "windows": 32
+    },
+    "selection": "min C4-development NLL over the (M, lambda) grid",
+    "uniform_wanda_dev": {
+      "scored_tokens": 16352,
+      "mean_nll": 7.287948936865521,
+      "ppl": 1462.5677997947942,
+      "windows": 32
+    },
+    "unit": "transformer block (all 7 projections share s_l)",
+    "bounds": [
+      0.1,
+      0.85
+    ]
+  }
+}

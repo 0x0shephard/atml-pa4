@@ -1,0 +1,2634 @@
+[
+  {
+    "block": 0,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.4269033929158468e-06,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.829118188354187e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.895154026802629e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.9579843612737022e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.2652873010665644e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.0391622203751467e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.88728806481231e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 1,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5819134205230512e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.4321124581329059e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.8186645067762583e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.584340447559953e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.173017482069554e-06,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.8402988138841465e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.550797530100681e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 2,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.2608677682001144e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.926050208567176e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.22796729253605e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.2900112273637205e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.780625997431343e-06,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 9.309540473623201e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.244683309982065e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 3,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.187988138757646e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.685673851170577e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.7951452617999166e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.215630567865446e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.910836989642121e-06,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 9.238499478669837e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.09689052705653e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 4,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.5953413569368422e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.159906580345705e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.977430191705935e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.403727896511555e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.894887064845534e-06,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.950540409889072e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.150944369030185e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 5,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.4754974219831638e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.5453187845414504e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.94265472702682e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.0951326556969434e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.691525075235404e-06,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 7.614048081450164e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.111437374376692e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 6,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.23848892346723e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.3956425138749182e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 8.222352334996685e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.6482531868387014e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.2362019333522767e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.924165114061907e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.401985304662958e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 7,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.5837565772235394e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.813155904528685e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.8131183322984725e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.0026632632361725e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.4724349966854788e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.789206286659464e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.469673902145587e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 8,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.1739702535560355e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.9931434508180246e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.238658195594326e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.420870391186327e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.3114359717292245e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.8351354053011164e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.2339936296921223e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 9,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.523680061334744e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.0993267753510736e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.694168092100881e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.326972339185886e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.4827259292360395e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.531810191110708e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.304459823993966e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 10,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.8920243494212627e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6956450053839944e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.8033973143901676e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.509426409844309e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.3949610547570046e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.5197681174613535e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.370213744346984e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 11,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.2778189051896334e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.80840306711616e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.037793380324729e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.558585351333022e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.1249934686929919e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.5934375521028414e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.336389272590168e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 12,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.4406348277116194e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.4128894438035786e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.7435092963278294e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.335445166565478e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.3904159459343646e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.5588687498820946e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.64838087989483e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 13,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.0815750506008044e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6882468116818927e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.844956154352985e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.6904348235111684e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5043340681586415e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.347100548329763e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.511120303301141e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 14,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.9997048588702455e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.262655289086979e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.4199950682232156e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.0367241530912e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5188246834441088e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.647377136279829e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.387773176655173e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 15,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.958088306419086e-06,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.8559405361884274e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.6597153161419556e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.346774898702279e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5113086192286573e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.6689154260093346e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.561419725883752e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 16,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.878854477079585e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.9957949916715734e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.060335388407111e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.590095290448517e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6846239304868504e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.1122297008987516e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.7576766771962866e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 17,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.334484790684655e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.9078661352978088e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.2203791710780933e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.346493005868979e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6449765098514035e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.0805494538508356e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.8399812183342874e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 18,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.8036985642975196e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.2310729036689736e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.618710227077827e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.2652474550995976e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.7836871847976e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.7557394282193854e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.0475857531419024e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 19,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.148087464272976e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.1151272449060343e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 7.732532685622573e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.5239925131900236e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6003257769625634e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.7951853048289195e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.945912976632826e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 20,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.121958747622557e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.9834365957649425e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 7.574410847155377e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.633789649233222e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.6876801964826882e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.437316601979546e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.833604569081217e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 21,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.781189636560157e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.2490286937681958e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 8.005160634638742e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.8148111596237868e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5212868675007485e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.242082286509685e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.859843127429485e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 22,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.165751281310804e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.506600685592275e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 8.131656068144366e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.8953134207986295e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.4971480595704634e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.36107293353416e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.5192577342968434e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 23,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.509965169243515e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.868361298169475e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 9.361776028526947e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.500339880702086e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.3960578144178726e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.480677307583392e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.2817166356835514e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 24,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.711633275495842e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.7364292691345327e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.469009531429037e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.310885585960932e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.540213816042524e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 4.21914373873733e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.273895708844066e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 25,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 8.233787229983136e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.7902322472073138e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.6975834518671036e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.7246856916463003e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.8524435290601104e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.9548223867313936e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.4111533750547096e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 26,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 6.0691076214425266e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.190179631928913e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.60532030754257e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.1361327526392415e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.090285488520749e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.598442708607763e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.5765906937303953e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  },
+  {
+    "block": 27,
+    "alpha": {},
+    "search": {},
+    "projections": {
+      "self_attn.q_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 5.714695726055652e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "self_attn.k_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.7309022698318586e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.v_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.5730827221414074e-05,
+        "packed": {
+          "code_bytes": 393216,
+          "meta_bytes": 9216,
+          "total_bytes": 402432,
+          "weights": 393216,
+          "bits": 8
+        }
+      },
+      "self_attn.o_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.2922286007087678e-05,
+        "packed": {
+          "code_bytes": 2359296,
+          "meta_bytes": 55296,
+          "total_bytes": 2414592,
+          "weights": 2359296,
+          "bits": 8
+        }
+      },
+      "mlp.gate_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 1.559170414111577e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.up_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 3.2619573175907135e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      },
+      "mlp.down_proj": {
+        "bits": 8,
+        "calib_rel_output_error": 2.0085732103325427e-05,
+        "packed": {
+          "code_bytes": 13762560,
+          "meta_bytes": 322560,
+          "total_bytes": 14085120,
+          "weights": 13762560,
+          "bits": 8
+        }
+      }
+    },
+    "rescale_check": {
+      "block_output_rel_diff": 0.0,
+      "self_attn.q_proj": 0.0,
+      "self_attn.k_proj": 0.0,
+      "self_attn.v_proj": 0.0,
+      "self_attn.o_proj": 0.0,
+      "mlp.gate_proj": 0.0,
+      "mlp.up_proj": 0.0,
+      "mlp.down_proj": 0.0
+    }
+  }
+]

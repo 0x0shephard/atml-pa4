@@ -1,0 +1,156 @@
+{
+  "condition": "q1_b3",
+  "spec": {
+    "kind": "quant",
+    "awq": false,
+    "bits": 3
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "storage": {
+    "accounting": {
+      "unique_parameters": 1543714304,
+      "eligible_weights": 1310195712,
+      "other_parameters": 233518592,
+      "tied_embeddings": true,
+      "fp16_total_bytes": 3087428608,
+      "fp16_other_bytes": 467037184,
+      "fp16_eligible_bytes": 2620391424
+    },
+    "dense_fp16_model_bytes": 3087428608,
+    "packed_code_bytes": 491323392,
+    "packed_meta_bytes": 30707712,
+    "awq_extra_scale_bytes": 0,
+    "packed_eligible_bytes": 522031104,
+    "packed_model_bytes": 989068288,
+    "nominal_bits_per_eligible_weight": 3.0,
+    "effective_bits_per_eligible_weight": 3.1875
+  },
+  "compression_seconds": 103.69767570495605,
+  "calibration": {
+    "set": "c4calib",
+    "sequences": 128,
+    "tokens_per_sequence": 512
+  },
+  "quality": {
+    "wikitext2": {
+      "scored_tokens": 50000,
+      "mean_nll": 3.70222793296814,
+      "ppl": 40.53751870135986,
+      "windows": 437
+    },
+    "c4val": {
+      "scored_tokens": 50000,
+      "mean_nll": 3.420076897583008,
+      "ppl": 30.571765825563727,
+      "windows": 177
+    },
+    "hellaswag": {
+      "n": 2000,
+      "acc": 0.407,
+      "acc_norm": 0.5615,
+      "subset": "full2000",
+      "format": "lm-eval-harness hellaswag v1.0: query = preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize()); continuation = ' ' + preprocess(ending); acc_norm divides the summed continuation log-likelihood by len(preprocess(ending)) in characters"
+    }
+  },
+  "resources": {
+    "prefill_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        98.7519309999243,
+        102.44072600016807,
+        101.43612599995322,
+        100.28576699983205,
+        101.82047499984037
+      ],
+      "median_ms": 101.43612599995322,
+      "mean_ms": 100.9470049999436,
+      "std_ms": 1.3029947949423228,
+      "peak_allocated_mb": 3131.91357421875,
+      "peak_reserved_mb": 3728.0
+    },
+    "prefill_2048": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        426.33310299993354,
+        426.08038499997747,
+        427.47984100014946,
+        424.96808599980795,
+        430.6569220000256
+      ],
+      "median_ms": 426.33310299993354,
+      "mean_ms": 427.1036673999788,
+      "std_ms": 1.9477530188267855,
+      "peak_allocated_mb": 3581.55029296875,
+      "peak_reserved_mb": 4254.0
+    },
+    "decode_64_after_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "times_ms": [
+        2427.1018599999934,
+        2347.000777999938,
+        2356.9445709999854,
+        2349.9789879999753,
+        2422.1946830000434
+      ],
+      "median_ms": 2356.9445709999854,
+      "ms_per_token": 36.82725892187477,
+      "peak_allocated_mb": 3154.525390625,
+      "peak_reserved_mb": 3746.0
+    },
+    "execution": "dense FP16 PyTorch/SDPA kernels; zeros and fake-quantized weights are not exploited"
+  },
+  "calib_rel_output_error_mean": 0.044914882719203145,
+  "provenance": {
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.1",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.10.1",
+      "peft": "0.17.1",
+      "datasets": "3.6.0",
+      "numpy": "2.1.3"
+    },
+    "python": "3.13.16",
+    "gpu": {
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "total_memory_gb": 14.56,
+      "count": 1,
+      "cuda": "13.0",
+      "cudnn": 92700
+    },
+    "revisions": {
+      "repos": {
+        "c4": "allenai/c4",
+        "wikitext": "Salesforce/wikitext",
+        "hellaswag": "Rowan/hellaswag",
+        "gsm8k": "openai/gsm8k",
+        "model_base": "Qwen/Qwen2.5-1.5B",
+        "model_target": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_draft": "Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "revisions": {
+        "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+        "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+        "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+        "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+        "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+      }
+    },
+    "git_commit": null,
+    "source_sha256": "47f97080d472bc7038e5c218d3dbbc8661f1c93d284ec1d8d5f0c0a73a116b59",
+    "seed": 6304,
+    "time": "2026-11-27T22:16:36+0000"
+  }
+}

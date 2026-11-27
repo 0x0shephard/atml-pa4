@@ -1,0 +1,41 @@
+== fp16 {'kind': 'none'}
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817012.075011      98 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+fp16 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.7793540326309203, 'ppl': 16.108611948772488, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.7055316188049314, 'ppl': 14.962268800051831, 'windows': 177}} 0.6945
+== p1_s25 {'kind': 'prune', 'method': 'magnitude', 'sparsity': 0.25, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p1_s25 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 3.060152145805359, 'ppl': 21.330802307249012, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.8895893437194826, 'ppl': 17.985922052930583, 'windows': 177}} 0.587890625
+== p1_s50 {'kind': 'prune', 'method': 'magnitude', 'sparsity': 0.5, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p1_s50 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 4.850404946517944, 'ppl': 127.79212834705375, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 4.629381668701172, 'ppl': 102.45069604933067, 'windows': 177}} 0.3995
+== p1_s75 {'kind': 'prune', 'method': 'magnitude', 'sparsity': 0.75, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p1_s75 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 14.285260977478027, 'ppl': 1599594.9157166327, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 14.013281891479492, 'ppl': 1218683.68984231, 'windows': 177}} 0.27734375
+== p2_s25 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.25, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2_s25 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.80578447177887, 'ppl': 16.540046017376202, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.7333484143829345, 'ppl': 15.384313930590915, 'windows': 177}} 0.595703125
+== p2_s50 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.5, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2_s50 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 3.2350249380874634, 'ppl': 25.407005373070177, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 3.0498061753082277, 'ppl': 21.11125214402137, 'windows': 177}} 0.578
+== p2_s75 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.75, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2_s75 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 7.94131137298584, 'ppl': 2811.044419995899, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 7.480567918395996, 'ppl': 1773.2475499266388, 'windows': 177}} 0.2890625

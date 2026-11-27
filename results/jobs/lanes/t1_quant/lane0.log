@@ -1,0 +1,15 @@
+== q1_b8 {'kind': 'quant', 'awq': False, 'bits': 8}
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817049.806681      97 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+q1_b8 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.7778497704315184, 'ppl': 16.08439858891993, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.7058920933532713, 'ppl': 14.967663289369305, 'windows': 177}} 0.58203125
+== q1_b4 {'kind': 'quant', 'awq': False, 'bits': 4}
+q1_b4 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.9389771714401247, 'ppl': 18.896508535713615, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.817149689102173, 'ppl': 16.729099516985425, 'windows': 177}} 0.6685
+== q1_b3 {'kind': 'quant', 'awq': False, 'bits': 3}
+q1_b3 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 3.70222793296814, 'ppl': 40.53751870135986, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 3.420076897583008, 'ppl': 30.571765825563727, 'windows': 177}} 0.5615
+== q2_b8 {'kind': 'quant', 'awq': True, 'bits': 8}
+q2_b8 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.7800091984558106, 'ppl': 16.119169218811376, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.705826414337158, 'ppl': 14.96668026025349, 'windows': 177}} 0.583984375
+== q2_b4 {'kind': 'quant', 'awq': True, 'bits': 4}
+q2_b4 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 2.877560928153992, 'ppl': 17.770875833579648, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 2.7719680085754392, 'ppl': 15.990071663016513, 'windows': 177}} 0.6765
+== q2_b3 {'kind': 'quant', 'awq': True, 'bits': 3}
+q2_b3 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 3.4201129472732545, 'ppl': 30.5728679481175, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 3.1741062535858156, 'ppl': 23.905444912232966, 'windows': 177}} 0.614

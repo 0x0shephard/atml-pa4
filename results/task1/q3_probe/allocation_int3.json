@@ -1,0 +1,43 @@
+{
+  "block_bits": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "predicted_sum_delta_nll": 0.23984616050048535,
+  "eligible_bytes": 522031104,
+  "counts": {
+    "2": 1,
+    "3": 26,
+    "4": 1,
+    "8": 0
+  },
+  "budget_eligible_bytes": 522031104,
+  "reference": "uniform Q2 INT3",
+  "objective": "min sum of isolated dev-set delta NLL"
+}

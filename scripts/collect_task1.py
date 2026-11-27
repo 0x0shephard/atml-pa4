@@ -29,7 +29,13 @@ def load(root):
     return rows
 
 
-def table(summaries):
+def first512(root, cond):
+    rows = per_example(root, cond, "hellaswag")[:512]
+    return {"hs512_acc": sum(r["acc"] for r in rows) / len(rows),
+            "hs512_acc_norm": sum(r["acc_norm"] for r in rows) / len(rows)}
+
+
+def table(summaries, root):
     out = []
     base = summaries.get("fp16")
     for name, s in summaries.items():
@@ -38,6 +44,8 @@ def table(summaries):
                "wikitext2_nll": q["wikitext2"]["mean_nll"], "c4_nll": q["c4val"]["mean_nll"],
                "hs_subset": q["hellaswag"]["subset"], "hs_acc": q["hellaswag"]["acc"],
                "hs_acc_norm": q["hellaswag"]["acc_norm"],
+               # every condition shares the first 512 examples: the only like-for-like HellaSwag column
+               **first512(root, name),
                "eligible_sparsity": st.get("eligible_sparsity", 0.0),
                "nominal_bits": st.get("nominal_bits_per_eligible_weight", 16.0),
                "effective_bits": st.get("effective_bits_per_eligible_weight"),
@@ -160,7 +168,7 @@ def main():
     ap.add_argument("--root", default=str(ROOT / "results" / "task1"))
     args = ap.parse_args()
     summaries = load(args.root)
-    df = table(summaries)
+    df = table(summaries, args.root)
     OUT.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT / "summary.csv")
     (OUT / "summary.md").write_text(df.round(4).to_markdown())

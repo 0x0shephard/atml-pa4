@@ -1,0 +1,48 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817012.096509     102 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+P3 candidate 0.5 None 0.0 17.086
+P3 candidate 0.5 3 0.05 17.108
+P3 candidate 0.5 3 0.1 17.517
+P3 candidate 0.5 3 0.15 18.218
+P3 candidate 0.5 5 0.05 16.812
+P3 candidate 0.5 5 0.1 16.849
+P3 candidate 0.5 5 0.15 17.065
+P3 candidate 0.5 7 0.05 16.735
+P3 candidate 0.5 7 0.1 16.738
+P3 candidate 0.5 7 0.15 16.987
+P3 candidate 0.75 None 0.0 1462.568
+P3 candidate 0.75 3 0.05 879.004
+P3 candidate 0.75 3 0.1 616.858
+P3 candidate 0.75 3 0.15 492.699
+P3 candidate 0.75 5 0.05 422.56
+P3 candidate 0.75 5 0.1 254.03
+P3 candidate 0.75 5 0.15 181.242
+P3 candidate 0.75 7 0.05 433.266
+P3 candidate 0.75 7 0.1 258.675
+P3 candidate 0.75 7 0.15 181.68
+== p3_s50 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.5, 'nonuniform': True}
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817738.289000     100 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p3_s50 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 3.2032398519897463, 'ppl': 24.61214085762337, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 3.029060098800659, 'ppl': 20.677788374907394, 'windows': 177}} 0.577
+== p3_s75 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.75, 'nonuniform': True}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p3_s75 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 5.537303091583252, 'ppl': 253.99208156286866, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 5.281845297241211, 'ppl': 196.73257067846632, 'windows': 177}} 0.33984375
+== p2x24_s50 {'kind': 'prune', 'method': 'wanda24', 'sparsity': 0.5, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2x24_s50 {'wikitext2': {'scored_tokens': 50000, 'mean_nll': 4.20156994392395, 'ppl': 66.79110706587488, 'windows': 437}, 'c4val': {'scored_tokens': 50000, 'mean_nll': 3.929816640625, 'ppl': 50.89764425330367, 'windows': 177}} 0.435546875
