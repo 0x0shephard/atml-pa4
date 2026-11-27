@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "runs": [
+    {
+      "id": "smoke1",
+      "account": "dannyism11",
+      "gpu": true,
+      "est_gpu_hours": 0.6,
+      "course_data": true,
+      "description": "Feasibility gate: Task 1 smoke conditions and probes, 2-prompt prefix-bank smoke.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "--smoke",
+            "fp16",
+            "p2_s50",
+            "q2_b4",
+            "p2x24_s50"
+          ],
+          [
+            "-m",
+            "task1_compress.run",
+            "--smoke",
+            "--probe",
+            "p3"
+          ],
+          [
+            "-m",
+            "task1_compress.run",
+            "--smoke",
+            "--probe",
+            "q3"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "scripts.prefix_banks",
+            "--limit",
+            "2"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task1_smoke/q2_b4/summary.json",
+        "results/task1_smoke/q3_probe/allocation_int4.json",
+        "outputs/data_prep/prefix_banks_smoke.jsonl.gz"
+      ],
+      "tests": "test_task1*.py"
+    },
+    {
+      "id": "smoke2",
+      "account": "jonraza15",
+      "gpu": true,
+      "est_gpu_hours": 0.5,
+      "course_data": true,
+      "tests": "test_task2*.py",
+      "description": "Task 2 feasibility: short operator bench, short MQAR training, theory/sweep, 2 KV prompts with the Instruct model.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task2_attention.bench_ops",
+            "--lengths",
+            "256",
+            "1024",
+            "--repeats",
+            "3"
+          ],
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--configs",
+            "dense:16:mixed:6304",
+            "gated:16:mixed:6304",
+            "localdil:4:mixed:6304",
+            "--limit",
+            "300"
+          ],
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--theory"
+          ],
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--sweep",
+            "--sweep-lengths",
+            "256",
+            "1024"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task2_attention.kv.run",
+            "--limit",
+            "2"
+          ],
+          [
+            "-m",
+            "task2_attention.kv.run",
+            "--bench-packing",
+            "--limit",
+            "2"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task2/A/summary.json",
+        "results/task2/B/theory.json",
+        "results/task2/C"
+      ]
+    },
+    {
+      "id": "smoke3",
+      "account": "jonraza15",
+      "gpu": true,
+      "est_gpu_hours": 0.5,
+      "course_data": true,
+      "tests": "test_task3*.py",
+      "description": "Task 3 feasibility with real 1.5B/0.5B models: tiny quotas and 2-prompt evaluations through the whole pipeline.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task3_specdec.markov_check",
+            "--quick"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--build-pool",
+            "--quick"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "offpolicy",
+            "--seed",
+            "6304",
+            "--quick"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "onpolicy",
+            "--seed",
+            "6304",
+            "--quick"
+          ],
+          [
+            "-m",
+            "task3_specdec.merge",
+            "--quick",
+            "--runs",
+            "offpolicy_s6304",
+            "onpolicy_s6304",
+            "--wrapper-run",
+            "offpolicy_s6304"
+          ],
+          [
+            "-m",
+            "task3_specdec.banks",
+            "--stage",
+            "spec_bank",
+            "--limit",
+            "2"
+          ],
+          [
+            "-m",
+            "task3_specdec.banks",
+            "--stage",
+            "student_banks",
+            "--limit",
+            "2",
+            "--runs",
+            "offpolicy_s6304",
+            "onpolicy_s6304"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "final",
+            "--limit",
+            "2",
+            "--drafts",
+            "original",
+            "offpolicy_s6304",
+            "--gammas",
+            "2",
+            "4"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "baseline",
+            "--limit",
+            "2"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "quality",
+            "--limit",
+            "2"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task3_smoke"
+      ]
+    },
+    {
+      "id": "t1_prune",
+      "gpu": true,
+      "est_gpu_hours": 2.0,
+      "course_data": true,
+      "depends_on": [
+        "smoke1"
+      ],
+      "description": "FP16 baseline, P1/P2 at 25/50/75%; P3 selection + P3 at 50/75%; 2:4 diagnostic.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "fp16",
+            "p1_s25",
+            "p1_s50",
+            "p1_s75",
+            "p2_s25",
+            "p2_s50",
+            "p2_s75"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "--probe",
+            "p3"
+          ],
+          [
+            "-m",
+            "task1_compress.run",
+            "p3_s50",
+            "p3_s75",
+            "p2x24_s50"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task1/fp16/summary.json",
+        "results/task1/p2_s75/summary.json",
+        "results/task1/p3_s75/summary.json",
+        "results/task1/p2x24_s50/summary.json"
+      ],
+      "tests": "test_task1*.py",
+      "account": "dannyism11"
+    },
+    {
+      "id": "t1_quant",
+      "gpu": true,
+      "est_gpu_hours": 2.0,
+      "course_data": true,
+      "depends_on": [
+        "smoke1"
+      ],
+      "description": "Q1/Q2 at 8/4/3 bits; Q3 sensitivity probe and INT4/INT3-budget mixed precision.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "q1_b8",
+            "q1_b4",
+            "q1_b3",
+            "q2_b8",
+            "q2_b4",
+            "q2_b3"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "--probe",
+            "q3"
+          ],
+          [
+            "-m",
+            "task1_compress.run",
+            "q3_int4",
+            "q3_int3"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task1/q2_b3/summary.json",
+        "results/task1/q3_int3/summary.json"
+      ],
+      "tests": "test_task1*.py",
+      "account": "dannyism11"
+    },
+    {
+      "id": "t3_train",
+      "gpu": true,
+      "est_gpu_hours": 1.6,
+      "course_data": true,
+      "tests": "test_task3*.py",
+      "depends_on": [
+        "smoke3"
+      ],
+      "description": "Teacher pool, off-policy (2 seeds) and on-policy (2 seeds) LoRA distillation; Markov check; pretrained-draft baseline.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--build-pool"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "offpolicy",
+            "--seed",
+            "6304"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "offpolicy",
+            "--seed",
+            "6305"
+          ],
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "onpolicy",
+            "--seed",
+            "6305"
+          ],
+          [
+            "-m",
+            "task3_specdec.markov_check"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task3_specdec.distill",
+            "--method",
+            "onpolicy",
+            "--seed",
+            "6304"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "baseline"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "outputs/task3/offpolicy_s6304",
+        "outputs/task3/offpolicy_s6305",
+        "outputs/task3/onpolicy_s6304",
+        "outputs/task3/onpolicy_s6305"
+      ],
+      "account": "jonraza15",
+      "not_before": "2026-11-28T05:02:00+05:00"
+    },
+    {
+      "id": "t2_mqar",
+      "gpu": true,
+      "est_gpu_hours": 1.3,
+      "course_data": true,
+      "tests": "test_task2*.py",
+      "depends_on": [
+        "smoke2"
+      ],
+      "description": "MQAR: all 14 architectures x 3 seeds (42 runs) split over two GPUs, then theory and inference sweep.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--group",
+            "all",
+            "--shard",
+            "0/2"
+          ],
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--theory"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--group",
+            "all",
+            "--shard",
+            "1/2"
+          ],
+          [
+            "-m",
+            "task2_attention.train_mqar",
+            "--sweep"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task2/B/theory.json",
+        "results/task2/B/sweep/summary.json"
+      ],
+      "account": "dannyism11"
+    },
+    {
+      "id": "t2_kv_ops",
+      "gpu": true,
+      "est_gpu_hours": 1.2,
+      "course_data": true,
+      "tests": "test_task2*.py",
+      "depends_on": [
+        "smoke2"
+      ],
+      "description": "KV memory C1-C5 over 180 prompts in two shards; operator benchmark; packed encode/decode benchmark.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task2_attention.kv.run",
+            "--shard",
+            "0/2"
+          ],
+          [
+            "-m",
+            "task2_attention.bench_ops"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task2_attention.kv.run",
+            "--shard",
+            "1/2"
+          ],
+          [
+            "-m",
+            "task2_attention.kv.run",
+            "--bench-packing"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task2/A/summary.json",
+        "results/task2/C/packing_bench.json"
+      ],
+      "account": "jonraza15",
+      "not_before": "2026-11-28T05:02:00+05:00"
+    },
+    {
+      "id": "data_banks",
+      "gpu": true,
+      "est_gpu_hours": 1.0,
+      "course_data": true,
+      "depends_on": [
+        "smoke1"
+      ],
+      "description": "Course teacher and original-draft prefix banks (Task 3 evaluation).",
+      "lanes": [
+        [
+          [
+            "-m",
+            "scripts.prefix_banks"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "outputs/data_prep/prefix_banks_locked.jsonl.gz"
+      ],
+      "tests": "test_task1*.py",
+      "account": null,
+      "not_before": "2026-11-28T05:02:00+05:00"
+    },
+    {
+      "id": "t3_eval",
+      "gpu": true,
+      "est_gpu_hours": 3.0,
+      "course_data": true,
+      "tests": "test_task3*.py",
+      "depends_on": [
+        "t3_train",
+        "data_banks"
+      ],
+      "hold": true,
+      "description": "Merge adapters; speculative/own-student banks and alignment metrics; standalone quality; final speculative benchmark.",
+      "setup": [
+        [
+          "-m",
+          "scripts.stage_task3",
+          "restore"
+        ],
+        [
+          "-m",
+          "task3_specdec.merge"
+        ]
+      ],
+      "lanes": [
+        [
+          [
+            "-m",
+            "task3_specdec.banks",
+            "--stage",
+            "spec_bank"
+          ],
+          [
+            "-m",
+            "task3_specdec.banks",
+            "--stage",
+            "student_banks"
+          ],
+          [
+            "-m",
+            "task3_specdec.banks",
+            "--stage",
+            "metrics"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "quality"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "final",
+            "--drafts",
+            "original"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "final",
+            "--drafts",
+            "offpolicy_s6304",
+            "offpolicy_s6305",
+            "onpolicy_s6304",
+            "onpolicy_s6305"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task3"
+      ]
+    }
+  ]
+}

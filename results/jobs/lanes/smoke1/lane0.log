@@ -1,0 +1,65 @@
+== fp16 {'kind': 'none'}
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795816117.097723     100 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+fp16 {'wikitext2': {'scored_tokens': 855, 'mean_nll': 2.7708795067859673, 'ppl': 15.972675910768853, 'windows': 8}, 'c4val': {'scored_tokens': 2167, 'mean_nll': 2.6734996561526594, 'ppl': 14.490592650512358, 'windows': 8}} 0.5
+== p2_s50 {'kind': 'prune', 'method': 'wanda', 'sparsity': 0.5, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2_s50 {'wikitext2': {'scored_tokens': 855, 'mean_nll': 3.267500162403486, 'ppl': 26.245647411751147, 'windows': 8}, 'c4val': {'scored_tokens': 2167, 'mean_nll': 3.0271887680215666, 'ppl': 20.63912957605949, 'windows': 8}} 0.375
+== q2_b4 {'kind': 'quant', 'awq': True, 'bits': 4}
+q2_b4 {'wikitext2': {'scored_tokens': 855, 'mean_nll': 2.860383329335709, 'ppl': 17.468221735175426, 'windows': 8}, 'c4val': {'scored_tokens': 2167, 'mean_nll': 2.735787511807078, 'ppl': 15.421883570451374, 'windows': 8}} 0.5
+== p2x24_s50 {'kind': 'prune', 'method': 'wanda24', 'sparsity': 0.5, 'nonuniform': False}
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+p2x24_s50 {'wikitext2': {'scored_tokens': 855, 'mean_nll': 4.0403498064007675, 'ppl': 56.84622450108404, 'windows': 8}, 'c4val': {'scored_tokens': 2167, 'mean_nll': 3.9587019148871927, 'ppl': 52.38927605206146, 'windows': 8}} 0.375
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795816376.837475     263 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  block 7/28 done
+  block 14/28 done
+  block 21/28 done
+  block 28/28 done
+P3 candidate 0.5 None 0.0 17.404
+P3 candidate 0.5 5 0.1 17.083
+P3 candidate 0.75 None 0.0 1281.961
+P3 candidate 0.75 5 0.1 209.767
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795816432.035157      98 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Q3 probe block 0 {'2': 0.1853, '3': 0.0066, '4': -0.0005, '8': -0.0002}
+Q3 probe block 1 {'2': 0.0419, '3': 0.0035, '4': 0.0029, '8': -0.0}
+Q3 probe block 2 {'2': 0.0745, '3': 0.0107, '4': 0.0068, '8': -0.0}
+Q3 probe block 3 {'2': 0.0504, '3': 0.0063, '4': 0.001, '8': -0.0001}
+Q3 probe block 4 {'2': 0.0363, '3': 0.0075, '4': 0.0017, '8': -0.0}
+Q3 probe block 5 {'2': 0.039, '3': 0.0074, '4': 0.002, '8': 0.0001}
+Q3 probe block 6 {'2': 0.0327, '3': 0.0057, '4': -0.0003, '8': -0.0}
+  block 7/28 done
+Q3 probe block 7 {'2': 0.0431, '3': 0.0007, '4': 0.0018, '8': -0.0001}
+Q3 probe block 8 {'2': 0.0383, '3': 0.0006, '4': 0.003, '8': -0.0001}
+Q3 probe block 9 {'2': 0.0292, '3': 0.0071, '4': 0.0016, '8': 0.0}
+Q3 probe block 10 {'2': 0.0343, '3': 0.0053, '4': 0.0014, '8': -0.0}
+Q3 probe block 11 {'2': 0.0456, '3': 0.0047, '4': 0.0003, '8': -0.0}
+Q3 probe block 12 {'2': 0.0318, '3': 0.0078, '4': -0.0, '8': -0.0001}
+Q3 probe block 13 {'2': 0.0332, '3': 0.0043, '4': -0.0003, '8': -0.0}
+  block 14/28 done
+Q3 probe block 14 {'2': 0.0343, '3': 0.0084, '4': 0.0001, '8': 0.0001}
+Q3 probe block 15 {'2': 0.0356, '3': 0.0038, '4': 0.0033, '8': 0.0}
+Q3 probe block 16 {'2': 0.0472, '3': 0.0082, '4': 0.0018, '8': 0.0}
+Q3 probe block 17 {'2': 0.0438, '3': 0.0125, '4': 0.0011, '8': -0.0}
+Q3 probe block 18 {'2': 0.0512, '3': 0.0042, '4': 0.0003, '8': 0.0}
+Q3 probe block 19 {'2': 0.0602, '3': 0.0097, '4': 0.0029, '8': 0.0}
+Q3 probe block 20 {'2': 0.062, '3': 0.0044, '4': 0.0012, '8': 0.0001}
+  block 21/28 done
+Q3 probe block 21 {'2': 0.0807, '3': 0.0132, '4': 0.0025, '8': -0.0001}
+Q3 probe block 22 {'2': 0.0673, '3': 0.0131, '4': 0.0015, '8': -0.0}
+Q3 probe block 23 {'2': 0.0855, '3': 0.0184, '4': 0.0025, '8': -0.0}
+Q3 probe block 24 {'2': 0.0833, '3': 0.0162, '4': 0.0033, '8': -0.0001}
+Q3 probe block 25 {'2': 0.106, '3': 0.0193, '4': 0.0032, '8': -0.0001}
+Q3 probe block 26 {'2': 0.1221, '3': 0.027, '4': 0.0045, '8': 0.0}
+Q3 probe block 27 {'2': 0.2053, '3': 0.0423, '4': 0.0044, '8': -0.0002}
+  block 28/28 done

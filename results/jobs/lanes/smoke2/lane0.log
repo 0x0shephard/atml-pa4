@@ -1,0 +1,89 @@
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+float32 L=256 dense                        ok           fwd=0.5406209999705425 fwd+bwd=1.5875450000066849 out_err=0.0
+float32 L=256 tiled                        ok           fwd=2.190245999997842 fwd+bwd=4.300825000029818 out_err=5.960464477539062e-07
+float32 L=256 tiled_autograd               ok           fwd=2.197578999982852 fwd+bwd=5.937899999992169 out_err=5.960464477539062e-07
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+float32 L=256 sdpa_default                 ok           fwd=0.19595500003788402 fwd+bwd=0.7853349999891179 out_err=7.152557373046875e-07
+float32 L=256 sdpa_force_math              ok           fwd=0.40820300000632415 fwd+bwd=0.9891670000001795 out_err=4.76837158203125e-07
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float32 L=256 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=256 sdpa_force_efficient_attention ok           fwd=0.18855199999734396 fwd+bwd=0.7534300000315852 out_err=7.152557373046875e-07
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float32 L=256 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=1024 dense                        ok           fwd=3.0584639999915453 fwd+bwd=10.510364000026584 out_err=0.0
+float32 L=1024 tiled                        ok           fwd=22.263373999976466 fwd+bwd=46.769428999994034 out_err=5.066394805908203e-07
+float32 L=1024 tiled_autograd               ok           fwd=23.51891699998987 fwd+bwd=67.52863100001605 out_err=5.066394805908203e-07
+float32 L=1024 sdpa_default                 ok           fwd=0.6467339999858268 fwd+bwd=2.9630450000013298 out_err=5.960464477539062e-07
+float32 L=1024 sdpa_force_math              ok           fwd=2.0628030000011677 fwd+bwd=4.258267000011529 out_err=2.384185791015625e-07
+float32 L=1024 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=1024 sdpa_force_efficient_attention ok           fwd=0.7439469999894754 fwd+bwd=2.973809000025085 out_err=5.960464477539062e-07
+float32 L=1024 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=256 dense                        ok           fwd=0.7539549999933115 fwd+bwd=2.3107339999910437 out_err=0.0013051033020019531
+float16 L=256 tiled                        ok           fwd=3.310001999977885 fwd+bwd=7.456897999986722 out_err=0.0018410682678222656
+float16 L=256 tiled_autograd               ok           fwd=3.4832659999892712 fwd+bwd=9.84843600002705 out_err=0.0018410682678222656
+float16 L=256 sdpa_default                 ok           fwd=0.06279600000880237 fwd+bwd=0.5039490000058322 out_err=0.0009119510650634766
+float16 L=256 sdpa_force_math              ok           fwd=0.4343539999922541 fwd+bwd=1.2493309999968005 out_err=0.0009119510650634766
+float16 L=256 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=256 sdpa_force_efficient_attention ok           fwd=0.05687499998430212 fwd+bwd=0.5030069999634179 out_err=0.0009119510650634766
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float16 L=256 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=1024 dense                        ok           fwd=2.5745149999920613 fwd+bwd=8.306770999979562 out_err=0.001476287841796875
+float16 L=1024 tiled                        ok           fwd=24.388722000026064 fwd+bwd=50.99185600005285 out_err=0.0015306472778320312
+float16 L=1024 tiled_autograd               ok           fwd=24.591536000002634 fwd+bwd=72.3583870000084 out_err=0.0015306472778320312
+float16 L=1024 sdpa_default                 ok           fwd=0.20012900000665468 fwd+bwd=0.8967740000116464 out_err=0.001085042953491211
+float16 L=1024 sdpa_force_math              ok           fwd=2.388209999992341 fwd+bwd=4.63895699999739 out_err=0.0008680820465087891
+float16 L=1024 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=1024 sdpa_force_efficient_attention ok           fwd=0.20990500001971668 fwd+bwd=0.9217320000516338 out_err=0.001085042953491211
+float16 L=1024 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+wrote /kaggle/working/pa4/results/task2/A/summary.json
+generated stream K=16 mixed seed=6304 n=9600 in 12.8s
+generated stream K=4 mixed seed=6304 n=9600 in 3.4s
+== dense_K16_mixed_s6304
+  dense_K16_mixed_s6304 update 150 loss 4.1913 dev acc K16 mixed=0.017578125
+  dense_K16_mixed_s6304 update 300 loss 4.1652 dev acc K16 mixed=0.0224609375
+done dense_K16_mixed_s6304: test acc K16_mixed=0.0137 (11.9s train, 25.2 upd/s)
+== gated_K16_mixed_s6304
+  gated_K16_mixed_s6304 update 150 loss 4.1919 dev acc K16 mixed=0.0166015625
+  gated_K16_mixed_s6304 update 300 loss 4.1663 dev acc K16 mixed=0.0224609375
+done gated_K16_mixed_s6304: test acc K16_mixed=0.0195 (4.7s train, 64.2 upd/s)
+== localdil_K4_mixed_s6304
+  localdil_K4_mixed_s6304 update 150 loss 4.1963 dev acc K4 mixed=0.01171875
+  localdil_K4_mixed_s6304 update 300 loss 4.1882 dev acc K4 mixed=0.01171875
+done localdil_K4_mixed_s6304: test acc K4_mixed=0.0234 (4.4s train, 68.3 upd/s)
+wrote /kaggle/working/pa4/results/task2/B/theory.json
+sweep T=256 dense/sdpa_causal: ok 1.6730879999897752
+sweep T=256 window/mask: ok 1.8965879999939261
+sweep T=256 window/blocked: ok 2.3253100000033555
+sweep T=256 localdil/mask: ok 1.899415499991619
+sweep T=256 localdil/blocked: ok 3.6733605000165426
+sweep T=256 linear/chunked: ok 2.562046000008422
+sweep T=256 linear/cumsum: ok 3.571449500014978
+sweep T=256 linear/quadratic: ok 1.8280879999963418
+sweep T=256 gated/chunked: ok 2.6457045000256585
+sweep T=1024 dense/sdpa_causal: ok 6.555637999952069
+sweep T=1024 window/mask: ok 8.222910500023772
+sweep T=1024 window/blocked: ok 4.540783999999576
+sweep T=1024 localdil/mask: ok 8.205137999993894
+sweep T=1024 localdil/blocked: ok 5.0759234999873115
+sweep T=1024 linear/chunked: ok 5.080730000003086
+sweep T=1024 linear/cumsum: ok 11.92251749995421
+sweep T=1024 linear/quadratic: ok 11.89498850001769
+sweep T=1024 gated/chunked: ok 5.179278500008877
+wrote /kaggle/working/pa4/results/task2/B/sweep/summary.json

@@ -1,0 +1,63 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817419.710674     101 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+spec_gamma1                                chi2=    26.50 dof=26 p=0.4357
+spec_gamma2                                chi2=    29.88 dof=26 p=0.2725
+spec_gamma3                                chi2=    15.95 dof=26 p=0.9373
+spec_gamma4                                chi2=    19.12 dof=26 p=0.8312
+target_only                                chi2=    21.94 dof=26 p=0.6921
+draft_only_vs_target_law                   chi2= 10796.72 dof=26 p=0
+negative_control_residual_is_p_gamma2      chi2=   401.43 dof=26 p=6.425e-69
+negative_control_residual_is_p_gamma4      chi2=   765.37 dof=26 p=1.348e-144
+spec_gamma3_eos                            chi2=    13.52 dof=14 p=0.4858
+hf_tiny_joint chi2=10.84 dof=14 p=0.6986
+cache all_pass True | overall True
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817446.923997     170 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+teacher pool {'math': 384, 'short': 128} 20.0 s
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817488.637338     230 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+offpolicy_s6304 done: 2 updates, 0 skipped, kl 0.24785865237936378 -> 0.1252533310907893
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817509.737794     252 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+onpolicy_s6304 done: 2 updates, 0 skipped, kl 0.2161112315952778 -> 0.10601586716074962
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817555.899817     292 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+offpolicy_s6304 merged; max |dlogit| merged vs unmerged = 0.1953125
+onpolicy_s6304 merged; max |dlogit| merged vs unmerged = 0.171875
+wrapper overhead: draft step ms {'merged': 28.909, 'unmerged_wrapper': 43.465, 'target': 35.944}
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817612.322320     313 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+exact_spec_original_gamma4 done 50 rows 8.6 s
+target_own done 50 rows 6.7 s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817644.418362     335 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+student_offpolicy_s6304 done 50 rows 6.1 s
+student_onpolicy_s6304 done 50 rows 5.9 s
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817676.085773      99 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+primary original g2 rep0: 5.2s
+primary original g4 rep0: 6.1s
+primary offpolicy_s6304 g2 rep0: 4.8s
+primary offpolicy_s6304 g4 rep0: 4.8s
+primary offpolicy_s6304 g4 rep1: 4.8s
+primary offpolicy_s6304 g2 rep1: 4.8s
+primary original g4 rep1: 5.3s
+primary original g2 rep1: 4.9s
+diag original g2 rep0: 4.9s
+diag original g4 rep0: 5.7s
+diag offpolicy_s6304 g2 rep0: 4.4s
+diag offpolicy_s6304 g4 rep0: 4.5s
+diag offpolicy_s6304 g4 rep1: 4.4s
+diag offpolicy_s6304 g2 rep1: 4.5s
+diag original g4 rep1: 4.9s
+diag original g2 rep1: 4.6s
+original|g2              alpha=0.790 speedup=0.907 [0.6585345101195129, 0.9237392129101019] pred(iso)=0.916
+original|g4              alpha=0.802 speedup=0.732 [0.4986707626752739, 0.7486870379567511] pred(iso)=0.779
+offpolicy_s6304|g2       alpha=0.905 speedup=1.001 [0.6766472680589943, 1.024762630313733] pred(iso)=1.025
+offpolicy_s6304|g4       alpha=0.947 speedup=0.976 [0.49415296296993316, 1.0233226431776596] pred(iso)=1.028

@@ -1,0 +1,11 @@
+{
+  "run_id": "smoke3",
+  "status": "complete",
+  "source_sha256": "b53599405a1c46a198bf7a111839532ea8371d50e29a0842a94c75e52de5ea49",
+  "resume_source_sha256": null,
+  "wall_clock_seconds": 457.993629693985,
+  "owner": "jonraza15",
+  "kernel": "jonraza15/pa4-smoke3",
+  "gpu": true,
+  "finished": "2026-11-28T03:20:44.794213+05:00"
+}

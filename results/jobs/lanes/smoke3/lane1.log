@@ -1,0 +1,38 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817424.096239     104 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+primary original g2 rep0: 5.2s
+primary original g4 rep0: 6.8s
+primary original g4 rep1: 5.1s
+primary original g2 rep1: 5.0s
+diag original g2 rep0: 4.8s
+diag original g4 rep0: 6.5s
+diag original g4 rep1: 4.7s
+diag original g2 rep1: 4.6s
+original|g2              alpha=0.790 speedup=0.878 [0.663159888655088, 0.8916890850332037] pred(iso)=0.916
+original|g4              alpha=0.802 speedup=0.796 [0.46338443599089363, 0.8206431328964797] pred(iso)=0.783
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817536.204122     102 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+target rep 0 cap 512 10.0s
+target rep 0 cap 32 0.1s
+target rep 1 cap 512 10.1s
+target rep 1 cap 32 0.1s
+original rep 0 cap 512 12.4s
+original rep 0 cap 32 0.1s
+original rep 1 cap 512 11.6s
+original rep 1 cap 32 0.1s
+offpolicy_s6304 rep 0 cap 512 8.5s
+offpolicy_s6304 rep 0 cap 32 0.1s
+offpolicy_s6304 rep 1 cap 512 9.8s
+offpolicy_s6304 rep 1 cap 32 0.1s
+missing offpolicy_s6305
+onpolicy_s6304 rep 0 cap 512 8.0s
+onpolicy_s6304 rep 0 cap 32 0.1s
+onpolicy_s6304 rep 1 cap 512 10.3s
+onpolicy_s6304 rep 1 cap 32 0.1s
+missing onpolicy_s6305
+target {'math': 0.5, 'familiar': 1.0}
+original {'math': 0.0, 'familiar': 1.0}
+offpolicy_s6304 {'math': 0.0, 'familiar': 1.0}
+onpolicy_s6304 {'math': 0.5, 'familiar': 1.0}

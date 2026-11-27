@@ -1,0 +1,24 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817084.088439     106 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+model dims {'n_layers': 28, 'n_kv_heads': 2, 'head_dim': 128, 'n_heads': 12} device cuda
+warm-up prompt done in 4.0s
+[1/2] KV-2048-start-0-00 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (6s)
+[2/2] KV-4096-start-0-00 L_ctx=5217 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (19s)
+aggregated 12 rows over 2 prompts -> /kaggle/working/pa4/results/task2/C/smoke/summary.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795817151.501207     104 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+model dims {'n_layers': 28, 'n_kv_heads': 2, 'head_dim': 128, 'n_heads': 12} device cuda
+pack bench B=1 L=128 int4_tokenwise: pack 25.44 ms, unpack 12.24 ms, step 51.06 vs fp16 39.81
+pack bench B=1 L=128 int4_kivi: pack 25.53 ms, unpack 12.69 ms, step 51.53 vs fp16 39.81
+pack bench B=1 L=128 int2_kivi: pack 25.04 ms, unpack 12.70 ms, step 50.94 vs fp16 39.81
+pack bench B=1 L=192 int4_tokenwise: pack 24.96 ms, unpack 11.95 ms, step 50.69 vs fp16 37.73
+pack bench B=1 L=192 int4_kivi: pack 25.34 ms, unpack 12.50 ms, step 52.63 vs fp16 37.73
+pack bench B=1 L=192 int2_kivi: pack 25.19 ms, unpack 12.63 ms, step 50.88 vs fp16 37.73
+pack bench B=8 L=128 int4_tokenwise: pack 24.94 ms, unpack 12.23 ms, step 51.60 vs fp16 39.43
+pack bench B=8 L=128 int4_kivi: pack 26.20 ms, unpack 12.74 ms, step 52.30 vs fp16 39.43
+pack bench B=8 L=128 int2_kivi: pack 26.50 ms, unpack 12.64 ms, step 51.49 vs fp16 39.43
+pack bench B=8 L=192 int4_tokenwise: pack 26.24 ms, unpack 12.39 ms, step 51.61 vs fp16 41.87
+pack bench B=8 L=192 int4_kivi: pack 27.07 ms, unpack 12.67 ms, step 52.54 vs fp16 41.87
+pack bench B=8 L=192 int2_kivi: pack 25.90 ms, unpack 12.77 ms, step 55.45 vs fp16 41.87

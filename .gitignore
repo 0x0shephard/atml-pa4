@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Caches
+.cache/
+hf_cache/
+.huggingface/
+wandb/
+
+# Model weights, checkpoints and remote-only intermediates
+outputs/**/training_state.pt
+outputs/**/*.safetensors
+outputs/**/*.bin
+remote/
+checkpoints/
+cached/
+
+# Downloaded datasets and course data (raw data must not be committed)
+data/*
+!data/README.md
+external/
+
+# Misc
+*.zip
+.DS_Store
+
+# Kaggle snapshots, downloaded jobs, credentials and local state
+kaggle_jobs/
+kaggle_downloads/
+.kaggle/
+.env
+*.credentials.json
+credentials.json
+kaggle.json
+
+# LaTeX intermediate files
+report/*.log
+report/*.aux
+report/*.out
+report/*.synctex.gz
+
+# Course handout (not ours to redistribute)
+ATML_PA4.pdf
+
+report/*.blg
+report/*.log
+report/*.aux
+configs/kaggle_accounts.yaml
+outputs/**/adapter_model.safetensors
+
+# Course data symlink, smoke runs and generated data
+/data
+results_smoke/
+report_smoke/
+outputs/task3_smoke/
+outputs/data_prep/*.jsonl.gz
+results/task3_smoke/
+outputs/**/merged/
