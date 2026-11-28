@@ -1,0 +1,66 @@
+# Alignment by workload (math / familiar extraction / held-out extraction)
+
+Markdown shows the shared banks; the CSV also contains the student own-rollout banks.
+
+| bank                       | workload   | draft           |   n_prefixes |    fkl |    rkl |     tv |   greedy_agree |   accept |
+|:---------------------------|:-----------|:----------------|-------------:|-------:|-------:|-------:|---------------:|---------:|
+| exact_spec_original_gamma4 | familiar   | original        |          416 | 0.3568 | 0.3979 | 0.183  |         0.8125 |   0.817  |
+| exact_spec_original_gamma4 | familiar   | offpolicy_s6304 |          416 | 0.1965 | 0.2401 | 0.1315 |         0.8774 |   0.8685 |
+| exact_spec_original_gamma4 | familiar   | offpolicy_s6305 |          416 | 0.19   | 0.2338 | 0.1296 |         0.8894 |   0.8704 |
+| exact_spec_original_gamma4 | familiar   | onpolicy_s6304  |          416 | 0.1974 | 0.2507 | 0.1351 |         0.8702 |   0.8649 |
+| exact_spec_original_gamma4 | familiar   | onpolicy_s6305  |          416 | 0.1961 | 0.25   | 0.1363 |         0.8846 |   0.8637 |
+| exact_spec_original_gamma4 | heldout    | original        |          207 | 0.3865 | 0.3965 | 0.1815 |         0.8019 |   0.8185 |
+| exact_spec_original_gamma4 | heldout    | offpolicy_s6304 |          207 | 0.3752 | 0.4298 | 0.1902 |         0.7874 |   0.8098 |
+| exact_spec_original_gamma4 | heldout    | offpolicy_s6305 |          207 | 0.3612 | 0.4276 | 0.1865 |         0.7923 |   0.8135 |
+| exact_spec_original_gamma4 | heldout    | onpolicy_s6304  |          207 | 0.3969 | 0.5009 | 0.2038 |         0.7826 |   0.7962 |
+| exact_spec_original_gamma4 | heldout    | onpolicy_s6305  |          207 | 0.3938 | 0.4697 | 0.1984 |         0.7923 |   0.8016 |
+| exact_spec_original_gamma4 | math       | original        |         2864 | 0.14   | 0.1557 | 0.0976 |         0.9166 |   0.9024 |
+| exact_spec_original_gamma4 | math       | offpolicy_s6304 |         2864 | 0.1244 | 0.1656 | 0.0964 |         0.9138 |   0.9036 |
+| exact_spec_original_gamma4 | math       | offpolicy_s6305 |         2864 | 0.1253 | 0.1679 | 0.0974 |         0.912  |   0.9026 |
+| exact_spec_original_gamma4 | math       | onpolicy_s6304  |         2864 | 0.1281 | 0.1979 | 0.1042 |         0.9113 |   0.8958 |
+| exact_spec_original_gamma4 | math       | onpolicy_s6305  |         2864 | 0.1271 | 0.1886 | 0.102  |         0.911  |   0.898  |
+| original_draft             | familiar   | original        |          612 | 0.379  | 0.3877 | 0.212  |         0.7892 |   0.788  |
+| original_draft             | familiar   | offpolicy_s6304 |          612 | 0.2597 | 0.2799 | 0.1741 |         0.8382 |   0.8259 |
+| original_draft             | familiar   | offpolicy_s6305 |          612 | 0.2546 | 0.2777 | 0.1722 |         0.8333 |   0.8278 |
+| original_draft             | familiar   | onpolicy_s6304  |          612 | 0.245  | 0.2804 | 0.1739 |         0.8366 |   0.8261 |
+| original_draft             | familiar   | onpolicy_s6305  |          612 | 0.2397 | 0.2734 | 0.1721 |         0.8546 |   0.8279 |
+| original_draft             | heldout    | original        |          108 | 0.3709 | 0.4299 | 0.1528 |         0.8611 |   0.8472 |
+| original_draft             | heldout    | offpolicy_s6304 |          108 | 0.3623 | 0.4254 | 0.1576 |         0.8611 |   0.8424 |
+| original_draft             | heldout    | offpolicy_s6305 |          108 | 0.3542 | 0.4225 | 0.1562 |         0.8611 |   0.8438 |
+| original_draft             | heldout    | onpolicy_s6304  |          108 | 0.3822 | 0.5028 | 0.1759 |         0.8611 |   0.8241 |
+| original_draft             | heldout    | onpolicy_s6305  |          108 | 0.4174 | 0.4741 | 0.1688 |         0.8611 |   0.8312 |
+| original_draft             | math       | original        |         2879 | 0.1824 | 0.1743 | 0.1141 |         0.8885 |   0.8859 |
+| original_draft             | math       | offpolicy_s6304 |         2879 | 0.1607 | 0.1809 | 0.1123 |         0.8906 |   0.8877 |
+| original_draft             | math       | offpolicy_s6305 |         2879 | 0.161  | 0.1844 | 0.1132 |         0.8854 |   0.8868 |
+| original_draft             | math       | onpolicy_s6304  |         2879 | 0.1551 | 0.2069 | 0.1196 |         0.8861 |   0.8804 |
+| original_draft             | math       | onpolicy_s6305  |         2879 | 0.1547 | 0.1981 | 0.1169 |         0.8885 |   0.8831 |
+| target_own                 | familiar   | original        |          355 | 0.2746 | 0.3636 | 0.1698 |         0.8338 |   0.8302 |
+| target_own                 | familiar   | offpolicy_s6304 |          355 | 0.1326 | 0.1906 | 0.1109 |         0.9183 |   0.8891 |
+| target_own                 | familiar   | offpolicy_s6305 |          355 | 0.1327 | 0.1892 | 0.1097 |         0.9155 |   0.8903 |
+| target_own                 | familiar   | onpolicy_s6304  |          355 | 0.1346 | 0.1887 | 0.1132 |         0.9099 |   0.8868 |
+| target_own                 | familiar   | onpolicy_s6305  |          355 | 0.1373 | 0.1934 | 0.1178 |         0.9268 |   0.8822 |
+| target_own                 | heldout    | original        |          280 | 0.415  | 0.4554 | 0.1817 |         0.8321 |   0.8183 |
+| target_own                 | heldout    | offpolicy_s6304 |          280 | 0.4032 | 0.4653 | 0.1863 |         0.8071 |   0.8137 |
+| target_own                 | heldout    | offpolicy_s6305 |          280 | 0.3924 | 0.4682 | 0.1876 |         0.8036 |   0.8124 |
+| target_own                 | heldout    | onpolicy_s6304  |          280 | 0.4142 | 0.5117 | 0.1976 |         0.8036 |   0.8024 |
+| target_own                 | heldout    | onpolicy_s6305  |          280 | 0.4072 | 0.4863 | 0.1918 |         0.7964 |   0.8082 |
+| target_own                 | math       | original        |         2864 | 0.1542 | 0.1771 | 0.1061 |         0.8977 |   0.8939 |
+| target_own                 | math       | offpolicy_s6304 |         2864 | 0.1389 | 0.1823 | 0.1048 |         0.904  |   0.8952 |
+| target_own                 | math       | offpolicy_s6305 |         2864 | 0.1385 | 0.1835 | 0.1048 |         0.905  |   0.8952 |
+| target_own                 | math       | onpolicy_s6304  |         2864 | 0.143  | 0.2183 | 0.1146 |         0.9019 |   0.8854 |
+| target_own                 | math       | onpolicy_s6305  |         2864 | 0.1406 | 0.2082 | 0.1115 |         0.8994 |   0.8885 |
+| teacher                    | familiar   | original        |          314 | 0.3225 | 0.4253 | 0.1992 |         0.8057 |   0.8008 |
+| teacher                    | familiar   | offpolicy_s6304 |          314 | 0.1135 | 0.1715 | 0.1118 |         0.9013 |   0.8882 |
+| teacher                    | familiar   | offpolicy_s6305 |          314 | 0.112  | 0.1667 | 0.11   |         0.9076 |   0.89   |
+| teacher                    | familiar   | onpolicy_s6304  |          314 | 0.1279 | 0.1859 | 0.1204 |         0.9013 |   0.8796 |
+| teacher                    | familiar   | onpolicy_s6305  |          314 | 0.1227 | 0.1714 | 0.118  |         0.9045 |   0.882  |
+| teacher                    | heldout    | original        |          277 | 0.3134 | 0.3996 | 0.1824 |         0.8159 |   0.8176 |
+| teacher                    | heldout    | offpolicy_s6304 |          277 | 0.3219 | 0.427  | 0.1908 |         0.8051 |   0.8092 |
+| teacher                    | heldout    | offpolicy_s6305 |          277 | 0.3186 | 0.4227 | 0.1897 |         0.8123 |   0.8103 |
+| teacher                    | heldout    | onpolicy_s6304  |          277 | 0.3489 | 0.4927 | 0.2052 |         0.7942 |   0.7948 |
+| teacher                    | heldout    | onpolicy_s6305  |          277 | 0.3485 | 0.4602 | 0.195  |         0.8051 |   0.805  |
+| teacher                    | math       | original        |         2847 | 0.1493 | 0.1755 | 0.1044 |         0.9031 |   0.8956 |
+| teacher                    | math       | offpolicy_s6304 |         2847 | 0.1357 | 0.1881 | 0.1051 |         0.9041 |   0.8949 |
+| teacher                    | math       | offpolicy_s6305 |         2847 | 0.1374 | 0.1933 | 0.1059 |         0.9059 |   0.8941 |
+| teacher                    | math       | onpolicy_s6304  |         2847 | 0.1399 | 0.2215 | 0.1131 |         0.9002 |   0.8869 |
+| teacher                    | math       | onpolicy_s6305  |         2847 | 0.1367 | 0.211  | 0.1105 |         0.9052 |   0.8895 |

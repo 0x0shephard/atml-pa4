@@ -7,10 +7,10 @@ and 16 from [65,192] (only positions <= response length). Position p is 1-based:
 response tokens and the evaluated distribution is the one for response token p.
 
 Seed offsets: teacher 0 and original_draft 123 are the course's (provided file); ours are listed in SEED_OFFSET.
-Our banks are sampled with OUR samplers (pure softmax, no repetition penalty). NOTE: the provided banks were produced by
-HF generate(), which also applies the checkpoints' generation_config repetition_penalty=1.1 (the course call does not
-override it), so the provided teacher bank is not an exact temperature-1 target sample. `target_own` (our target-only
-sampler) is therefore the clean target-law control for `exact_spec_original_gamma4`.
+Our banks are sampled with OUR samplers (pure softmax, no repetition penalty). The course call to HF generate() does not
+override the checkpoints' generation_config repetition_penalty=1.1; scripts/prefix_banks.py forces it to 1.0, so the
+teacher bank used here is a temperature-1 target sample. `target_own` (our target-only sampler) is a second,
+independent target-law control for `exact_spec_original_gamma4`.
 
 python -m task3_specdec.banks --stage spec_bank       # exact_spec_original_gamma4 + target_own
 python -m task3_specdec.banks --stage student_banks   # one own-policy bank per merged trained student

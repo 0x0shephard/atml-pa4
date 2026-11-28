@@ -1,0 +1,17 @@
+bank_a,bank_b,statistic,mean_diff_b_minus_a,ci_lo,ci_hi,prompts,ci_covers_0,role
+target_own,exact_spec_original_gamma4,target_entropy,0.0024989379618648344,-0.050944466027583124,0.05340812404241245,120,True,consistency control (same target law)
+target_own,exact_spec_original_gamma4,original_tv,0.0019399694877825938,-0.010284559827369304,0.015155886021565848,120,True,consistency control (same target law)
+target_own,exact_spec_original_gamma4,response_length,0.6,-5.95,7.158749999999998,120,True,consistency control (same target law)
+target_own,exact_spec_original_gamma4,"eos_before_192_rate (a, b)",0.016666666666666607,,,120,,"a=0.617, b=0.633"
+teacher,exact_spec_original_gamma4,target_entropy,-0.009644241407450549,-0.05511380802046593,0.03486146382980643,120,True,consistency control (same target law)
+teacher,exact_spec_original_gamma4,original_tv,-0.006251364307466439,-0.01774579114595491,0.004827579069518619,120,True,consistency control (same target law)
+teacher,exact_spec_original_gamma4,response_length,0.475,-6.1425,6.533333333333333,120,True,consistency control (same target law)
+teacher,exact_spec_original_gamma4,"eos_before_192_rate (a, b)",0.025000000000000022,,,120,,"a=0.608, b=0.633"
+teacher,target_own,target_entropy,-0.012143179369315386,-0.0700373168659115,0.04526796030747007,120,True,consistency control (same target law)
+teacher,target_own,original_tv,-0.008191333795249032,-0.021181396271252463,0.004629645762298214,120,True,consistency control (same target law)
+teacher,target_own,response_length,-0.125,-7.558333333333334,7.377083333333322,120,True,consistency control (same target law)
+teacher,target_own,"eos_before_192_rate (a, b)",0.008333333333333415,,,120,,"a=0.608, b=0.617"
+teacher,original_draft,target_entropy,0.10354539917252721,0.035256128602518796,0.18252137540769822,120,False,positive control (should differ)
+teacher,original_draft,original_tv,0.011752889440708401,-0.0007050477119972911,0.024373645804224714,120,True,positive control (should differ)
+teacher,original_draft,response_length,7.9,-0.6589583333333333,17.40020833333333,120,True,positive control (should differ)
+teacher,original_draft,"eos_before_192_rate (a, b)",-0.05833333333333324,,,120,,"a=0.608, b=0.550"

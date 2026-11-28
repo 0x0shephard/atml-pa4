@@ -1,0 +1,22 @@
+# Merged vs unmerged logits (FP16 merge into a fresh backbone), two independent jobs
+
+Check batch: 4 GSM8K-train + 4 short-form-train prompts, last 16 positions each (128 positions). adapter_effect rows give the scale of the change the adapter makes, for reference. reloaded_vs_merged (saved and reloaded checkpoint) is in the CSV.
+
+| job   | adapter         | comparison                      | dtype         |   merge_seconds |   save_seconds |   positions |   max_abs_logit_diff |   mean_abs_logit_diff |   max_abs_prob_diff |    max_kl |   argmax_agreement |
+|:------|:----------------|:--------------------------------|:--------------|----------------:|---------------:|------------:|---------------------:|----------------------:|--------------------:|----------:|-------------------:|
+| job_a | offpolicy_s6304 | merged_vs_unmerged              | torch.float16 |         0.03683 |          1.296 |         128 |               0.1465 |              0.008998 |             0.03093 | 0.002283  |             0.9844 |
+| job_a | offpolicy_s6304 | adapter_effect_unmerged_vs_base | torch.float16 |         0.03683 |          1.296 |         128 |               9.795  |              0.6432   |             0.7142  | 2.113     |             0.875  |
+| job_a | offpolicy_s6305 | merged_vs_unmerged              | torch.float16 |         0.03682 |          1.239 |         128 |               0.2344 |              0.009569 |             0.01696 | 0.0006477 |             1      |
+| job_a | offpolicy_s6305 | adapter_effect_unmerged_vs_base | torch.float16 |         0.03682 |          1.239 |         128 |               9.072  |              0.629    |             0.721   | 1.855     |             0.8828 |
+| job_a | onpolicy_s6304  | merged_vs_unmerged              | torch.float16 |         0.03795 |          1.133 |         128 |               0.25   |              0.009031 |             0.02371 | 0.001425  |             1      |
+| job_a | onpolicy_s6304  | adapter_effect_unmerged_vs_base | torch.float16 |         0.03795 |          1.133 |         128 |               8      |              0.6833   |             0.6908  | 1.935     |             0.8594 |
+| job_a | onpolicy_s6305  | merged_vs_unmerged              | torch.float16 |         0.03635 |          1.302 |         128 |               0.3516 |              0.01029  |             0.0126  | 0.0003896 |             1      |
+| job_a | onpolicy_s6305  | adapter_effect_unmerged_vs_base | torch.float16 |         0.03635 |          1.302 |         128 |              10.63   |              0.7619   |             0.7247  | 1.953     |             0.9062 |
+| job_b | offpolicy_s6304 | merged_vs_unmerged              | torch.float16 |         0.03578 |          1.312 |         128 |               0.1465 |              0.008998 |             0.03093 | 0.002283  |             0.9844 |
+| job_b | offpolicy_s6304 | adapter_effect_unmerged_vs_base | torch.float16 |         0.03578 |          1.312 |         128 |               9.795  |              0.6432   |             0.7142  | 2.113     |             0.875  |
+| job_b | offpolicy_s6305 | merged_vs_unmerged              | torch.float16 |         0.03758 |          1.294 |         128 |               0.2344 |              0.009569 |             0.01696 | 0.0006477 |             1      |
+| job_b | offpolicy_s6305 | adapter_effect_unmerged_vs_base | torch.float16 |         0.03758 |          1.294 |         128 |               9.072  |              0.629    |             0.721   | 1.855     |             0.8828 |
+| job_b | onpolicy_s6304  | merged_vs_unmerged              | torch.float16 |         0.03873 |          1.297 |         128 |               0.25   |              0.009031 |             0.02371 | 0.001425  |             1      |
+| job_b | onpolicy_s6304  | adapter_effect_unmerged_vs_base | torch.float16 |         0.03873 |          1.297 |         128 |               8      |              0.6833   |             0.6908  | 1.935     |             0.8594 |
+| job_b | onpolicy_s6305  | merged_vs_unmerged              | torch.float16 |         0.03676 |          1.281 |         128 |               0.3516 |              0.01029  |             0.0126  | 0.0003896 |             1      |
+| job_b | onpolicy_s6305  | adapter_effect_unmerged_vs_base | torch.float16 |         0.03676 |          1.281 |         128 |              10.63   |              0.7619   |             0.7247  | 1.953     |             0.9062 |

@@ -1,0 +1,16 @@
+# Expected one-token acceptance (1−TV on bank prefixes, positions ≤ 64) vs empirical accepted/examined on speculative trajectories
+
+Expected values average 1−TV over saved prefixes at positions 1-64 (the benchmark cap), all workloads; own_rollout_bank = the draft's own student bank (original_draft for the original). CSV adds per-workload rows and prefix counts.
+
+| draft           |   gamma | workload   |   empirical_accept_per_examined |   empirical_examined |   expected_teacher |   expected_original_draft |   expected_exact_spec_original_gamma4 |   expected_target_own |   expected_own_rollout_bank |
+|:----------------|--------:|:-----------|--------------------------------:|---------------------:|-------------------:|--------------------------:|--------------------------------------:|----------------------:|----------------------------:|
+| original        |       2 | all        |                          0.859  |                 7043 |             0.8688 |                    0.8568 |                                0.8738 |                0.8677 |                      0.8568 |
+| original        |       4 | all        |                          0.8553 |                 8696 |             0.8688 |                    0.8568 |                                0.8738 |                0.8677 |                      0.8568 |
+| offpolicy_s6304 |       2 | all        |                          0.883  |                 7018 |             0.8795 |                    0.8671 |                                0.8836 |                0.8787 |                      0.864  |
+| offpolicy_s6304 |       4 | all        |                          0.877  |                 8523 |             0.8795 |                    0.8671 |                                0.8836 |                0.8787 |                      0.864  |
+| offpolicy_s6305 |       2 | all        |                          0.8776 |                 7011 |             0.8788 |                    0.8667 |                                0.8828 |                0.8786 |                      0.855  |
+| offpolicy_s6305 |       4 | all        |                          0.8718 |                 8536 |             0.8788 |                    0.8667 |                                0.8828 |                0.8786 |                      0.855  |
+| onpolicy_s6304  |       2 | all        |                          0.8681 |                 6923 |             0.8719 |                    0.8622 |                                0.8765 |                0.8703 |                      0.8486 |
+| onpolicy_s6304  |       4 | all        |                          0.8694 |                 8471 |             0.8719 |                    0.8622 |                                0.8765 |                0.8703 |                      0.8486 |
+| onpolicy_s6305  |       2 | all        |                          0.8704 |                 6896 |             0.8743 |                    0.8644 |                                0.8781 |                0.8727 |                      0.8481 |
+| onpolicy_s6305  |       4 | all        |                          0.8716 |                 8564 |             0.8743 |                    0.8644 |                                0.8781 |                0.8727 |                      0.8481 |

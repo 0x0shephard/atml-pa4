@@ -1,0 +1,29 @@
+measure,method,s6304,s6305,seed_mean,half_range,source
+"training KL, mean of last 10 updates [nats]",offpolicy,0.11127212693454283,0.11051236524922245,0.11089224609188264,0.00037988084266019073,distill curve
+"training KL, mean of last 10 updates [nats]",onpolicy,0.1859136440229122,0.1902932792676438,0.188103461645278,0.0021898176223658083,distill curve
+teacher bank: forward KL(p‖q) [nats],offpolicy,0.14864245319651354,0.14970703260728443,0.14917474290189897,0.0005322897053854497,align/summary.json tables.bank
+teacher bank: forward KL(p‖q) [nats],onpolicy,0.15564897601490119,0.15245388442113755,0.15405143021801937,0.0015975457968818163,align/summary.json tables.bank
+teacher bank: expected acceptance 1−TV,offpolicy,0.887373418809956,0.8869982648940807,0.8871858418520184,0.00018757695793764073,align/summary.json tables.bank
+teacher bank: expected acceptance 1−TV,onpolicy,0.8788301009894781,0.8820422928569777,0.8804361969232279,0.0016060959337497738,align/summary.json tables.bank
+target_own bank: forward KL(p‖q) [nats],offpolicy,0.15940864444821737,0.1581987729278866,0.158803708688052,0.0006049357601653899,align/summary.json tables.bank
+target_own bank: forward KL(p‖q) [nats],onpolicy,0.1638931203053922,0.16163299926677677,0.16276305978608446,0.0011300605193077101,align/summary.json tables.bank
+target_own bank: expected acceptance 1−TV,offpolicy,0.8880784230489941,0.8880750088364047,0.8880767159426994,1.7071062947127125e-06,align/summary.json tables.bank
+target_own bank: expected acceptance 1−TV,onpolicy,0.8788730474945637,0.8814170653748208,0.8801450564346922,0.0012720089401285217,align/summary.json tables.bank
+exact_spec_original_gamma4 bank: forward KL(p‖q) [nats],offpolicy,0.1478963904735019,0.14699510431186463,0.14744574739268326,0.00045064308081863014,align/summary.json tables.bank
+exact_spec_original_gamma4 bank: forward KL(p‖q) [nats],onpolicy,0.15234449207270123,0.1511516965962608,0.151748094334481,0.0005963977382202196,align/summary.json tables.bank
+exact_spec_original_gamma4 bank: expected acceptance 1−TV,offpolicy,0.8938699213993944,0.8934881961421597,0.893679058770777,0.00019086262861733871,align/summary.json tables.bank
+exact_spec_original_gamma4 bank: expected acceptance 1−TV,onpolicy,0.8861675969481229,0.8881618604797504,0.8871647287139366,0.0009971317658137857,align/summary.json tables.bank
+speculative γ=2: accepted/examined,offpolicy,0.8830151040182388,0.8776208814719726,0.8803179927451057,0.0026971112731331015,spec_final conditions
+speculative γ=2: accepted/examined,onpolicy,0.8681207568972988,0.8703596287703016,0.8692401928338003,0.0011194359365013784,spec_final conditions
+speculative γ=2: measured speedup,offpolicy,0.9859110841607498,0.9723292950692424,0.9791201896149961,0.006790894545753712,spec_final conditions
+speculative γ=2: measured speedup,onpolicy,0.9595872964278813,0.9676402959089893,0.9636137961684352,0.004026499740553968,spec_final conditions
+speculative γ=4: accepted/examined,offpolicy,0.8770386014314209,0.8718369259606373,0.8744377636960291,0.00260083773539177,spec_final conditions
+speculative γ=4: accepted/examined,onpolicy,0.8694369023728014,0.8715553479682392,0.8704961251705203,0.0010592227977189173,spec_final conditions
+speculative γ=4: measured speedup,offpolicy,0.8802480185077679,0.8664238667819133,0.8733359426448406,0.006912075862927303,spec_final conditions
+speculative γ=4: measured speedup,onpolicy,0.8631890714444744,0.8626739174972972,0.8629314944708858,0.00025757697358863574,spec_final conditions
+standalone GSM8K math: accuracy,offpolicy,0.3416666666666667,0.3333333333333333,0.3375,0.00416666666666668,quality
+standalone GSM8K math: accuracy,onpolicy,0.175,0.21666666666666667,0.19583333333333333,0.020833333333333343,quality
+standalone familiar extraction: format_compliance,offpolicy,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,quality
+standalone familiar extraction: format_compliance,onpolicy,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,quality
+standalone held-out extraction: format_compliance,offpolicy,0.85,0.85,0.85,0.0,quality
+standalone held-out extraction: format_compliance,onpolicy,0.8333333333333334,0.85,0.8416666666666667,0.008333333333333304,quality

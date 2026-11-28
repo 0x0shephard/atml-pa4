@@ -1,0 +1,11 @@
+run,description,samples,cells,dof,min_expected_count,chi2,p_value,expected_outcome,observed_outcome,as_expected,accept_per_examined,accept_per_proposed,rounds,bonus_tokens,budget_truncated_tokens,no_token_after_eos
+spec_gamma1,speculative γ=1,100000,27,26,301.0684061895401,25.264244207104813,0.5040598443872303,not rejected,not rejected,True,0.6783210005766593,0.6783210005766593,206361.0,139979.0,46340.0,
+spec_gamma2,speculative γ=2,100000,27,26,301.0684061895401,15.211575158178714,0.9533410732137075,not rejected,not rejected,True,0.7210516956897515,0.6333484680626941,148115.0,80660.0,22479.0,
+spec_gamma3,speculative γ=3,100000,27,26,301.0684061895401,38.68282368920437,0.052261081683215825,not rejected,not rejected,True,0.7034233333333333,0.5627731834219165,147954.0,58981.0,58981.0,
+spec_gamma4,"speculative γ=4 (> length, budget truncation)",100000,27,26,301.0684061895401,31.85139677165055,0.19808072786942346,not rejected,not rejected,True,0.7029733333333333,0.5620609148961121,148069.0,58961.0,58961.0,
+spec_gamma3_eos,"speculative γ=3, EOS variant (symbol 2 = EOS)",100000,15,14,301.0684061895401,12.65113503044984,0.5541586431386847,not rejected,not rejected,True,0.7240464412738645,0.5632216805477378,108718.0,41217.0,118757.0,True
+target_only,target-only reference sampler,100000,27,26,301.0684061895401,17.549377128964267,0.8915480476696531,not rejected,not rejected,True,,,,,,
+negative_control_residual_is_p_gamma2,"negative control: residual := p, γ=2",100000,27,26,301.0684061895401,8439.699828294988,0.0,rejected,rejected,True,0.735401588227748,0.6477942945460643,147359.0,83418.0,25071.0,
+negative_control_residual_is_p_gamma4,"negative control: residual := p, γ=4",100000,27,26,301.0684061895401,14525.53259568867,0.0,rejected,rejected,True,0.7136166666666667,0.5714739508674146,147459.0,61544.0,61544.0,
+draft_only_vs_target_law,draft-only samples vs target law,100000,27,26,301.0684061895401,214275.9079424664,0.0,rejected,rejected,True,,,,,,
+hf_tiny_joint,"HF plumbing: tiny Qwen2 pair, V=6 (EOS=5), γ=2, 2 new tokens",6000,30,29,18.33305515527034,21.75964296743537,0.8300043557677368,not rejected,not rejected,True,0.6584166666666667,,,,,

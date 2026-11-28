@@ -26,7 +26,28 @@ python -m scripts.prefix_banks                                              # CU
 ```
 The resolved upstream revisions are in `data/local_source_revisions.json` (copied to `results/data_prep/`).
 
-**Deviation:** the course `setup_data.py --prefix-banks` passes `generator=` to `model.generate`, which transformers 4.57.1 rejects. `scripts/prefix_banks.py` runs the course function unchanged except that the generator's seed is applied to the global CPU/CUDA RNGs immediately before each `generate` call.
+**Deviations in prefix-bank generation** (`scripts/prefix_banks.py`, recorded in `results/data_prep/prefix_banks_locked.summary.json`):
+- The course `setup_data.py --prefix-banks` passes `generator=` to `model.generate`, which transformers 4.57.1 rejects. The course function runs unchanged except that the generator's seed is applied to the global CPU/CUDA RNGs immediately before each `generate` call.
+- The Qwen checkpoints' `generation_config` sets `repetition_penalty=1.1`, which the course call does not override. It is forced to 1.0 so the teacher and original-draft banks are plain temperature-1 / top-p-1 samples.
+
+## Reproducing each task
+| Task | Commands (CUDA GPU) | Results | Tables and figures |
+|---|---|---|---|
+| 1 | `python -m task1_compress.run fp16 p1_s25 … p2x24_s50`; `--probe p3`, `--probe q3`, `--probe q3p` before the P3/Q3 conditions | `results/task1/<condition>/` | `python -m scripts.collect_task1` → `report/task1/` |
+| 2A | `python -m task2_attention.bench_ops` | `results/task2/A/` | `python -m scripts.collect_task2` → `report/task2/` |
+| 2B | `python -m task2_attention.train_mqar --group all`; `--theory`; `--sweep` | `results/task2/B/` | same |
+| 2C | `python -m task2_attention.kv.run`; `--bench-packing`; `--aggregate-only` after sharded runs | `results/task2/C/` | same |
+| 3 | `distill --build-pool`, `distill --method offpolicy\|onpolicy --seed 6304\|6305`, `merge`, `banks --stage spec_bank\|student_banks\|metrics`, `markov_check`, `spec_eval --stage baseline\|final\|quality` (all `python -m task3_specdec.<module>`); `spec_eval --stage final --aggregate-only` after split runs | `results/task3/` | `python -m scripts.collect_task3` → `report/task3/` |
+
+The exact job definitions (lanes, order, account) are in `experiments/runs.json`; job receipts and per-lane logs are in `results/jobs/`. `report/task*/README.md` maps every table and figure to the result fields it is built from.
+
+## Notes on specific runs
+- **Task 1, Q3:** two allocation units were tried. Block-level (`q3_*`, unit = transformer block) is kept as the first design. Scaling-group level (`q3p_*`, unit = one AWQ input-scale group per block: q/k/v, o, gate/up, down; exact knapsack DP) is the refined design. Both select only on the 32-sequence C4 development set.
+- **Task 1, HellaSwag:** the full 2,000-example evaluation is run where the spec requires it; every condition also has the shared first-512 diagnostic subset (`hs512_*` columns), the only like-for-like column across all conditions.
+- **Task 2C:** KV prompts are longer than their nominal sizes after the chat template (about 2,633 and 5,212 tokens for nominal 2,048 and 4,096); actual lengths are recorded per row.
+- **Task 3 training job** (`results/jobs/t3_train.json`): all distillation runs and the baseline benchmark completed. The job was then marked failed by a supplementary chi-square check (a pooled rare-cell bin below 10 expected counts). Outputs were recovered from the kernel, the pooling was fixed, and `markov_check` was rerun in `t3_eval_a`.
+- **Task 3 evaluation** ran as two jobs (`t3_eval_a`, `t3_eval_b`); the final speculative benchmark is aggregated from both with `spec_eval --stage final --aggregate-only`.
+- **Task 3 peak memory:** per-condition GPU memory in the speculative benchmark is the process peak with all models of that process loaded; it is not separated per draft/γ condition.
 
 ## Running
 Local checks (CPU): `python -m unittest discover -s tests -t .`

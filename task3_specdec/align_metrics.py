@@ -9,7 +9,7 @@ prefix IDs. Breakdowns: bank x workload (math / familiar extraction / held-out e
 original draft; seed dispersion is reported per method.
 
 Distributional consistency check: banks that sample the same target law (target_own vs exact_spec_original_gamma4;
-also the provided teacher bank, see the repetition-penalty note in banks.py) are compared prompt-by-prompt on
+and the teacher bank, generated with repetition_penalty forced to 1.0, see banks.py) are compared prompt-by-prompt on
 target entropy, original-draft TV and response length; a 95% CI that excludes 0 flags a systematic gap.
 The original_draft bank is a positive control that SHOULD differ.
 

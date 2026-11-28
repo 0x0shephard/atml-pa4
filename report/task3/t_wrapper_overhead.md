@@ -1,0 +1,12 @@
+# Unmerged PEFT wrapper vs merged checkpoint timing
+
+Diagnostic only (not the primary speed comparison): 24 math prompts, γ=4, 64 tokens, same seeds; merged_repeat is run after the wrapper to expose drift. Identical accept/examined confirms the same sampled trajectories.
+
+| job   | run             |   gamma |   prompts | path             |   isolated_draft_step_ms |   isolated_target_step_ms |   spec_tokens_per_s |   draft_ms_per_pass |   accept_per_examined |   output_tokens |   draft_ms_ratio_vs_merged |   tokens_per_s_ratio_vs_merged |
+|:------|:----------------|--------:|----------:|:-----------------|-------------------------:|--------------------------:|--------------------:|--------------------:|----------------------:|----------------:|---------------------------:|-------------------------------:|
+| job_a | offpolicy_s6304 |       4 |        24 | merged           |                    28.43 |                     34.07 |               25.83 |               28.03 |                0.8864 |            1536 |                     1      |                         1      |
+| job_a | offpolicy_s6304 |       4 |        24 | unmerged_wrapper |                    43.26 |                     34.07 |               18.44 |               42.92 |                0.8864 |            1536 |                     1.531  |                         0.7138 |
+| job_a | offpolicy_s6304 |       4 |        24 | merged_repeat    |                    28.43 |                     34.07 |               26.03 |               27.81 |                0.8864 |            1536 |                     0.9921 |                         1.008  |
+| job_b | offpolicy_s6304 |       4 |        24 | merged           |                    28.39 |                     33.01 |               26.25 |               27.53 |                0.8864 |            1536 |                     1      |                         1      |
+| job_b | offpolicy_s6304 |       4 |        24 | unmerged_wrapper |                    42.39 |                     33.01 |               18.57 |               42.57 |                0.8864 |            1536 |                     1.546  |                         0.7075 |
+| job_b | offpolicy_s6304 |       4 |        24 | merged_repeat    |                    28.39 |                     33.01 |               26.22 |               27.59 |                0.8864 |            1536 |                     1.002  |                         0.9988 |
