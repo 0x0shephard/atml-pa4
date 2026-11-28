@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795829191.662294     173 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+primary onpolicy_s6305 g2 rep0: 362.0s
+primary onpolicy_s6305 g4 rep0: 388.8s
+primary onpolicy_s6305 g4 rep1: 375.6s
+primary onpolicy_s6305 g2 rep1: 349.0s
+diag onpolicy_s6305 g2 rep0: 108.8s
+diag onpolicy_s6305 g4 rep0: 116.3s
+diag onpolicy_s6305 g4 rep1: 113.7s
+diag onpolicy_s6305 g2 rep1: 110.4s
+onpolicy_s6305|g2        alpha=0.870 speedup=0.968 [0.9522003643829885, 0.9815489773701075] pred(iso)=0.992
+onpolicy_s6305|g4        alpha=0.872 speedup=0.863 [0.8410637495901152, 0.8839671300218066] pred(iso)=0.897
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795831154.533197     171 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+target rep 0 cap 512 79.6s
+target rep 0 cap 32 5.5s
+target rep 1 cap 512 77.0s
+target rep 1 cap 32 5.6s
+original rep 0 cap 512 62.0s
+original rep 0 cap 32 4.3s
+original rep 1 cap 512 67.7s
+original rep 1 cap 32 4.4s
+offpolicy_s6304 rep 0 cap 512 65.6s
+offpolicy_s6304 rep 0 cap 32 3.6s
+offpolicy_s6304 rep 1 cap 512 67.5s
+offpolicy_s6304 rep 1 cap 32 4.2s
+offpolicy_s6305 rep 0 cap 512 66.8s
+offpolicy_s6305 rep 0 cap 32 3.7s
+offpolicy_s6305 rep 1 cap 512 67.3s
+offpolicy_s6305 rep 1 cap 32 4.3s
+onpolicy_s6304 rep 0 cap 512 67.8s
+onpolicy_s6304 rep 0 cap 32 4.0s
+onpolicy_s6304 rep 1 cap 512 67.7s
+onpolicy_s6304 rep 1 cap 32 4.3s
+onpolicy_s6305 rep 0 cap 512 66.9s
+onpolicy_s6305 rep 0 cap 32 3.9s
+onpolicy_s6305 rep 1 cap 512 66.3s
+onpolicy_s6305 rep 1 cap 32 4.3s
+target {'math': 0.592, 'familiar': 0.35, 'heldout': 0.617}
+original {'math': 0.383, 'familiar': 0.3, 'heldout': 0.817}
+offpolicy_s6304 {'math': 0.342, 'familiar': 0.333, 'heldout': 0.817}
+offpolicy_s6305 {'math': 0.333, 'familiar': 0.333, 'heldout': 0.817}
+onpolicy_s6304 {'math': 0.175, 'familiar': 0.333, 'heldout': 0.817}
+onpolicy_s6305 {'math': 0.217, 'familiar': 0.333, 'heldout': 0.8}

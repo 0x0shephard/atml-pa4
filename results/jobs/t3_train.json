@@ -1,0 +1,10 @@
+{
+  "run_id": "t3_train",
+  "status": "complete_recovered",
+  "owner": "jonraza15",
+  "kernel": "jonraza15/pa4-t3-train",
+  "gpu": true,
+  "note": "All distillation runs and the baseline finished; the job failed afterwards in markov_check's supplementary HF-tiny chi-square (pooled rare-cell bin < 10 expected). Outputs recovered from the kernel; markov_check is rerun in t3_eval_a after the pooling fix.",
+  "wall_clock_seconds": 4246.5,
+  "finished": "2026-11-28T06:18:30.963233+05:00"
+}

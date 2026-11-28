@@ -1,0 +1,11 @@
+{
+  "run_id": "t3_eval_b",
+  "status": "complete",
+  "source_sha256": "127da15e911da27cffa30dc1de0320e77a578e45232d47fe8b8aa86a5d39fbf1",
+  "resume_source_sha256": null,
+  "wall_clock_seconds": 4170.531770706177,
+  "owner": "dannyism11",
+  "kernel": "dannyism11/pa4-t3-eval-b",
+  "gpu": true,
+  "finished": "2026-11-28T07:32:42.887768+05:00"
+}

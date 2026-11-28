@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795829191.706144     169 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+primary offpolicy_s6305 g2 rep0: 355.4s
+primary offpolicy_s6305 g4 rep0: 378.2s
+primary onpolicy_s6304 g2 rep0: 353.6s
+primary onpolicy_s6304 g4 rep0: 374.8s
+primary onpolicy_s6304 g4 rep1: 362.5s
+primary onpolicy_s6304 g2 rep1: 345.8s
+primary offpolicy_s6305 g4 rep1: 366.7s
+primary offpolicy_s6305 g2 rep1: 343.8s
+diag offpolicy_s6305 g2 rep0: 105.9s
+diag offpolicy_s6305 g4 rep0: 110.6s
+diag onpolicy_s6304 g2 rep0: 106.9s
+diag onpolicy_s6304 g4 rep0: 110.3s
+diag onpolicy_s6304 g4 rep1: 110.1s
+diag onpolicy_s6304 g2 rep1: 105.9s
+diag offpolicy_s6305 g4 rep1: 111.2s
+diag offpolicy_s6305 g2 rep1: 104.3s
+offpolicy_s6305|g2       alpha=0.878 speedup=0.972 [0.9561376311739015, 0.9873575282595839] pred(iso)=1.008
+offpolicy_s6305|g4       alpha=0.872 speedup=0.866 [0.8463356611161895, 0.885907713475227] pred(iso)=0.905
+onpolicy_s6304|g2        alpha=0.868 speedup=0.960 [0.9449012676625396, 0.9730182402146598] pred(iso)=0.996
+onpolicy_s6304|g4        alpha=0.869 speedup=0.863 [0.8404528181789707, 0.8856426399160501] pred(iso)=0.898

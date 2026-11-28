@@ -1,0 +1,81 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795829193.407146     173 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+exact_spec_original_gamma4 20 / 120
+exact_spec_original_gamma4 40 / 120
+exact_spec_original_gamma4 60 / 120
+exact_spec_original_gamma4 80 / 120
+exact_spec_original_gamma4 100 / 120
+exact_spec_original_gamma4 120 / 120
+exact_spec_original_gamma4 done 3487 rows 432.1 s
+target_own 20 / 120
+target_own 40 / 120
+target_own 60 / 120
+target_own 80 / 120
+target_own 100 / 120
+target_own 120 / 120
+target_own done 3499 rows 405.6 s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795830048.729057     216 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+student_offpolicy_s6304 20 / 120
+student_offpolicy_s6304 40 / 120
+student_offpolicy_s6304 60 / 120
+student_offpolicy_s6304 80 / 120
+student_offpolicy_s6304 100 / 120
+student_offpolicy_s6304 120 / 120
+student_offpolicy_s6304 done 3476 rows 356.9 s
+student_offpolicy_s6305 20 / 120
+student_offpolicy_s6305 40 / 120
+student_offpolicy_s6305 60 / 120
+student_offpolicy_s6305 80 / 120
+student_offpolicy_s6305 100 / 120
+student_offpolicy_s6305 120 / 120
+student_offpolicy_s6305 done 3425 rows 355.3 s
+student_onpolicy_s6304 20 / 120
+student_onpolicy_s6304 40 / 120
+student_onpolicy_s6304 60 / 120
+student_onpolicy_s6304 80 / 120
+student_onpolicy_s6304 100 / 120
+student_onpolicy_s6304 120 / 120
+student_onpolicy_s6304 done 3532 rows 368.7 s
+student_onpolicy_s6305 20 / 120
+student_onpolicy_s6305 40 / 120
+student_onpolicy_s6305 60 / 120
+student_onpolicy_s6305 80 / 120
+student_onpolicy_s6305 100 / 120
+student_onpolicy_s6305 120 / 120
+student_onpolicy_s6305 done 3456 rows 359.8 s
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795831516.539475     238 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+align 100 / 960
+align 200 / 960
+align 300 / 960
+align 400 / 960
+align 500 / 960
+align 600 / 960
+align 700 / 960
+align 800 / 960
+align 900 / 960
+exact_spec_original_gamma4 {'original': 0.8872, 'offpolicy_s6304': 0.8939, 'offpolicy_s6305': 0.8935, 'onpolicy_s6304': 0.8862, 'onpolicy_s6305': 0.8882}
+original_draft {'original': 0.8681, 'offpolicy_s6304': 0.8758, 'offpolicy_s6305': 0.8755, 'onpolicy_s6304': 0.8695, 'onpolicy_s6305': 0.8722}
+student_offpolicy_s6304 {'original': 0.8615, 'offpolicy_s6304': 0.8681, 'offpolicy_s6305': 0.8683, 'onpolicy_s6304': 0.8645, 'onpolicy_s6305': 0.8648}
+student_offpolicy_s6305 {'original': 0.8523, 'offpolicy_s6304': 0.8608, 'offpolicy_s6305': 0.8601, 'onpolicy_s6304': 0.8544, 'onpolicy_s6305': 0.857}
+student_onpolicy_s6304 {'original': 0.8401, 'offpolicy_s6304': 0.8492, 'offpolicy_s6305': 0.8491, 'onpolicy_s6304': 0.8459, 'onpolicy_s6305': 0.8464}
+student_onpolicy_s6305 {'original': 0.8433, 'offpolicy_s6304': 0.8531, 'offpolicy_s6305': 0.8527, 'onpolicy_s6304': 0.8494, 'onpolicy_s6305': 0.8505}
+target_own {'original': 0.8814, 'offpolicy_s6304': 0.8881, 'offpolicy_s6305': 0.8881, 'onpolicy_s6304': 0.8789, 'onpolicy_s6305': 0.8814}
+teacher {'original': 0.8807, 'offpolicy_s6304': 0.8874, 'offpolicy_s6305': 0.887, 'onpolicy_s6304': 0.8788, 'onpolicy_s6305': 0.882}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795831843.709909     171 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+spec_gamma1                                chi2=    25.26 dof=26 p=0.5041
+spec_gamma2                                chi2=    15.21 dof=26 p=0.9533
+spec_gamma3                                chi2=    38.68 dof=26 p=0.05226
+spec_gamma4                                chi2=    31.85 dof=26 p=0.1981
+target_only                                chi2=    17.55 dof=26 p=0.8915
+draft_only_vs_target_law                   chi2=214275.91 dof=26 p=0
+negative_control_residual_is_p_gamma2      chi2=  8439.70 dof=26 p=0
+negative_control_residual_is_p_gamma4      chi2= 14525.53 dof=26 p=0
+spec_gamma3_eos                            chi2=    12.65 dof=14 p=0.5542
+hf_tiny_joint chi2=21.76 dof=29 p=0.83
+cache all_pass True | overall True

@@ -142,6 +142,13 @@ def chi_square(samples, law, min_expected=10.0, pool=False):
             pooled = int(rare.sum())
             obs = np.append(obs[~rare], obs[rare].sum())
             exp = np.append(exp[~rare], exp[rare].sum())
+            # The pooled bin can itself fall short: keep merging in the smallest remaining cell.
+            while exp[-1] < min_expected and len(exp) > 2:
+                j = int(np.argmin(exp[:-1]))
+                obs[-1] += obs[j]
+                exp[-1] += exp[j]
+                obs, exp = np.delete(obs, j), np.delete(exp, j)
+                pooled += 1
     assert exp.min() >= min_expected, f"expected count {exp.min():.2f} < {min_expected}"
     stat, pval = chisquare(obs, exp)
     table = [{"sequence": list(k), "exact_prob": law[k], "empirical_freq": counts[k] / n, "count": counts[k],

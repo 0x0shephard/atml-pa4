@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795829193.400830     174 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+primary original g2 rep0: 348.7s
+primary original g4 rep0: 378.5s
+primary offpolicy_s6304 g2 rep0: 345.1s
+primary offpolicy_s6304 g4 rep0: 366.0s
+primary offpolicy_s6304 g4 rep1: 354.2s
+primary offpolicy_s6304 g2 rep1: 334.2s
+primary original g4 rep1: 366.3s
+primary original g2 rep1: 348.1s
+diag original g2 rep0: 104.0s
+diag original g4 rep0: 111.2s
+diag offpolicy_s6304 g2 rep0: 102.8s
+diag offpolicy_s6304 g4 rep0: 109.1s
+diag offpolicy_s6304 g4 rep1: 108.7s
+diag offpolicy_s6304 g2 rep1: 102.8s
+diag original g4 rep1: 108.3s
+diag original g2 rep1: 104.9s
+original|g2              alpha=0.859 speedup=0.953 [0.9365276729634937, 0.9688301947295807] pred(iso)=0.959
+original|g4              alpha=0.855 speedup=0.843 [0.8205153385452881, 0.8648473689131275] pred(iso)=0.844
+offpolicy_s6304|g2       alpha=0.883 speedup=0.986 [0.9717397791259264, 0.998817697659609] pred(iso)=0.994
+offpolicy_s6304|g4       alpha=0.877 speedup=0.880 [0.8588833390759998, 0.901119881697462] pred(iso)=0.892

@@ -532,17 +532,17 @@
       "not_before": "2026-11-28T05:02:00+05:00"
     },
     {
-      "id": "t3_eval",
+      "id": "t3_eval_a",
+      "account": "jonraza15",
       "gpu": true,
-      "est_gpu_hours": 3.0,
+      "est_gpu_hours": 1.5,
       "course_data": true,
       "tests": "test_task3*.py",
       "depends_on": [
         "t3_train",
         "data_banks"
       ],
-      "hold": true,
-      "description": "Merge adapters; speculative/own-student banks and alignment metrics; standalone quality; final speculative benchmark.",
+      "description": "Merge adapters; exact-speculative/target-own/own-student banks and alignment metrics; Markov chi-square rerun; final speculative benchmark for original + offpolicy_s6304.",
       "setup": [
         [
           "-m",
@@ -576,17 +576,7 @@
           ],
           [
             "-m",
-            "task3_specdec.spec_eval",
-            "--stage",
-            "quality"
-          ],
-          [
-            "-m",
-            "task3_specdec.spec_eval",
-            "--stage",
-            "final",
-            "--drafts",
-            "original"
+            "task3_specdec.markov_check"
           ]
         ],
         [
@@ -596,15 +586,69 @@
             "--stage",
             "final",
             "--drafts",
-            "offpolicy_s6304",
-            "offpolicy_s6305",
-            "onpolicy_s6304",
-            "onpolicy_s6305"
+            "original",
+            "offpolicy_s6304"
           ]
         ]
       ],
       "artifacts": [
-        "results/task3"
+        "results/task3/align",
+        "results/task3/markov_check/summary.json"
+      ]
+    },
+    {
+      "id": "t3_eval_b",
+      "account": "dannyism11",
+      "gpu": true,
+      "est_gpu_hours": 1.2,
+      "course_data": true,
+      "tests": "test_task3*.py",
+      "depends_on": [
+        "t3_train"
+      ],
+      "description": "Merge adapters; final speculative benchmark for offpolicy_s6305/onpolicy_s6304/onpolicy_s6305; standalone answer quality.",
+      "setup": [
+        [
+          "-m",
+          "scripts.stage_task3",
+          "restore"
+        ],
+        [
+          "-m",
+          "task3_specdec.merge"
+        ]
+      ],
+      "lanes": [
+        [
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "final",
+            "--drafts",
+            "offpolicy_s6305",
+            "onpolicy_s6304"
+          ]
+        ],
+        [
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "final",
+            "--drafts",
+            "onpolicy_s6305"
+          ],
+          [
+            "-m",
+            "task3_specdec.spec_eval",
+            "--stage",
+            "quality"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task3/quality/summary.json"
       ]
     }
   ]

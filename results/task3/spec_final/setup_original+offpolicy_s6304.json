@@ -1,0 +1,241 @@
+{
+  "drafts": [
+    "original",
+    "offpolicy_s6304"
+  ],
+  "gammas": [
+    2,
+    4
+  ],
+  "cuda_visible_devices": "1",
+  "warmup": {
+    "target_only_call0": {
+      "prefill": 0.19146830900001532,
+      "target_forward": 0.6252540150004506,
+      "sampling": 0.06171790899986718,
+      "total": 0.8798424179999529,
+      "host_overhead": 0.0014021849996197489
+    },
+    "spec|original|g2|call0": {
+      "prefill": 0.07111946800011992,
+      "draft": 0.30224129399994126,
+      "verify": 0.19566000099985104,
+      "accept": 0.019853577000048972,
+      "cache": 0.0009061000001793218,
+      "total": 0.5905588070000931,
+      "host_overhead": 0.0007783669999525955
+    },
+    "spec|original|g4|call0": {
+      "prefill": 0.07153213700007655,
+      "draft": 0.5409577929999614,
+      "verify": 0.16045002899988958,
+      "accept": 0.0034618460000501727,
+      "cache": 0.0014506500000379674,
+      "total": 0.7784532189999709,
+      "host_overhead": 0.0006007639999552339
+    },
+    "spec|offpolicy_s6304|g2|call0": {
+      "prefill": 0.06971040299993092,
+      "draft": 0.2947079399999666,
+      "verify": 0.18886409200001708,
+      "accept": 0.004293831000154569,
+      "cache": 0.0008193710001478394,
+      "total": 0.559042737000027,
+      "host_overhead": 0.0006470999998100524
+    },
+    "spec|offpolicy_s6304|g4|call0": {
+      "prefill": 0.06890360600016265,
+      "draft": 0.3482378060001565,
+      "verify": 0.12756609399980334,
+      "accept": 0.002639981000015723,
+      "cache": 0.0006000370001402189,
+      "total": 0.5484496290000607,
+      "host_overhead": 0.0005021049997822047
+    },
+    "target_only_call1": {
+      "prefill": 0.038682023999967896,
+      "target_forward": 0.5365363110000771,
+      "sampling": 0.004796460000306979,
+      "total": 0.5811542830000462,
+      "host_overhead": 0.0011394879996942109
+    },
+    "spec|original|g2|call1": {
+      "prefill": 0.07060107200004495,
+      "draft": 0.2957472250000137,
+      "verify": 0.1918170569999802,
+      "accept": 0.004508313000087583,
+      "cache": 0.0009271560001025136,
+      "total": 0.5642930980000074,
+      "host_overhead": 0.0006922749997784194
+    },
+    "spec|original|g4|call1": {
+      "prefill": 0.07239139900002556,
+      "draft": 0.3446180649999633,
+      "verify": 0.12569665199987412,
+      "accept": 0.0027714169999626392,
+      "cache": 0.000628859000016746,
+      "total": 0.5465676229999872,
+      "host_overhead": 0.000461231000144835
+    },
+    "spec|offpolicy_s6304|g2|call1": {
+      "prefill": 0.06884731900004226,
+      "draft": 0.2942732279999518,
+      "verify": 0.18838098000003356,
+      "accept": 0.004044992000103775,
+      "cache": 0.0008436990001428057,
+      "total": 0.5570295150000675,
+      "host_overhead": 0.0006392969997932596
+    },
+    "spec|offpolicy_s6304|g4|call1": {
+      "prefill": 0.06967964099999335,
+      "draft": 0.3451063970001087,
+      "verify": 0.12775079900018227,
+      "accept": 0.0026905350000561157,
+      "cache": 0.0006906330000902017,
+      "total": 0.5464122409999845,
+      "host_overhead": 0.0004942359995538936
+    }
+  },
+  "costs": {
+    "per_context": [
+      {
+        "context_tokens": 47,
+        "target_step_ms": 32.4159600000371,
+        "target_verify_g2_ms": 30.531712500021513,
+        "target_verify_g4_ms": 31.173976000047787,
+        "draft_step_ms|original": 27.958795500012457,
+        "draft_step_ms|offpolicy_s6304": 27.717571500033955
+      },
+      {
+        "context_tokens": 57,
+        "target_step_ms": 31.961531499973717,
+        "target_verify_g2_ms": 31.416443000011895,
+        "target_verify_g4_ms": 31.718744500039975,
+        "draft_step_ms|original": 28.360397500023282,
+        "draft_step_ms|offpolicy_s6304": 29.484736000028988
+      },
+      {
+        "context_tokens": 151,
+        "target_step_ms": 33.63051099995573,
+        "target_verify_g2_ms": 31.540830000039932,
+        "target_verify_g4_ms": 31.386502000032124,
+        "draft_step_ms|original": 29.215384000053746,
+        "draft_step_ms|offpolicy_s6304": 27.94487549999758
+      },
+      {
+        "context_tokens": 256,
+        "target_step_ms": 31.758312000022215,
+        "target_verify_g2_ms": 30.79298049993895,
+        "target_verify_g4_ms": 30.684551499973622,
+        "draft_step_ms|original": 26.938074999918626,
+        "draft_step_ms|offpolicy_s6304": 26.76654550003832
+      },
+      {
+        "context_tokens": 512,
+        "target_step_ms": 31.564945500065278,
+        "target_verify_g2_ms": 32.70085949998247,
+        "target_verify_g4_ms": 32.24905599995509,
+        "draft_step_ms|original": 28.026522999994086,
+        "draft_step_ms|offpolicy_s6304": 27.77888849999499
+      }
+    ],
+    "unit": "ms (median of repeats, CUDA-synchronized)",
+    "repeats": 10,
+    "v_g2": 0.9696038158425236,
+    "v_g4": 0.9661896230489881,
+    "c|original": 0.8687166246178122,
+    "c|offpolicy_s6304": 0.8550594059223368
+  },
+  "memory": {
+    "target_weights_mb": 2944.4013671875,
+    "target_only_increment_mb": 48.01171875,
+    "draft_weights_mb|original": 942.292724609375,
+    "spec_increment_mb|original|g2": 49.58642578125,
+    "spec_increment_mb|original|g4": 49.58642578125,
+    "draft_weights_mb|offpolicy_s6304": 942.292724609375,
+    "spec_increment_mb|offpolicy_s6304|g2": 49.58642578125,
+    "spec_increment_mb|offpolicy_s6304|g4": 49.58642578125,
+    "note": "peak allocated = resident weights of the models used + increment"
+  },
+  "tokenizer_check": {
+    "agree": true,
+    "checked": [
+      {
+        "prompt": "Example 123",
+        "plain_ids_equal": true,
+        "chat_ids_equal": true
+      },
+      {
+        "prompt": "Hello there",
+        "plain_ids_equal": true,
+        "chat_ids_equal": true
+      },
+      {
+        "prompt": "A complicated example with 𝜋",
+        "plain_ids_equal": true,
+        "chat_ids_equal": true
+      },
+      {
+        "prompt": "Natalia sold clips to 48 of her friends in April. How many clips?",
+        "plain_ids_equal": true,
+        "chat_ids_equal": true
+      },
+      {
+        "prompt": "Read this report date: May 25, 2020. Return only the month.",
+        "plain_ids_equal": true,
+        "chat_ids_equal": true
+      }
+    ],
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "example_chat_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExample 123<|im_end|>\n<|im_start|>assistant\n"
+  },
+  "provenance": {
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.1",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.10.1",
+      "peft": "0.17.1",
+      "datasets": "3.6.0",
+      "numpy": "2.1.3"
+    },
+    "python": "3.13.16",
+    "gpu": {
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "total_memory_gb": 14.56,
+      "count": 1,
+      "cuda": "13.0",
+      "cudnn": 92700
+    },
+    "revisions": {
+      "repos": {
+        "c4": "allenai/c4",
+        "wikitext": "Salesforce/wikitext",
+        "hellaswag": "Rowan/hellaswag",
+        "gsm8k": "openai/gsm8k",
+        "model_base": "Qwen/Qwen2.5-1.5B",
+        "model_target": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_draft": "Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "revisions": {
+        "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+        "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+        "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+        "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+        "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+      }
+    },
+    "git_commit": null,
+    "source_sha256": "db184fee4d47677451e02b4a6516bdb13f6d9cb693e467f2a79febd11f1a1b92",
+    "seed": 6304,
+    "time": "2026-11-28T01:27:09+0000",
+    "task": "task3_spec_final"
+  }
+}
