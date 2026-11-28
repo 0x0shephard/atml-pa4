@@ -196,7 +196,152 @@ def main():
     (OUT / "summary.md").write_text(df.round(4).to_markdown())
     write_json(OUT / "bootstrap.json", bootstraps(args.root, summaries))
     figures(args.root, df, summaries)
+    extras(args.root, summaries)
     print(df.round(3).to_string())
+
+
+
+
+# ------------------------------------------------------------------ extra evidence tables
+
+QUAL_CONFIGS = ["fp16", "p1_s50", "p2_s50", "p3_s50", "p2x24_s50", "q1_b3", "q2_b3", "q3_int3", "q3p_int3"]
+
+
+def bootstrap_table(boot):
+    rows = []
+    for pair, metrics in boot.items():
+        for metric, v in metrics.items():
+            rows.append({"comparison (b - a)": pair, "metric": metric, "diff": v["diff"],
+                         "ci95_low": v["ci95"][0], "ci95_high": v["ci95"][1],
+                         "n": v.get("n", v.get("windows")), "resamples": v["resamples"],
+                         "ci_excludes_0": not (v["ci95"][0] <= 0 <= v["ci95"][1])})
+    df = pd.DataFrame(rows)
+    df.to_csv(OUT / "bootstrap.csv", index=False)
+    (OUT / "bootstrap.md").write_text(
+        "# Paired 95% bootstrap intervals (2,000 resamples)\n\nPerplexity: whole evaluation windows resampled, "
+        "pooled token NLL recomputed, then exponentiated. HellaSwag: examples resampled over the shared paired "
+        "subset (first 2000 when both conditions ran the full set, else the first 512).\n\n"
+        + df.round(4).to_markdown(index=False))
+
+
+def budget_table(root, summaries):
+    root = Path(root)
+    rows = []
+    for t in (50, 75):
+        f = root / f"p3_s{t}" / "summary.json"
+        if f.exists():
+            st = read_json(f)["storage"]
+            ref = summaries.get(f"p2_s{t}", {}).get("storage", {})
+            rows.append({"allocation": f"P3 {t}%", "unit": "eligible zeros", "achieved": st["eligible_zeros"],
+                         "target": ref.get("eligible_zeros"), "matched": st["eligible_zeros"] == ref.get("eligible_zeros"),
+                         "achieved_sparsity": st["eligible_sparsity"]})
+    for probe, label in (("q3_probe", "Q3 per block"), ("q3p_probe", "Q3 per scaling group")):
+        for b in ("int4", "int3"):
+            f = root / probe / f"allocation_{b}.json"
+            if f.exists():
+                a = read_json(f)
+                rows.append({"allocation": f"{label} @ {b.upper()} budget", "unit": "packed eligible bytes",
+                             "achieved": a["eligible_bytes"], "target": a["budget_eligible_bytes"],
+                             "matched": a["eligible_bytes"] <= a["budget_eligible_bytes"],
+                             "bit_counts": json.dumps(a["counts"])})
+    df = pd.DataFrame(rows)
+    df.to_csv(OUT / "budget_checks.csv", index=False)
+    (OUT / "budget_checks.md").write_text(
+        "# Matched-budget checks\n\nPruning: P3 must zero exactly as many eligible weights as P1/P2. Quantization: "
+        "Q3 packed eligible bytes (codes + FP16 scales + uint8 zero-points) must not exceed the uniform Q2 budget; "
+        "non-eligible FP16 parameters are identical across conditions.\n\n" + df.to_markdown(index=False))
+
+
+def selection_table(root):
+    root = Path(root)
+    lines = ["# Selection effort (C4 development set only)\n"]
+    f = root / "p3_select" / "candidates.json"
+    if f.exists():
+        c = read_json(f)
+        df = pd.DataFrame([{"target": x["target"], "M": x["M"] if x["M"] is not None else "uniform",
+                            "lambda": x["lambda"], "dev_ppl": x["dev"]["ppl"],
+                            "min_block_sparsity": min(x["block_sparsity"]), "max_block_sparsity": max(x["block_sparsity"])}
+                           for x in c["candidates"]])
+        df.to_csv(OUT / "p3_candidates.csv", index=False)
+        lines += [f"## P3 grid (outlier statistics {c['stats_seconds']:.0f} s; whole search {c['seconds']:.0f} s)\n",
+                  "The lowest development NLL per target was selected before any test evaluation.\n",
+                  df.round(4).to_markdown(index=False), ""]
+    for probe, label in (("q3_probe", "Q3 per block"), ("q3p_probe", "Q3 per scaling group")):
+        f = root / probe / "sensitivity.json"
+        if f.exists():
+            s = read_json(f)
+            lines += [f"## {label} sensitivity probe: {s['seconds']:.0f} s, FP16 dev PPL {s['fp16_dev']['ppl']:.3f}\n"]
+    (OUT / "selection_effort.md").write_text("\n".join(lines))
+
+
+def qualitative(root):
+    """Fixed, rule-based selection on the shared first-512 HellaSwag subset (no cherry-picking):
+    (a) the 3 lowest-order examples FP16 gets right but P2-50% gets wrong; (b) the 3 lowest-order examples FP16 gets
+    right but Q2-INT3 gets wrong; (c) the 2 lowest-order examples where FP16 is wrong but some compressed model is right;
+    (d) the 2 lowest-order examples every configuration gets right."""
+    from common.lm_scoring import hellaswag_docs
+    root = Path(root)
+    configs = [c for c in QUAL_CONFIGS if (root / c / "per_example_hellaswag.jsonl.gz").exists()]
+    rows = {c: per_example(root, c, "hellaswag")[:512] for c in configs}
+    docs = hellaswag_docs(512)
+    ok = lambda c, i: rows[c][i]["acc_norm"] == 1
+    n = 512
+    picks = []
+    rules = [("FP16 right, P2 50% wrong", lambda i: ok("fp16", i) and not ok("p2_s50", i), 3),
+             ("FP16 right, Q2 INT3 wrong", lambda i: ok("fp16", i) and not ok("q2_b3", i), 3),
+             ("FP16 wrong, a compressed model right", lambda i: not ok("fp16", i) and any(ok(c, i) for c in configs[1:]), 2),
+             ("all configurations right", lambda i: all(ok(c, i) for c in configs), 2)]
+    for name, rule, k in rules:
+        chosen = [i for i in range(n) if rule(i) and i not in [p for _, p in picks]][:k]
+        picks += [(name, i) for i in chosen]
+    lines = ["# Qualitative HellaSwag cases\n", qualitative.__doc__.split("\n", 1)[1].strip(), "",
+             "Scores are length-normalised log-likelihoods (sum over continuation tokens / characters); "
+             "the predicted ending (acc_norm) is marked *, the gold ending is in bold.\n"]
+    for name, i in picks:
+        d = docs[i]
+        lines.append(f"## order {d['order']} — {name}\n\n**Context:** {d['query']}\n")
+        header = "| ending | " + " | ".join(configs) + " |"
+        lines += [header, "|" + "---|" * (len(configs) + 1)]
+        for j, ending in enumerate(d["choices"]):
+            text = ending[:70] + ("…" if len(ending) > 70 else "")
+            text = f"**{text}**" if j == d["label"] else text
+            cells = []
+            for c in configs:
+                r = rows[c][i]
+                score = r["loglik"][j] / len(ending)
+                cells.append(f"{score:.3f}{'*' if r['pred_norm'] == j else ''}")
+            lines.append(f"| {text} | " + " | ".join(cells) + " |")
+        lines.append("")
+    (OUT / "qualitative_hellaswag.md").write_text("\n".join(lines))
+
+
+def write_readme():
+    (OUT / "README.md").write_text("""# Task 1 report outputs
+
+Generated by `python -m scripts.collect_task1` from `results/task1/`.
+
+| File | Contents | Source |
+|---|---|---|
+| summary.csv / summary.md | every condition: WikiText-2 / C4 PPL and NLL, HellaSwag (full or first-512 per spec, plus shared first-512 `hs512_*`), sparsity, nominal/effective bits, packed or sparse-16 bytes, calibration error, compression time, prefill/decode latency, peak memory | `<cond>/summary.json`, `per_example_hellaswag.jsonl.gz` |
+| bootstrap.json / bootstrap.csv / bootstrap.md | paired 95% bootstrap CIs (P3-P2, Q3-Q2, Q2-Q1, refined Q3 comparisons, and every condition vs FP16) | `<cond>/per_example_*.jsonl.gz` |
+| budget_checks.md | matched sparsity / packed-byte budgets for P3 and both Q3 designs | `p3_s*/summary.json`, `q3*_probe/allocation_*.json` |
+| selection_effort.md, p3_candidates.csv | P3 (M, lambda) grid on the dev set; probe run times | `p3_select/candidates.json`, `q3*_probe/sensitivity.json` |
+| qualitative_hellaswag.md | rule-selected HellaSwag cases with per-ending scores across configurations | `<cond>/per_example_hellaswag.jsonl.gz`, locked HellaSwag data |
+| pruning_quality_vs_sparsity.png | PPL vs eligible sparsity for P1/P2/P3 | summaries |
+| quant_quality_vs_bytes.png | PPL vs packed model bytes for Q1/Q2/Q3 | summaries |
+| calib_error_vs_heldout.png | calibration output error vs held-out WikiText-2 dNLL | summaries |
+| p3_sensitivity_allocation.png | OWL outlier ratio per block and the selected block sparsities | `p3_select/` |
+| q3_sensitivity_allocation.png | per-block bit sensitivity heatmap and assigned bits | `q3_probe/` |
+| q3p_sensitivity_allocation.png | per-(block, scaling group) bit sensitivity and assigned bits | `q3p_probe/` |
+""")
+
+
+def extras(root, summaries):
+    bootstrap_table(read_json(OUT / "bootstrap.json"))
+    budget_table(root, summaries)
+    selection_table(root)
+    qualitative(root)
+    write_readme()
 
 
 if __name__ == "__main__":
