@@ -1,0 +1,639 @@
+{
+  "rows": [
+    {
+      "variant": "dense",
+      "forced_backend": null,
+      "errors": {
+        "out": {
+          "max_abs": 0.001476287841796875,
+          "mean_abs": 4.2047489841934294e-05,
+          "rel_fro": 0.0005123283481225371,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.0015758275985717773,
+          "mean_abs": 4.5735680032521486e-05,
+          "rel_fro": 0.0006573355058208108,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.002185344696044922,
+          "mean_abs": 3.702335015987046e-05,
+          "rel_fro": 0.0006569951656274498,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0020809173583984375,
+          "mean_abs": 3.367387398611754e-05,
+          "rel_fro": 0.0005193025572225451,
+          "finite": true
+        }
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          2.5589550000404415,
+          2.538680000043314,
+          2.5349439999899914,
+          2.5410190000911825,
+          2.5393439998424583,
+          2.606450000030236,
+          2.544874000022901,
+          2.5382989999798156,
+          2.536405000000741,
+          2.537294999910955
+        ],
+        "median_ms": 2.539011999942886,
+        "mean_ms": 2.5476264999952036,
+        "std_ms": 0.020661374760481892,
+        "peak_allocated_mb": 133.34375,
+        "peak_reserved_mb": 168.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          8.322368999870378,
+          8.308427999963897,
+          8.29445600015788,
+          8.297061000121175,
+          8.30660000019634,
+          8.295830999941245,
+          8.31072200003291,
+          8.321585999965464,
+          8.29768099993089,
+          8.290006999914112
+        ],
+        "median_ms": 8.302140500063615,
+        "mean_ms": 8.304474100009429,
+        "std_ms": 0.010759629824112205,
+        "peak_allocated_mb": 265.328125,
+        "peak_reserved_mb": 312.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "tiled",
+      "forced_backend": null,
+      "errors": {
+        "out": {
+          "max_abs": 0.0015306472778320312,
+          "mean_abs": 4.406911466503516e-05,
+          "rel_fro": 0.0005369952996261418,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.0015010833740234375,
+          "mean_abs": 3.597461909521371e-05,
+          "rel_fro": 0.0005185098852962255,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.0012699216604232788,
+          "mean_abs": 2.927053537860047e-05,
+          "rel_fro": 0.0005193549441173673,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0020809173583984375,
+          "mean_abs": 3.1383533496409655e-05,
+          "rel_fro": 0.0004840213805437088,
+          "finite": true
+        }
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          22.580979999929696,
+          23.293422000051578,
+          23.103468000044813,
+          23.60712099994089,
+          22.860711000021183,
+          22.988397999824883,
+          22.496720999924946,
+          22.60886399994888,
+          22.454827999808913,
+          22.578974999987622
+        ],
+        "median_ms": 22.734787499985032,
+        "mean_ms": 22.85734879994834,
+        "std_ms": 0.3657553597990561,
+        "peak_allocated_mb": 42.5703125,
+        "peak_reserved_mb": 70.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          45.07003599997006,
+          45.548987999836754,
+          45.82478199995421,
+          45.95429999994849,
+          46.08980700004395,
+          48.41850299999351,
+          46.45050099998116,
+          51.205060000029334,
+          47.75629199980358,
+          50.30208900006983
+        ],
+        "median_ms": 46.27015400001255,
+        "mean_ms": 47.26203579996309,
+        "std_ms": 1.9979751065897382,
+        "peak_allocated_mb": 50.5625,
+        "peak_reserved_mb": 74.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "tiled_autograd",
+      "forced_backend": null,
+      "errors": {
+        "out": {
+          "max_abs": 0.0015306472778320312,
+          "mean_abs": 4.406911466503516e-05,
+          "rel_fro": 0.0005369952996261418,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.0018062591552734375,
+          "mean_abs": 5.6876466260291636e-05,
+          "rel_fro": 0.0007941647781990469,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.004059553146362305,
+          "mean_abs": 4.566883580991998e-05,
+          "rel_fro": 0.0008213999681174755,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0020809173583984375,
+          "mean_abs": 3.968873716075905e-05,
+          "rel_fro": 0.0006098488229326904,
+          "finite": true
+        }
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          22.938109999813605,
+          23.14877300000262,
+          24.530593000008594,
+          23.222177999969063,
+          23.019477999923765,
+          23.10005000003912,
+          23.029525000083595,
+          23.992249999992055,
+          22.93021100012993,
+          23.54938099983883
+        ],
+        "median_ms": 23.12441150002087,
+        "mean_ms": 23.346054899980118,
+        "std_ms": 0.5022960288102748,
+        "peak_allocated_mb": 42.5703125,
+        "peak_reserved_mb": 70.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          67.06349000000955,
+          67.66855600017152,
+          67.4817389999589,
+          67.98522999997658,
+          70.80923200010147,
+          67.38641699985237,
+          67.80575299990232,
+          67.55970699987301,
+          67.56524100001116,
+          67.64608999992561
+        ],
+        "median_ms": 67.60566549996838,
+        "mean_ms": 67.89714549997825,
+        "std_ms": 0.9982010953769523,
+        "peak_allocated_mb": 100.51953125,
+        "peak_reserved_mb": 128.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "sdpa_default",
+      "forced_backend": null,
+      "errors": {
+        "out": {
+          "max_abs": 0.001085042953491211,
+          "mean_abs": 1.9382092432351783e-05,
+          "rel_fro": 0.00024739373475313187,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.0013112756423652172,
+          "mean_abs": 2.5099190679611638e-05,
+          "rel_fro": 0.0003770360490307212,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.001718282699584961,
+          "mean_abs": 1.985677590710111e-05,
+          "rel_fro": 0.00036932193324901164,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0020809173583984375,
+          "mean_abs": 1.6850754036568105e-05,
+          "rel_fro": 0.00028521812055259943,
+          "finite": true
+        }
+      },
+      "backend": {
+        "dispatched": [
+          "efficient"
+        ],
+        "op_and_kernel_names": [
+          "ScaledDotProductEfficientAttentionBackward0",
+          "aten::_efficient_attention_backward",
+          "aten::_efficient_attention_forward",
+          "aten::_scaled_dot_product_efficient_attention",
+          "aten::_scaled_dot_product_efficient_attention_backward",
+          "aten::scaled_dot_product_attention",
+          "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+          "fmha_cutlassB_f16_aligned_64x64_k64_sm75(PyTorchMemEffAttention::AttentionBackwardKernel<cutlass::arch::Sm75, cutlass::half_t, true, false, false, 64, 64, 64, false>::Params)",
+          "fmha_cutlassF_f16_aligned_64x64_rf_sm75(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm75, true, 64, 64, 64, true, true>::Params)"
+        ]
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          0.2467409999553638,
+          0.24051700006566534,
+          0.23929500002850546,
+          0.2370059999066143,
+          0.23633199998585042,
+          0.2377839998644049,
+          0.2367730000969459,
+          0.24676399993950326,
+          0.23566200002278492,
+          0.23625300013918604
+        ],
+        "median_ms": 0.2373949998855096,
+        "mean_ms": 0.23931270000048244,
+        "std_ms": 0.0039728324166981065,
+        "peak_allocated_mb": 37.25,
+        "peak_reserved_mb": 66.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          1.0594310001579288,
+          1.0310220000064874,
+          1.0035539999080356,
+          1.0243660001378885,
+          1.0313780001069972,
+          1.0509159999401163,
+          0.9867759999906411,
+          0.9881959999802348,
+          1.013171999829865,
+          0.9864070000276115
+        ],
+        "median_ms": 1.0187689999838767,
+        "mean_ms": 1.0175218000085806,
+        "std_ms": 0.025060135969166796,
+        "peak_allocated_mb": 43.314453125,
+        "peak_reserved_mb": 70.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "sdpa_force_math",
+      "forced_backend": "MATH",
+      "errors": {
+        "out": {
+          "max_abs": 0.0008680820465087891,
+          "mean_abs": 1.3410854080575518e-05,
+          "rel_fro": 0.00020022422540932894,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.000675201416015625,
+          "mean_abs": 1.2397187674650922e-05,
+          "rel_fro": 0.00020663041505031288,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.0007917881011962891,
+          "mean_abs": 9.950108506018296e-06,
+          "rel_fro": 0.00020707020303234458,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0018253326416015625,
+          "mean_abs": 1.0584835763438605e-05,
+          "rel_fro": 0.00020642441813834012,
+          "finite": true
+        }
+      },
+      "backend": {
+        "dispatched": [
+          "math"
+        ],
+        "op_and_kernel_names": [
+          "SafeSoftmaxBackward0",
+          "aten::_safe_softmax",
+          "aten::_scaled_dot_product_attention_math",
+          "aten::_softmax",
+          "aten::_softmax_backward_data",
+          "aten::scaled_dot_product_attention",
+          "aten::softmax",
+          "autograd::engine::evaluate_function: SafeSoftmaxBackward0",
+          "void (anonymous namespace)::softmax_warp_backward<float, float, float, 10, false, false>(float*, float const*, float const*, int, int, int, bool const*)",
+          "void (anonymous namespace)::softmax_warp_forward<float, float, float, 10, false, false>(float*, float const*, int, int, int, bool const*, int, bool)"
+        ]
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          2.542622999953892,
+          2.534242000137965,
+          2.5299480000740004,
+          2.5243070001579326,
+          2.5167750000036904,
+          2.6169879999997647,
+          2.5356179999107553,
+          2.565429000014774,
+          2.5280269999257143,
+          2.5201949999882345
+        ],
+        "median_ms": 2.5320950001059828,
+        "mean_ms": 2.5414152000166723,
+        "std_ms": 0.02834660335635221,
+        "peak_allocated_mb": 120.25830078125,
+        "peak_reserved_mb": 128.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          5.060327999899528,
+          5.060734999915439,
+          5.064527000058661,
+          5.083125000055588,
+          5.086232999929052,
+          5.085434999955396,
+          5.076690000123563,
+          4.55281700010346,
+          4.515149999861023,
+          4.5379129999219
+        ],
+        "median_ms": 5.06263099998705,
+        "mean_ms": 4.912295299982361,
+        "std_ms": 0.24711813822362058,
+        "peak_allocated_mb": 171.25,
+        "peak_reserved_mb": 190.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "sdpa_force_flash_attention",
+      "forced_backend": "FLASH_ATTENTION",
+      "errors_by_part": {
+        "correctness": "RuntimeError: No available kernel. Aborting execution."
+      },
+      "status": "unsupported",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "sdpa_force_efficient_attention",
+      "forced_backend": "EFFICIENT_ATTENTION",
+      "errors": {
+        "out": {
+          "max_abs": 0.001085042953491211,
+          "mean_abs": 1.9382092432351783e-05,
+          "rel_fro": 0.00024739373475313187,
+          "finite": true
+        },
+        "dq": {
+          "max_abs": 0.0013112756423652172,
+          "mean_abs": 2.509907790226862e-05,
+          "rel_fro": 0.00037702900590375066,
+          "finite": true
+        },
+        "dk": {
+          "max_abs": 0.001718282699584961,
+          "mean_abs": 1.985677590710111e-05,
+          "rel_fro": 0.00036932193324901164,
+          "finite": true
+        },
+        "dv": {
+          "max_abs": 0.0020809173583984375,
+          "mean_abs": 1.6850754036568105e-05,
+          "rel_fro": 0.00028521812055259943,
+          "finite": true
+        }
+      },
+      "backend": {
+        "dispatched": [
+          "efficient"
+        ],
+        "op_and_kernel_names": [
+          "ScaledDotProductEfficientAttentionBackward0",
+          "aten::_efficient_attention_backward",
+          "aten::_efficient_attention_forward",
+          "aten::_scaled_dot_product_efficient_attention",
+          "aten::_scaled_dot_product_efficient_attention_backward",
+          "aten::scaled_dot_product_attention",
+          "autograd::engine::evaluate_function: ScaledDotProductEfficientAttentionBackward0",
+          "fmha_cutlassB_f16_aligned_64x64_k64_sm75(PyTorchMemEffAttention::AttentionBackwardKernel<cutlass::arch::Sm75, cutlass::half_t, true, false, false, 64, 64, 64, false>::Params)",
+          "fmha_cutlassF_f16_aligned_64x64_rf_sm75(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm75, true, 64, 64, 64, true, true>::Params)"
+        ]
+      },
+      "forward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          0.19932099985453533,
+          0.190535000001546,
+          0.1880499999060703,
+          0.18359899991082784,
+          0.19226199992772308,
+          0.1918530001603358,
+          0.18838800019693736,
+          0.18788400006997108,
+          0.18836100002772582,
+          0.1907009998376452
+        ],
+        "median_ms": 0.18946150009924168,
+        "mean_ms": 0.19009539998933178,
+        "std_ms": 0.003881436953446985,
+        "peak_allocated_mb": 37.25,
+        "peak_reserved_mb": 66.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "forward_backward": {
+        "unit": "ms",
+        "repeats": 10,
+        "warmup": 3,
+        "times_ms": [
+          0.8266370000455936,
+          0.8572869999170507,
+          0.8136490000651975,
+          0.8258479999767587,
+          0.8231639999394247,
+          0.7816679999450571,
+          0.7718990000284975,
+          0.7719230000020616,
+          0.8068080001066846,
+          0.785792999977275
+        ],
+        "median_ms": 0.810228500085941,
+        "mean_ms": 0.8064676000003601,
+        "std_ms": 0.026695038680335067,
+        "peak_allocated_mb": 43.314453125,
+        "peak_reserved_mb": 70.0,
+        "baseline_allocated_mb": 36.25
+      },
+      "status_by_part": {
+        "correctness": "ok",
+        "forward": "ok",
+        "forward_backward": "ok"
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    },
+    {
+      "variant": "sdpa_force_cudnn_attention",
+      "forced_backend": "CUDNN_ATTENTION",
+      "errors_by_part": {
+        "correctness": "RuntimeError: No available kernel. Aborting execution."
+      },
+      "status": "unsupported",
+      "dtype": "float16",
+      "L": 1024,
+      "B": 2,
+      "H": 4,
+      "d": 64,
+      "tile": [
+        128,
+        128
+      ]
+    }
+  ],
+  "theory": {
+    "dense_score_matrix_mb_fp32": 32.0,
+    "tiled_state_mb": 2.0625,
+    "tiled_autograd_stored_tiles_note": "autograd keeps every causal score/probability tile: ~L^2/2 entries per head per stored tensor"
+  },
+  "seconds": 2.6324423890000617
+}

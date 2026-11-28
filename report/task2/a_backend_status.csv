@@ -1,0 +1,17 @@
+dtype,variant,forced backend,dispatched (profiler),L=256,L=512,L=1024,L=2048,L=4096,L=8192,note
+float32,dense,-,n/a (not SDPA),ok,ok,ok,ok,ok,oom,OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 GiB. GPU 
+float32,tiled,-,n/a (not SDPA),ok,ok,ok,ok,ok,ok,
+float32,tiled_autograd,-,n/a (not SDPA),ok,ok,ok,ok,ok,ok,
+float32,sdpa_default,-,efficient,ok,ok,ok,ok,ok,ok,
+float32,sdpa_force_math,MATH,math,ok,ok,ok,ok,ok,ok,
+float32,sdpa_force_flash_attention,FLASH_ATTENTION,-,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported,RuntimeError: No available kernel. Aborting execution.
+float32,sdpa_force_efficient_attention,EFFICIENT_ATTENTION,efficient,ok,ok,ok,ok,ok,ok,
+float32,sdpa_force_cudnn_attention,CUDNN_ATTENTION,-,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported,RuntimeError: No available kernel. Aborting execution.
+float16,dense,-,n/a (not SDPA),ok,ok,ok,ok,ok,ok,
+float16,tiled,-,n/a (not SDPA),ok,ok,ok,ok,ok,ok,
+float16,tiled_autograd,-,n/a (not SDPA),ok,ok,ok,ok,ok,ok,
+float16,sdpa_default,-,efficient,ok,ok,ok,ok,ok,ok,
+float16,sdpa_force_math,MATH,math,ok,ok,ok,ok,ok,ok,
+float16,sdpa_force_flash_attention,FLASH_ATTENTION,-,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported,RuntimeError: No available kernel. Aborting execution.
+float16,sdpa_force_efficient_attention,EFFICIENT_ATTENTION,efficient,ok,ok,ok,ok,ok,ok,
+float16,sdpa_force_cudnn_attention,CUDNN_ATTENTION,-,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported,RuntimeError: No available kernel. Aborting execution.

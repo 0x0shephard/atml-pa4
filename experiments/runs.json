@@ -314,6 +314,36 @@
       "account": "dannyism11"
     },
     {
+      "id": "t1_q3p",
+      "account": "dannyism11",
+      "gpu": true,
+      "est_gpu_hours": 0.8,
+      "course_data": true,
+      "tests": "test_task1*.py",
+      "description": "Refined Q3: per-(block, AWQ scaling group) bit sensitivity on the dev set, exact knapsack allocations at the INT4/INT3 budgets.",
+      "lanes": [
+        [
+          [
+            "-m",
+            "task1_compress.run",
+            "--probe",
+            "q3p"
+          ],
+          [
+            "-m",
+            "task1_compress.run",
+            "q3p_int4",
+            "q3p_int3"
+          ]
+        ]
+      ],
+      "artifacts": [
+        "results/task1/q3p_probe/allocation_int3.json",
+        "results/task1/q3p_int4/summary.json",
+        "results/task1/q3p_int3/summary.json"
+      ]
+    },
+    {
       "id": "t3_train",
       "gpu": true,
       "est_gpu_hours": 1.6,

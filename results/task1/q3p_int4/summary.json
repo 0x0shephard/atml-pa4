@@ -1,0 +1,361 @@
+{
+  "condition": "q3p_int4",
+  "spec": {
+    "kind": "quant",
+    "awq": true,
+    "mixed": "int4",
+    "unit": "group"
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "storage": {
+    "accounting": {
+      "unique_parameters": 1543714304,
+      "eligible_weights": 1310195712,
+      "other_parameters": 233518592,
+      "tied_embeddings": true,
+      "fp16_total_bytes": 3087428608,
+      "fp16_other_bytes": 467037184,
+      "fp16_eligible_bytes": 2620391424
+    },
+    "dense_fp16_model_bytes": 3087428608,
+    "packed_code_bytes": 655097856,
+    "packed_meta_bytes": 30707712,
+    "awq_extra_scale_bytes": 0,
+    "packed_eligible_bytes": 685805568,
+    "packed_model_bytes": 1152842752,
+    "nominal_bits_per_eligible_weight": 4.0,
+    "effective_bits_per_eligible_weight": 4.1875
+  },
+  "compression_seconds": 140.42049622535706,
+  "calibration": {
+    "set": "c4calib",
+    "sequences": 128,
+    "tokens_per_sequence": 512
+  },
+  "quality": {
+    "wikitext2": {
+      "scored_tokens": 50000,
+      "mean_nll": 2.9010127199554443,
+      "ppl": 18.192560011995994,
+      "windows": 437
+    },
+    "c4val": {
+      "scored_tokens": 50000,
+      "mean_nll": 2.7920325651550293,
+      "ppl": 16.314145689183636,
+      "windows": 177
+    },
+    "hellaswag": {
+      "n": 2000,
+      "acc": 0.4845,
+      "acc_norm": 0.6695,
+      "subset": "full2000",
+      "format": "lm-eval-harness hellaswag v1.0: query = preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize()); continuation = ' ' + preprocess(ending); acc_norm divides the summed continuation log-likelihood by len(preprocess(ending)) in characters"
+    }
+  },
+  "resources": {
+    "prefill_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        97.0217919998504,
+        101.4386420001756,
+        98.65342599960059,
+        101.2603939998371,
+        100.25740400033101
+      ],
+      "median_ms": 100.25740400033101,
+      "mean_ms": 99.72633159995894,
+      "std_ms": 1.675294190504025,
+      "peak_allocated_mb": 3117.65966796875,
+      "peak_reserved_mb": 3668.0
+    },
+    "prefill_2048": {
+      "unit": "ms",
+      "repeats": 5,
+      "warmup": 2,
+      "times_ms": [
+        423.84504599976935,
+        425.55104299981394,
+        426.7990590001318,
+        425.19864899986715,
+        428.00629899966225
+      ],
+      "median_ms": 425.55104299981394,
+      "mean_ms": 425.8800191998489,
+      "std_ms": 1.419810308192821,
+      "peak_allocated_mb": 3567.29638671875,
+      "peak_reserved_mb": 4232.0
+    },
+    "decode_64_after_512": {
+      "unit": "ms",
+      "repeats": 5,
+      "times_ms": [
+        2348.8514040000155,
+        2298.4435890002715,
+        2286.5476980000494,
+        2283.817680000084,
+        2330.3127730000597
+      ],
+      "median_ms": 2298.4435890002715,
+      "ms_per_token": 35.91318107812924,
+      "peak_allocated_mb": 3140.271484375,
+      "peak_reserved_mb": 3684.0
+    },
+    "execution": "dense FP16 PyTorch/SDPA kernels; zeros and fake-quantized weights are not exploited"
+  },
+  "calib_rel_output_error_mean": 0.012055870613674436,
+  "provenance": {
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.1",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.10.1",
+      "peft": "0.17.1",
+      "datasets": "3.6.0",
+      "numpy": "2.1.3"
+    },
+    "python": "3.13.16",
+    "gpu": {
+      "name": "Tesla T4",
+      "capability": "7.5",
+      "total_memory_gb": 14.56,
+      "count": 1,
+      "cuda": "13.0",
+      "cudnn": 92700
+    },
+    "revisions": {
+      "repos": {
+        "c4": "allenai/c4",
+        "wikitext": "Salesforce/wikitext",
+        "hellaswag": "Rowan/hellaswag",
+        "gsm8k": "openai/gsm8k",
+        "model_base": "Qwen/Qwen2.5-1.5B",
+        "model_target": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_draft": "Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      "revisions": {
+        "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+        "wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+        "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+        "model_base": "8faed761d45a263340a0528343f099c05c9a4323",
+        "model_target": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "model_draft": "7ae557604adf67be50417f59c2c2f167def9a775"
+      }
+    },
+    "git_commit": null,
+    "source_sha256": "4ad11f42ce4eb60a275d4fbdfdb337f6447a82f9f8fcee9328094df716b07414",
+    "seed": 6304,
+    "time": "2026-11-28T00:30:56+0000"
+  },
+  "allocation": {
+    "unit_bits": [
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 3,
+        "down_in": 3
+      },
+      {
+        "attn_in": 2,
+        "o_in": 8,
+        "mlp_in": 3,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 2,
+        "mlp_in": 4,
+        "down_in": 8
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 3,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 3,
+        "mlp_in": 4,
+        "down_in": 3
+      },
+      {
+        "attn_in": 3,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 3,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 3,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 3,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 3
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 3,
+        "down_in": 3
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 8,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 4,
+        "mlp_in": 4,
+        "down_in": 4
+      },
+      {
+        "attn_in": 4,
+        "o_in": 8,
+        "mlp_in": 4,
+        "down_in": 8
+      },
+      {
+        "attn_in": 4,
+        "o_in": 8,
+        "mlp_in": 4,
+        "down_in": 4
+      }
+    ],
+    "predicted_sum_delta_nll": 0.039747854034963837,
+    "eligible_bytes": 685805568,
+    "counts": {
+      "attn_in": {
+        "2": 1,
+        "3": 1,
+        "4": 20,
+        "8": 6
+      },
+      "o_in": {
+        "2": 1,
+        "3": 3,
+        "4": 21,
+        "8": 3
+      },
+      "mlp_in": {
+        "2": 0,
+        "3": 5,
+        "4": 23,
+        "8": 0
+      },
+      "down_in": {
+        "2": 0,
+        "3": 4,
+        "4": 22,
+        "8": 2
+      }
+    },
+    "budget_eligible_bytes": 685805568,
+    "reference": "uniform Q2 INT4",
+    "unit": "AWQ scaling group (q/k/v, o, gate/up, down) per block",
+    "objective": "min sum of isolated dev-set delta NLL (exact multiple-choice knapsack DP)"
+  }
+}

@@ -1,0 +1,215 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795824374.076333     103 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+model dims {'n_layers': 28, 'n_kv_heads': 2, 'head_dim': 128, 'n_heads': 12} device cuda
+warm-up prompt done in 4.4s
+[1/90] KV-2048-start-0-00 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (6s)
+[2/90] KV-2048-start-0-02 L_ctx=2641 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (12s)
+[3/90] KV-2048-start-0-04 L_ctx=2643 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (18s)
+[4/90] KV-2048-start-0-06 L_ctx=2639 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (24s)
+[5/90] KV-2048-start-0-08 L_ctx=2641 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (29s)
+[6/90] KV-2048-start-2-00 L_ctx=2639 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (36s)
+[7/90] KV-2048-start-2-02 L_ctx=2625 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (42s)
+[8/90] KV-2048-start-2-04 L_ctx=2634 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (47s)
+[9/90] KV-2048-start-2-06 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (53s)
+[10/90] KV-2048-start-2-08 L_ctx=2634 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (59s)
+[11/90] KV-2048-start-8-00 L_ctx=2607 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (66s)
+[12/90] KV-2048-start-8-02 L_ctx=2609 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (72s)
+[13/90] KV-2048-start-8-04 L_ctx=2608 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (78s)
+[14/90] KV-2048-start-8-06 L_ctx=2613 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (85s)
+[15/90] KV-2048-start-8-08 L_ctx=2611 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (91s)
+[16/90] KV-2048-middle-0-00 L_ctx=2642 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (97s)
+[17/90] KV-2048-middle-0-02 L_ctx=2639 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (103s)
+[18/90] KV-2048-middle-0-04 L_ctx=2645 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (109s)
+[19/90] KV-2048-middle-0-06 L_ctx=2644 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (115s)
+[20/90] KV-2048-middle-0-08 L_ctx=2634 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (121s)
+[21/90] KV-2048-middle-2-00 L_ctx=2635 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (128s)
+[22/90] KV-2048-middle-2-02 L_ctx=2624 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (134s)
+[23/90] KV-2048-middle-2-04 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (140s)
+[24/90] KV-2048-middle-2-06 L_ctx=2634 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (146s)
+[25/90] KV-2048-middle-2-08 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (152s)
+[26/90] KV-2048-middle-8-00 L_ctx=2613 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (158s)
+[27/90] KV-2048-middle-8-02 L_ctx=2610 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (165s)
+[28/90] KV-2048-middle-8-04 L_ctx=2605 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (171s)
+[29/90] KV-2048-middle-8-06 L_ctx=2612 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (177s)
+[30/90] KV-2048-middle-8-08 L_ctx=2610 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (183s)
+[31/90] KV-2048-end-0-00 L_ctx=2638 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (189s)
+[32/90] KV-2048-end-0-02 L_ctx=2634 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (195s)
+[33/90] KV-2048-end-0-04 L_ctx=2642 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (201s)
+[34/90] KV-2048-end-0-06 L_ctx=2641 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (207s)
+[35/90] KV-2048-end-0-08 L_ctx=2643 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (213s)
+[36/90] KV-2048-end-2-00 L_ctx=2628 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (220s)
+[37/90] KV-2048-end-2-02 L_ctx=2628 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (225s)
+[38/90] KV-2048-end-2-04 L_ctx=2638 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (232s)
+[39/90] KV-2048-end-2-06 L_ctx=2630 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (238s)
+[40/90] KV-2048-end-2-08 L_ctx=2627 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (244s)
+[41/90] KV-2048-end-8-00 L_ctx=2614 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (250s)
+[42/90] KV-2048-end-8-02 L_ctx=2611 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (257s)
+[43/90] KV-2048-end-8-04 L_ctx=2607 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (263s)
+[44/90] KV-2048-end-8-06 L_ctx=2613 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (269s)
+[45/90] KV-2048-end-8-08 L_ctx=2608 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (275s)
+[46/90] KV-4096-start-0-00 L_ctx=5217 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (289s)
+[47/90] KV-4096-start-0-02 L_ctx=5224 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (302s)
+[48/90] KV-4096-start-0-04 L_ctx=5223 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (316s)
+[49/90] KV-4096-start-0-06 L_ctx=5229 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (329s)
+[50/90] KV-4096-start-0-08 L_ctx=5240 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (343s)
+[51/90] KV-4096-start-2-00 L_ctx=5214 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (357s)
+[52/90] KV-4096-start-2-02 L_ctx=5226 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (370s)
+[53/90] KV-4096-start-2-04 L_ctx=5220 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (383s)
+[54/90] KV-4096-start-2-06 L_ctx=5222 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (397s)
+[55/90] KV-4096-start-2-08 L_ctx=5214 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (410s)
+[56/90] KV-4096-start-8-00 L_ctx=5201 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (424s)
+[57/90] KV-4096-start-8-02 L_ctx=5205 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (438s)
+[58/90] KV-4096-start-8-04 L_ctx=5201 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (451s)
+[59/90] KV-4096-start-8-06 L_ctx=5209 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (464s)
+[60/90] KV-4096-start-8-08 L_ctx=5199 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (477s)
+[61/90] KV-4096-middle-0-00 L_ctx=5212 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (492s)
+[62/90] KV-4096-middle-0-02 L_ctx=5226 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (505s)
+[63/90] KV-4096-middle-0-04 L_ctx=5233 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (518s)
+[64/90] KV-4096-middle-0-06 L_ctx=5233 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (532s)
+[65/90] KV-4096-middle-0-08 L_ctx=5224 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (545s)
+[66/90] KV-4096-middle-2-00 L_ctx=5234 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (560s)
+[67/90] KV-4096-middle-2-02 L_ctx=5217 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (573s)
+[68/90] KV-4096-middle-2-04 L_ctx=5218 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (586s)
+[69/90] KV-4096-middle-2-06 L_ctx=5220 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (600s)
+[70/90] KV-4096-middle-2-08 L_ctx=5216 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (613s)
+[71/90] KV-4096-middle-8-00 L_ctx=5209 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (627s)
+[72/90] KV-4096-middle-8-02 L_ctx=5198 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (640s)
+[73/90] KV-4096-middle-8-04 L_ctx=5201 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (654s)
+[74/90] KV-4096-middle-8-06 L_ctx=5201 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (667s)
+[75/90] KV-4096-middle-8-08 L_ctx=5218 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (680s)
+[76/90] KV-4096-end-0-00 L_ctx=5233 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (695s)
+[77/90] KV-4096-end-0-02 L_ctx=5223 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (708s)
+[78/90] KV-4096-end-0-04 L_ctx=5226 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (721s)
+[79/90] KV-4096-end-0-06 L_ctx=5219 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (735s)
+[80/90] KV-4096-end-0-08 L_ctx=5221 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (748s)
+[81/90] KV-4096-end-2-00 L_ctx=5217 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (762s)
+[82/90] KV-4096-end-2-02 L_ctx=5219 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (776s)
+[83/90] KV-4096-end-2-04 L_ctx=5225 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (789s)
+[84/90] KV-4096-end-2-06 L_ctx=5238 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (803s)
+[85/90] KV-4096-end-2-08 L_ctx=5219 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (816s)
+[86/90] KV-4096-end-8-00 L_ctx=5201 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (830s)
+[87/90] KV-4096-end-8-02 L_ctx=5193 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (843s)
+[88/90] KV-4096-end-8-04 L_ctx=5199 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (856s)
+[89/90] KV-4096-end-8-06 L_ctx=5210 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (870s)
+[90/90] KV-4096-end-8-08 L_ctx=5201 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (883s)
+aggregated 1050 rows over 175 prompts -> /kaggle/working/pa4/results/task2/C/summary.json
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+float32 L=256 dense                        ok           fwd=0.7772714999418895 fwd+bwd=2.5401370000963652 out_err=0.0
+float32 L=256 tiled                        ok           fwd=2.4909845001275244 fwd+bwd=4.7197069999356245 out_err=5.960464477539062e-07
+float32 L=256 tiled_autograd               ok           fwd=2.135700499934501 fwd+bwd=5.712219500082938 out_err=5.960464477539062e-07
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+float32 L=256 sdpa_default                 ok           fwd=0.18363449999014847 fwd+bwd=0.7263914999384724 out_err=7.152557373046875e-07
+float32 L=256 sdpa_force_math              ok           fwd=0.4215374998466359 fwd+bwd=1.035368499856304 out_err=4.76837158203125e-07
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float32 L=256 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=256 sdpa_force_efficient_attention ok           fwd=0.18369949998486845 fwd+bwd=0.7237934999011486 out_err=7.152557373046875e-07
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float32 L=256 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=512 dense                        ok           fwd=1.0807979999754025 fwd+bwd=3.502346999994188 out_err=0.0
+float32 L=512 tiled                        ok           fwd=7.49730199993337 fwd+bwd=13.342464999823278 out_err=6.556510925292969e-07
+float32 L=512 tiled_autograd               ok           fwd=7.482210000034684 fwd+bwd=19.777239500058386 out_err=6.556510925292969e-07
+float32 L=512 sdpa_default                 ok           fwd=0.40565249992141617 fwd+bwd=1.4825250001422319 out_err=8.344650268554688e-07
+float32 L=512 sdpa_force_math              ok           fwd=0.878483000064989 fwd+bwd=1.970880000044417 out_err=3.5762786865234375e-07
+float32 L=512 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=512 sdpa_force_efficient_attention ok           fwd=0.40307500000835716 fwd+bwd=1.4816849999306214 out_err=8.344650268554688e-07
+float32 L=512 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=1024 dense                        ok           fwd=2.619454999944537 fwd+bwd=9.016608500019174 out_err=0.0
+float32 L=1024 tiled                        ok           fwd=21.50199350001003 fwd+bwd=38.94097300019439 out_err=5.066394805908203e-07
+float32 L=1024 tiled_autograd               ok           fwd=21.01072799996473 fwd+bwd=64.25476250001338 out_err=5.066394805908203e-07
+float32 L=1024 sdpa_default                 ok           fwd=0.7405419999031437 fwd+bwd=3.2718190000196046 out_err=5.960464477539062e-07
+float32 L=1024 sdpa_force_math              ok           fwd=2.0939959999850544 fwd+bwd=3.9170255000726684 out_err=2.384185791015625e-07
+float32 L=1024 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=1024 sdpa_force_efficient_attention ok           fwd=0.5267159999675641 fwd+bwd=2.367611500062594 out_err=5.960464477539062e-07
+float32 L=1024 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=2048 dense                        ok           fwd=9.317097999996804 fwd+bwd=33.102224499998556 out_err=0.0
+float32 L=2048 tiled                        ok           fwd=68.64275650002583 fwd+bwd=132.1193265000602 out_err=7.152557373046875e-07
+float32 L=2048 tiled_autograd               ok           fwd=69.19733150004959 fwd+bwd=222.18600899998364 out_err=7.152557373046875e-07
+float32 L=2048 sdpa_default                 ok           fwd=2.6360685000099693 fwd+bwd=6.927791999942201 out_err=8.344650268554688e-07
+float32 L=2048 sdpa_force_math              ok           fwd=7.26686999996673 fwd+bwd=15.620407499909561 out_err=3.5762786865234375e-07
+float32 L=2048 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=2048 sdpa_force_efficient_attention ok           fwd=1.5892420000227503 fwd+bwd=7.166109500076345 out_err=8.344650268554688e-07
+float32 L=2048 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=4096 dense                        ok           fwd=36.52357049998045 fwd+bwd=129.17948399990564 out_err=0.0
+float32 L=4096 tiled                        ok           fwd=248.47625849997712 fwd+bwd=508.90542950003237 out_err=7.748603820800781e-07
+float32 L=4096 tiled_autograd               ok           fwd=256.0317140000734 fwd+bwd=864.0309080000179 out_err=7.748603820800781e-07
+float32 L=4096 sdpa_default                 ok           fwd=6.198288999939905 fwd+bwd=26.352370000040537 out_err=7.599592208862305e-07
+float32 L=4096 sdpa_force_math              ok           fwd=29.46235499996419 fwd+bwd=60.78308299993296 out_err=3.5762786865234375e-07
+float32 L=4096 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=4096 sdpa_force_efficient_attention ok           fwd=6.076797499986242 fwd+bwd=26.345061500023803 out_err=7.599592208862305e-07
+float32 L=4096 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=8192 dense                        oom          fwd=152.89884250000796 fwd+bwd=623.5514095000099 out_err=1.7881393432617188e-07
+float32 L=8192 tiled                        ok           fwd=967.5352269999848 fwd+bwd=1918.9023499999394 out_err=6.556510925292969e-07
+float32 L=8192 tiled_autograd               ok           fwd=976.7367465000234 fwd+bwd=3238.5344334999218 out_err=6.556510925292969e-07
+float32 L=8192 sdpa_default                 ok           fwd=24.513124000009157 fwd+bwd=102.20202350001273 out_err=1.0132789611816406e-06
+float32 L=8192 sdpa_force_math              ok           fwd=124.34386100005668 fwd+bwd=263.2263460000104 out_err=3.5762786865234375e-07
+float32 L=8192 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float32 L=8192 sdpa_force_efficient_attention ok           fwd=24.554176500032554 fwd+bwd=103.58485350002411 out_err=1.0132789611816406e-06
+float32 L=8192 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=256 dense                        ok           fwd=0.6749300000592484 fwd+bwd=1.9206260000146358 out_err=0.0013051033020019531
+float16 L=256 tiled                        ok           fwd=2.965630000062447 fwd+bwd=6.3725375000558415 out_err=0.0018410682678222656
+float16 L=256 tiled_autograd               ok           fwd=2.9845410000461925 fwd+bwd=8.050956999909431 out_err=0.0018410682678222656
+float16 L=256 sdpa_default                 ok           fwd=0.05196350002734107 fwd+bwd=0.37715400003435207 out_err=0.0009119510650634766
+float16 L=256 sdpa_force_math              ok           fwd=0.4187375000128668 fwd+bwd=1.1855734999244305 out_err=0.0009119510650634766
+float16 L=256 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=256 sdpa_force_efficient_attention ok           fwd=0.05181250003261084 fwd+bwd=0.3484139999727631 out_err=0.0009119510650634766
+/kaggle/working/pa4/task2_attention/ops.py:224: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=causal, scale=scale)
+float16 L=256 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=512 dense                        ok           fwd=0.8247950000850324 fwd+bwd=2.595088000020951 out_err=0.001626133918762207
+float16 L=512 tiled                        ok           fwd=7.7274330000136615 fwd+bwd=14.906760500025484 out_err=0.0013409256935119629
+float16 L=512 tiled_autograd               ok           fwd=7.7083189999029855 fwd+bwd=21.2115099999437 out_err=0.0013409256935119629
+float16 L=512 sdpa_default                 ok           fwd=0.07803800008332473 fwd+bwd=0.47678249995897204 out_err=0.0009515285491943359
+float16 L=512 sdpa_force_math              ok           fwd=0.7395709999400424 fwd+bwd=1.4064365000194812 out_err=0.0009515285491943359
+float16 L=512 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=512 sdpa_force_efficient_attention ok           fwd=0.07877300004111021 fwd+bwd=0.4648060000818077 out_err=0.0009515285491943359
+float16 L=512 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=1024 dense                        ok           fwd=2.539011999942886 fwd+bwd=8.302140500063615 out_err=0.001476287841796875
+float16 L=1024 tiled                        ok           fwd=22.734787499985032 fwd+bwd=46.27015400001255 out_err=0.0015306472778320312
+float16 L=1024 tiled_autograd               ok           fwd=23.12441150002087 fwd+bwd=67.60566549996838 out_err=0.0015306472778320312
+float16 L=1024 sdpa_default                 ok           fwd=0.2373949998855096 fwd+bwd=1.0187689999838767 out_err=0.001085042953491211
+float16 L=1024 sdpa_force_math              ok           fwd=2.5320950001059828 fwd+bwd=5.06263099998705 out_err=0.0008680820465087891
+float16 L=1024 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=1024 sdpa_force_efficient_attention ok           fwd=0.18946150009924168 fwd+bwd=0.810228500085941 out_err=0.001085042953491211
+float16 L=1024 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=2048 dense                        ok           fwd=9.658896000019013 fwd+bwd=32.12456150004073 out_err=0.0016219615936279297
+float16 L=2048 tiled                        ok           fwd=76.76414599995951 fwd+bwd=157.34508099990308 out_err=0.0015764236450195312
+float16 L=2048 tiled_autograd               ok           fwd=77.9326059999903 fwd+bwd=241.4630614999851 out_err=0.0015764236450195312
+float16 L=2048 sdpa_default                 ok           fwd=0.8656894999603537 fwd+bwd=3.559612999993078 out_err=0.0009043216705322266
+float16 L=2048 sdpa_force_math              ok           fwd=8.45178899999155 fwd+bwd=16.594289999943612 out_err=0.0009043216705322266
+float16 L=2048 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=2048 sdpa_force_efficient_attention ok           fwd=0.3939834999755476 fwd+bwd=1.633438999988357 out_err=0.0009043216705322266
+float16 L=2048 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=4096 dense                        ok           fwd=37.48435899990454 fwd+bwd=126.8953879999799 out_err=0.0015105009078979492
+float16 L=4096 tiled                        ok           fwd=280.53960399995503 fwd+bwd=585.0331074999531 out_err=0.0019398927688598633
+float16 L=4096 tiled_autograd               ok           fwd=279.50005600007444 fwd+bwd=926.6723184999819 out_err=0.0019398927688598633
+float16 L=4096 sdpa_default                 ok           fwd=2.094779500112054 fwd+bwd=6.928641999934371 out_err=0.0009233951568603516
+float16 L=4096 sdpa_force_math              ok           fwd=32.92210749998503 fwd+bwd=65.47739899997396 out_err=0.0009233951568603516
+float16 L=4096 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=4096 sdpa_force_efficient_attention ok           fwd=1.2291275000961832 fwd+bwd=7.04878200008352 out_err=0.0009233951568603516
+float16 L=4096 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=8192 dense                        ok           fwd=148.91333200000645 fwd+bwd=503.9634819999037 out_err=0.001437067985534668
+float16 L=8192 tiled                        ok           fwd=1075.4436634998683 fwd+bwd=2206.144537499995 out_err=0.001528024673461914
+float16 L=8192 tiled_autograd               ok           fwd=1072.2312325000303 fwd+bwd=3620.7765749999226 out_err=0.001528024673461914
+float16 L=8192 sdpa_default                 ok           fwd=5.91005850003512 fwd+bwd=26.660807999974168 out_err=0.0010199546813964844
+float16 L=8192 sdpa_force_math              ok           fwd=146.01304649988833 fwd+bwd=290.1274340000555 out_err=0.0009331703186035156
+float16 L=8192 sdpa_force_flash_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+float16 L=8192 sdpa_force_efficient_attention ok           fwd=5.8685145000936245 fwd+bwd=26.506637500119723 out_err=0.0010199546813964844
+float16 L=8192 sdpa_force_cudnn_attention   unsupported  fwd=None fwd+bwd=None out_err=None
+wrote /kaggle/working/pa4/results/task2/A/summary.json

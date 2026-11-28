@@ -1,0 +1,700 @@
+{
+  "causality": [
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "dense",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "tiled",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "tiled_autograd",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "sdpa_default",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "sdpa_force_math",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "sdpa_force_flash_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "sdpa_force_efficient_attention",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65660858154297
+    },
+    {
+      "dtype": "float32",
+      "L": 256,
+      "variant": "sdpa_force_cudnn_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "dense",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875242233276367
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "tiled",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875244140625
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "tiled_autograd",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875244140625
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "sdpa_default",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875244140625
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "sdpa_force_math",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875244140625
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "sdpa_force_flash_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "sdpa_force_efficient_attention",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.875244140625
+    },
+    {
+      "dtype": "float32",
+      "L": 1024,
+      "variant": "sdpa_force_cudnn_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "dense",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "tiled",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "tiled_autograd",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "sdpa_default",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "sdpa_force_math",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "sdpa_force_flash_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "sdpa_force_efficient_attention",
+      "t0": 128,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.65625
+    },
+    {
+      "dtype": "float16",
+      "L": 256,
+      "variant": "sdpa_force_cudnn_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "dense",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "tiled",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "tiled_autograd",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "sdpa_default",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "sdpa_force_math",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "sdpa_force_flash_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "sdpa_force_efficient_attention",
+      "t0": 512,
+      "max_abs_change_rows_le_t0": 0.0,
+      "max_abs_change_rows_gt_t0": 20.859375
+    },
+    {
+      "dtype": "float16",
+      "L": 1024,
+      "variant": "sdpa_force_cudnn_attention",
+      "status": "unsupported",
+      "error": "No available kernel. Aborting execution."
+    }
+  ],
+  "extreme_and_masked": [
+    {
+      "case": "extreme_scores_c30",
+      "dtype": "float32",
+      "L": 256,
+      "scale_c": 30.0,
+      "max_abs_true_score": 4462.555795304864,
+      "naive_softmax_finite": false,
+      "variants": {
+        "dense": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.510540740440774e-07,
+            "rel_fro": 1.0629604730638675e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.513031050621066e-07,
+            "rel_fro": 1.0629857570165768e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_autograd": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.513031050621066e-07,
+            "rel_fro": 1.0629857570165768e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_default": {
+          "out": {
+            "max_abs": 0.0006061792373657227,
+            "mean_abs": 7.067324077070225e-07,
+            "rel_fro": 9.754238817549776e-06,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_math": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.510540740440774e-07,
+            "rel_fro": 1.0629604730638675e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_flash_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "sdpa_force_efficient_attention": {
+          "out": {
+            "max_abs": 0.0006061792373657227,
+            "mean_abs": 7.067324077070225e-07,
+            "rel_fro": 9.754238817549776e-06,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_cudnn_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "dense_fp32scores": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.510540740440774e-07,
+            "rel_fro": 1.0629604730638675e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_fp32scores": {
+          "out": {
+            "max_abs": 0.0005639195442199707,
+            "mean_abs": 7.513031050621066e-07,
+            "rel_fro": 1.0629857570165768e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        }
+      }
+    },
+    {
+      "case": "extreme_scores_c30",
+      "dtype": "float16",
+      "L": 256,
+      "scale_c": 30.0,
+      "max_abs_true_score": 4462.555795304864,
+      "naive_softmax_finite": false,
+      "variants": {
+        "dense": {
+          "out": {
+            "max_abs": 1.2963638305664062,
+            "mean_abs": 0.001382042421028018,
+            "rel_fro": 0.021474430337548256,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled": {
+          "out": {
+            "max_abs": 1.2968521118164062,
+            "mean_abs": 0.0013820475433021784,
+            "rel_fro": 0.02147522009909153,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_autograd": {
+          "out": {
+            "max_abs": 1.2968521118164062,
+            "mean_abs": 0.0013820475433021784,
+            "rel_fro": 0.02147522009909153,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_default": {
+          "out": {
+            "max_abs": 0.0010023117065429688,
+            "mean_abs": 4.516649823926855e-06,
+            "rel_fro": 3.6404209822649136e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_math": {
+          "out": {
+            "max_abs": 0.0009665489196777344,
+            "mean_abs": 4.506052391661797e-06,
+            "rel_fro": 3.6360968806548044e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_flash_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "sdpa_force_efficient_attention": {
+          "out": {
+            "max_abs": 0.0010023117065429688,
+            "mean_abs": 4.516649823926855e-06,
+            "rel_fro": 3.6404209822649136e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_cudnn_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "dense_fp32scores": {
+          "out": {
+            "max_abs": 0.0017120838165283203,
+            "mean_abs": 5.390144906414207e-06,
+            "rel_fro": 4.5041357225272804e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_fp32scores": {
+          "out": {
+            "max_abs": 0.0017671585083007812,
+            "mean_abs": 5.5982072808546945e-06,
+            "rel_fro": 4.7024372179294005e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        }
+      }
+    },
+    {
+      "case": "scores_near_fp16_max_c100",
+      "dtype": "float32",
+      "L": 256,
+      "scale_c": 100.0,
+      "max_abs_true_score": 49583.95382852091,
+      "naive_softmax_finite": false,
+      "variants": {
+        "dense": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09383414232434e-07,
+            "rel_fro": 2.8928774554515257e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09389951225603e-07,
+            "rel_fro": 2.8928643587278202e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_autograd": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09389951225603e-07,
+            "rel_fro": 2.8928643587278202e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_default": {
+          "out": {
+            "max_abs": 0.0022543668746948242,
+            "mean_abs": 5.945864813838853e-07,
+            "rel_fro": 2.099156154145021e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_math": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09383414232434e-07,
+            "rel_fro": 2.8928774554515257e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_flash_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "sdpa_force_efficient_attention": {
+          "out": {
+            "max_abs": 0.0022543668746948242,
+            "mean_abs": 5.945864813838853e-07,
+            "rel_fro": 2.099156154145021e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_cudnn_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "dense_fp32scores": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09383414232434e-07,
+            "rel_fro": 2.8928774554515257e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_fp32scores": {
+          "out": {
+            "max_abs": 0.0027379989624023438,
+            "mean_abs": 7.09389951225603e-07,
+            "rel_fro": 2.8928643587278202e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        }
+      }
+    },
+    {
+      "case": "scores_near_fp16_max_c100",
+      "dtype": "float16",
+      "L": 256,
+      "scale_c": 100.0,
+      "max_abs_true_score": 49583.95382852091,
+      "naive_softmax_finite": false,
+      "variants": {
+        "dense": {
+          "out": {
+            "max_abs": 1.8889849185943604,
+            "mean_abs": 0.0014679062878713012,
+            "rel_fro": 0.0344097763299942,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled": {
+          "out": {
+            "max_abs": 1.8889849185943604,
+            "mean_abs": 0.0014679062878713012,
+            "rel_fro": 0.0344097763299942,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_autograd": {
+          "out": {
+            "max_abs": 1.8889849185943604,
+            "mean_abs": 0.0014679062878713012,
+            "rel_fro": 0.0344097763299942,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_default": {
+          "out": {
+            "max_abs": 0.0014880895614624023,
+            "mean_abs": 7.705321536377596e-07,
+            "rel_fro": 1.7283513443544507e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_math": {
+          "out": {
+            "max_abs": 0.0017658472061157227,
+            "mean_abs": 9.626801329432055e-07,
+            "rel_fro": 2.3101134502212517e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_flash_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "sdpa_force_efficient_attention": {
+          "out": {
+            "max_abs": 0.0014880895614624023,
+            "mean_abs": 7.705321536377596e-07,
+            "rel_fro": 1.7283513443544507e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "sdpa_force_cudnn_attention": {
+          "status": "unsupported",
+          "error": "No available kernel. Aborting execution."
+        },
+        "dense_fp32scores": {
+          "out": {
+            "max_abs": 0.00153350830078125,
+            "mean_abs": 9.749951459525619e-07,
+            "rel_fro": 2.23995084525086e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        },
+        "tiled_fp32scores": {
+          "out": {
+            "max_abs": 0.0017688274383544922,
+            "mean_abs": 1.1053534763050266e-06,
+            "rel_fro": 2.6164207156398334e-05,
+            "finite": true
+          },
+          "grads_finite": true
+        }
+      }
+    },
+    {
+      "case": "all_masked_rows_10_19",
+      "dtype": "float32",
+      "L": 256,
+      "defined_behaviour": "ours: output 0 and gradient 0 for rows with no allowed key",
+      "variants": {
+        "dense": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0
+        },
+        "tiled": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 4.76837158203125e-07
+        },
+        "tiled_autograd": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 4.76837158203125e-07
+        },
+        "sdpa_default": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 7.152557373046875e-07
+        }
+      }
+    },
+    {
+      "case": "all_masked_rows_10_19",
+      "dtype": "float16",
+      "L": 256,
+      "defined_behaviour": "ours: output 0 and gradient 0 for rows with no allowed key",
+      "variants": {
+        "dense": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0
+        },
+        "tiled": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 0.001953125
+        },
+        "tiled_autograd": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 0.001953125
+        },
+        "sdpa_default": {
+          "masked_rows_all_zero": true,
+          "masked_rows_nan": false,
+          "masked_rows_absmax": 0.0,
+          "other_rows_finite": true,
+          "grads_finite": true,
+          "dq_masked_rows_absmax": 0.0,
+          "max_abs_vs_dense_other_rows": 0.001953125
+        }
+      }
+    }
+  ]
+}

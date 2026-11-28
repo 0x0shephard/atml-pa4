@@ -1,0 +1,11 @@
+{
+  "run_id": "t2_mqar",
+  "status": "complete",
+  "source_sha256": "840c7d0ecc7f4aa0750eb7faea2b34d0e1a275bc0faff33004e2cfd0407d0ae6",
+  "resume_source_sha256": null,
+  "wall_clock_seconds": 2850.7526018619537,
+  "owner": "dannyism11",
+  "kernel": "dannyism11/pa4-t2-mqar",
+  "gpu": true,
+  "finished": "2026-11-28T04:27:02.967332+05:00"
+}

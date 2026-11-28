@@ -23,7 +23,8 @@ from task1_compress.model_utils import GROUPS, blocks, eligible, parameter_accou
 from task1_compress.quant import GROUP, packed_bytes
 
 OUT = RESULTS / "task1"
-FULL_HELLASWAG = {"fp16", "p1_s50", "p2_s50", "p3_s50", "q1_b4", "q1_b3", "q2_b4", "q2_b3", "q3_int4", "q3_int3"}
+FULL_HELLASWAG = {"fp16", "p1_s50", "p2_s50", "p3_s50", "q1_b4", "q1_b3", "q2_b4", "q2_b3", "q3_int4", "q3_int3",
+                  "q3p_int4", "q3p_int3"}
 P3_GRID = {"M": (3, 5, 7), "lambda": (0.05, 0.10, 0.15)}
 Q3_BITS = (2, 3, 4, 8)
 CALIB_BATCH = 8
@@ -112,6 +113,8 @@ def parse(cond):
         return {"kind": "quant", "awq": method == "q2", "bits": int(arg[1:])}
     if method == "q3":
         return {"kind": "quant", "awq": True, "mixed": arg}
+    if method == "q3p":  # refined Q3: one bit width per AWQ scaling group (4 units per block)
+        return {"kind": "quant", "awq": True, "mixed": arg, "unit": "group"}
     raise ValueError(cond)
 
 
@@ -141,16 +144,20 @@ def run_condition(cond, seqs):
         targets = block_zero_targets(model, spec["sparsity"], per_block)
         records = sequential(model, seqs, make_prune_block(spec["method"], targets), CALIB_BATCH)
     elif spec["kind"] == "quant":
-        if spec.get("mixed"):
+        if spec.get("unit") == "group":
+            alloc = read_json(OUT / "q3p_probe" / f"allocation_{spec['mixed']}.json")
+            extra["allocation"] = alloc
+            bits_of = [{n: alloc["unit_bits"][i][g] for g, names in GROUPS.items() for n in names}
+                       for i in range(len(blocks(model)))]
+        elif spec.get("mixed"):
             alloc = read_json(OUT / "q3_probe" / f"allocation_{spec['mixed']}.json")
             extra["allocation"] = alloc
-            bits_of_block = alloc["block_bits"]
+            bits_of = [{n: b for n in block_names()} for b in alloc["block_bits"]]
         else:
-            bits_of_block = [spec["bits"]] * len(blocks(model))
+            bits_of = [{n: spec["bits"] for n in block_names()}] * len(blocks(model))
 
         def compress(i, block, stats, inputs_kwargs=None):
-            return quantize_block(block, stats, {n: bits_of_block[i] for n in block_names()}, spec["awq"],
-                                  check=compress.check)
+            return quantize_block(block, stats, bits_of[i], spec["awq"], check=compress.check)
         compress.check = None
         records = sequential_with_check(model, seqs, compress)
     compress_seconds = time.time() - started
@@ -282,6 +289,91 @@ def probe_q3(seqs):
                                                       "objective": "min sum of isolated dev-set delta NLL"})
 
 
+def probe_q3p(seqs):
+    """Refined Q3 sensitivity: dev-set dNLL when ONE AWQ scaling group of one block is quantized (everything else
+    FP16), for every block x group x bit width. Groups: attn_in (q,k,v), o_in (o), mlp_in (gate,up), down_in (down);
+    a group shares one bit width because its projections share one AWQ input scale."""
+    out = OUT / "q3p_probe"
+    seed_all()
+    model = load_model("base")
+    t0 = time.time()
+    base = dev_nll(model)
+
+    def probe(i, block, stats):
+        saved = {k: v.clone() for k, v in block.state_dict().items()}
+        row = {"block": i, "delta_nll": {}}
+        for group, names in GROUPS.items():
+            row["delta_nll"][group] = {}
+            for b in Q3_BITS:
+                bits = {n: (b if n in names else None) for n in block_names()}
+                quantize_block(block, stats, bits, awq=True)
+                row["delta_nll"][group][str(b)] = dev_nll(model)["mean_nll"] - base["mean_nll"]
+                block.load_state_dict(saved)
+        print("Q3p probe block", i, {g: {b: round(v, 4) for b, v in d.items()} for g, d in row["delta_nll"].items()},
+              flush=True)
+        return row
+    sens = sequential(model, seqs, probe, CALIB_BATCH, gram=True)
+    first = blocks(model)[0]
+    group_bytes = {g: {b: sum(packed_bytes(sub(first, n).out_features, sub(first, n).in_features, b, GROUP)
+                              ["total_bytes"] for n in names) for b in Q3_BITS} for g, names in GROUPS.items()}
+    write_json(out / "sensitivity.json", {"fp16_dev": base, "sensitivity": sens, "group_bytes": group_bytes,
+                                          "seconds": time.time() - t0, "provenance": provenance()})
+    for label, ref_bits in (("int4", 4), ("int3", 3)):
+        budget = len(sens) * sum(group_bytes[g][ref_bits] for g in GROUPS)
+        alloc = allocate_group_bits(sens, group_bytes, budget)
+        write_json(out / f"allocation_{label}.json",
+                   {**alloc, "budget_eligible_bytes": budget, "reference": f"uniform Q2 INT{ref_bits}",
+                    "unit": "AWQ scaling group (q/k/v, o, gate/up, down) per block",
+                    "objective": "min sum of isolated dev-set delta NLL (exact multiple-choice knapsack DP)"})
+
+
+def allocate_group_bits(sens, group_bytes, budget):
+    """Exact multiple-choice knapsack over (block, group) units. Packed bytes are cost(2 bits) + n*(b-2)/8 with
+    metadata independent of b, so extra cost over the all-2-bit model is an integer multiple of a common step;
+    a DP over that integer capacity is exact."""
+    from math import gcd
+    from functools import reduce
+    groups = list(GROUPS)
+    base_cost = {g: group_bytes[g][2] for g in groups}
+    extra = {g: {b: group_bytes[g][b] - base_cost[g] for b in Q3_BITS} for g in groups}
+    step = reduce(gcd, [extra[g][b] for g in groups for b in Q3_BITS if extra[g][b]])
+    units = [(r["block"], g) for r in sens for g in groups]
+    cap = (budget - len(sens) * sum(base_cost.values())) // step
+    assert cap >= 0, "budget below the all-2-bit model"
+    inf = float("inf")
+    best = np.full(cap + 1, inf)
+    best[0] = 0.0
+    choice = []
+    for blk, g in units:
+        new = np.full(cap + 1, inf)
+        arg = np.zeros(cap + 1, dtype=np.int8)
+        for j, b in enumerate(Q3_BITS):
+            w = extra[g][b] // step
+            cost = sens[blk]["delta_nll"][g][str(b)]
+            if w > cap:
+                continue
+            cand = np.full(cap + 1, inf)
+            cand[w:] = best[:cap + 1 - w] + cost
+            better = cand < new
+            new[better], arg[better] = cand[better], j
+        best = new
+        choice.append(arg)
+    c = int(np.argmin(best))
+    value = float(best[c])
+    bits = {}
+    for (blk, g), arg in zip(reversed(units), reversed(choice)):
+        b = Q3_BITS[int(arg[c])]
+        bits[(blk, g)] = b
+        c -= extra[g][b] // step
+    assert c == 0
+    nblocks = len(sens)
+    unit_bits = [{g: bits[(i, g)] for g in groups} for i in range(nblocks)]
+    total = sum(group_bytes[g][unit_bits[i][g]] for i in range(nblocks) for g in groups)
+    assert total <= budget
+    counts = {g: {str(b): sum(unit_bits[i][g] == b for i in range(nblocks)) for b in Q3_BITS} for g in groups}
+    return {"unit_bits": unit_bits, "predicted_sum_delta_nll": value, "eligible_bytes": int(total), "counts": counts}
+
+
 def allocate_bits(delta, block_bytes, budget):
     """Exact multiple-choice knapsack: blocks have equal shapes, so enumerate how many blocks get each bit width
     (cost depends only on the counts) and solve the assignment of blocks to widths for each feasible count vector."""
@@ -314,7 +406,7 @@ def allocate_bits(delta, block_bytes, budget):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("conditions", nargs="*")
-    ap.add_argument("--probe", choices=["p3", "q3"])
+    ap.add_argument("--probe", choices=["p3", "q3", "q3p"])
     ap.add_argument("--smoke", action="store_true", help="tiny limits, writes results/task1_smoke (not for reporting)")
     args = ap.parse_args()
     seqs = calib_tensor()
@@ -330,6 +422,8 @@ def main():
         probe_p3(seqs)
     elif args.probe == "q3":
         probe_q3(seqs)
+    elif args.probe == "q3p":
+        probe_q3p(seqs)
     for cond in args.conditions:
         run_condition(cond, seqs)
 

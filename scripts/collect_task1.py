@@ -18,7 +18,8 @@ from common.stats import paired_bootstrap, paired_ppl_bootstrap
 
 OUT = ROOT / "report" / "task1"
 PAIRS = [("p2_s50", "p3_s50"), ("p2_s75", "p3_s75"), ("q2_b4", "q3_int4"), ("q2_b3", "q3_int3"),
-         ("q1_b4", "q2_b4"), ("q1_b3", "q2_b3"), ("p1_s50", "p2_s50"), ("p2_s50", "p2x24_s50")]
+         ("q1_b4", "q2_b4"), ("q1_b3", "q2_b3"), ("p1_s50", "p2_s50"), ("p2_s50", "p2x24_s50"),
+         ("q2_b4", "q3p_int4"), ("q2_b3", "q3p_int3"), ("q3_int4", "q3p_int4"), ("q3_int3", "q3p_int3")]
 
 
 def load(root):
@@ -105,7 +106,8 @@ def figures(root, df, summaries):
     fig.tight_layout()
     fig.savefig(OUT / "pruning_quality_vs_sparsity.png", dpi=160)
     fig, ax = plt.subplots(figsize=(5.5, 3.6))
-    for prefix, label in (("q1_", "Q1 uniform"), ("q2_", "Q2 AWQ"), ("q3_", "Q3 mixed")):
+    for prefix, label in (("q1_", "Q1 uniform"), ("q2_", "Q2 AWQ"), ("q3_", "Q3 mixed (per block)"),
+                          ("q3p_", "Q3 mixed (per scaling group)")):
         sel = df[df.index.str.startswith(prefix)].sort_values("packed_model_MB")
         ax.plot(sel["packed_model_MB"], sel["wikitext2_ppl"], "o-", label=label)
     if "fp16" in df.index:
@@ -160,6 +162,26 @@ def figures(root, df, summaries):
         axes[1].legend(fontsize=7)
         fig.tight_layout()
         fig.savefig(OUT / "q3_sensitivity_allocation.png", dpi=160)
+    if (root / "q3p_probe" / "sensitivity.json").exists():
+        sens = read_json(root / "q3p_probe" / "sensitivity.json")["sensitivity"]
+        groups = list(sens[0]["delta_nll"])
+        fig, axes = plt.subplots(len(groups) + 1, 1, figsize=(7.5, 7), sharex=True)
+        for ax, g in zip(axes, groups):
+            mat = np.array([[r["delta_nll"][g][b] for b in ("2", "3", "4", "8")] for r in sens]).T
+            im = ax.imshow(np.log10(np.clip(mat, 1e-5, None)), aspect="auto", cmap="viridis", vmin=-5, vmax=1)
+            ax.set_yticks(range(4), ["2", "3", "4", "8"])
+            ax.set_ylabel(g, fontsize=8)
+        fig.colorbar(im, ax=axes[:len(groups)], label="log10 dev ΔNLL")
+        for label, style in (("int4", "-"), ("int3", "--")):
+            f = root / "q3p_probe" / f"allocation_{label}.json"
+            if f.exists():
+                ub = read_json(f)["unit_bits"]
+                for g in groups:
+                    axes[-1].step(range(len(ub)), [u[g] for u in ub], style, where="mid", label=f"{g} ({label})")
+        axes[-1].set_xlabel("block")
+        axes[-1].set_ylabel("bits")
+        axes[-1].legend(fontsize=6, ncol=4)
+        fig.savefig(OUT / "q3p_sensitivity_allocation.png", dpi=160, bbox_inches="tight")
     plt.close("all")
 
 

@@ -180,7 +180,8 @@ def quantize_block(block, stats, bits, awq, alphas=None, check=None):
       attn_in (q,k,v) <- input_layernorm.weight;  mlp_in (gate,up) <- post_attention_layernorm.weight;
       down_in (down) <- rows of up_proj.  o_proj is not scaled: with GQA its input channels do not map one-to-one
       onto v_proj outputs (the published AWQ code skips this case too).
-    bits: int or {linear name: int}. alphas: optional fixed {group: alpha} (skips the search).
+    bits: int or {linear name: int or None}; None keeps that projection in FP16 (only used by sensitivity probes
+    that quantize one projection group at a time). alphas: optional fixed {group: alpha} (skips the search).
     check: optional (x, kwargs, run_block) used to verify that the folded full-precision rescaling reproduces
     the block output before rounding.
     Returns per-projection calibration errors, chosen alphas, the rescaling check and packed bytes.
@@ -199,6 +200,8 @@ def quantize_block(block, stats, bits, awq, alphas=None, check=None):
             st = stats[group]
             gb = {bit_of(n) for n in names}
             assert len(gb) == 1, "a scaling group shares one bit width"
+            if gb == {None}:  # group stays FP16: no scaling
+                continue
             if alphas is not None:
                 alpha = alphas[group]
             else:
@@ -237,6 +240,9 @@ def quantize_block(block, stats, bits, awq, alphas=None, check=None):
             eff = eff * row_scale[n][:, None]
         st = stats[LINEAR_GROUP[n]]
         rec["rescale_check"][n] = output_error(w, eff, st.gram)  # FP16 storage of scaled weights only
+        if bit_of(n) is None:  # kept in FP16 (possibly row-scaled to compensate a quantized down_proj)
+            rec["projections"][n] = {"bits": None, "calib_rel_output_error": rec["rescale_check"][n]}
+            continue
         q = fake_quant(stored, bit_of(n))
         lin.weight.data = q.to(lin.weight.dtype)
         eff_q = q.clone()

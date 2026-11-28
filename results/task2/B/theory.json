@@ -1,0 +1,170 @@
+{
+  "dense": {
+    "attended_pairs_per_head": [
+      32896,
+      32896,
+      32896,
+      32896
+    ],
+    "attended_pairs_per_layer": 131584,
+    "max_keys_per_query_per_head": [
+      256,
+      256,
+      256,
+      256
+    ],
+    "cached_positions_per_head": [
+      256,
+      256,
+      256,
+      256
+    ],
+    "state_bytes_per_layer": 262144,
+    "two_layer_reachable_positions_mean": 128.5,
+    "two_layer_max_reachable_distance": 255,
+    "state_bytes_total": 524288
+  },
+  "window": {
+    "attended_pairs_per_head": [
+      14368,
+      14368,
+      14368,
+      14368
+    ],
+    "attended_pairs_per_layer": 57472,
+    "max_keys_per_query_per_head": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "cached_positions_per_head": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "state_bytes_per_layer": 65536,
+    "two_layer_reachable_positions_mean": 95.74609375,
+    "two_layer_max_reachable_distance": 126,
+    "state_bytes_total": 131072
+  },
+  "localdil": {
+    "attended_pairs_per_head": [
+      14368,
+      14368,
+      8320,
+      8320
+    ],
+    "attended_pairs_per_layer": 45376,
+    "max_keys_per_query_per_head": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "cached_positions_per_head": [
+      64,
+      64,
+      253,
+      253
+    ],
+    "state_bytes_per_layer": 162304,
+    "two_layer_reachable_positions_mean": 128.5,
+    "two_layer_max_reachable_distance": 255,
+    "state_bytes_total": 324608
+  },
+  "linear": {
+    "attended_pairs_per_layer": null,
+    "state_floats_per_layer": 4224,
+    "state_bytes_per_layer": 16896,
+    "note": "fixed-size recurrent state; every past token is summarised, none is retrievable exactly",
+    "reachable_fraction_of_past": 1.0,
+    "state_bytes_total": 33792
+  },
+  "gated": {
+    "attended_pairs_per_layer": null,
+    "state_floats_per_layer": 4224,
+    "state_bytes_per_layer": 16896,
+    "note": "fixed-size recurrent state; every past token is summarised, none is retrievable exactly",
+    "reachable_fraction_of_past": 1.0,
+    "state_bytes_total": 33792
+  },
+  "_meta": {
+    "T": 256,
+    "bytes_per_element": 4,
+    "layers": 2,
+    "heads": 4,
+    "head_dim": 32,
+    "dense_pairs_formula": "T(T+1)/2 per head",
+    "params": {
+      "dense": 462592,
+      "window": 462592,
+      "localdil": 462592,
+      "linear": 462592,
+      "gated": 463624
+    }
+  },
+  "_reachable_value_fraction_2layers": {
+    "dense": {
+      "K4_far": 1.0,
+      "K4_mixed": 1.0,
+      "K4_near": 1.0,
+      "K8_far": 1.0,
+      "K8_mixed": 1.0,
+      "K8_near": 1.0,
+      "K16_far": 1.0,
+      "K16_mixed": 1.0,
+      "K16_near": 1.0
+    },
+    "window": {
+      "K4_far": 0.0,
+      "K4_mixed": 0.49755859375,
+      "K4_near": 1.0,
+      "K8_far": 0.0,
+      "K8_mixed": 0.499267578125,
+      "K8_near": 1.0,
+      "K16_far": 0.0,
+      "K16_mixed": 0.4974365234375,
+      "K16_near": 1.0
+    },
+    "localdil": {
+      "K4_far": 1.0,
+      "K4_mixed": 1.0,
+      "K4_near": 1.0,
+      "K8_far": 1.0,
+      "K8_mixed": 1.0,
+      "K8_near": 1.0,
+      "K16_far": 1.0,
+      "K16_mixed": 1.0,
+      "K16_near": 1.0
+    },
+    "linear": {
+      "K4_far": 1.0,
+      "K4_mixed": 1.0,
+      "K4_near": 1.0,
+      "K8_far": 1.0,
+      "K8_mixed": 1.0,
+      "K8_near": 1.0,
+      "K16_far": 1.0,
+      "K16_mixed": 1.0,
+      "K16_near": 1.0
+    },
+    "gated": {
+      "K4_far": 1.0,
+      "K4_mixed": 1.0,
+      "K4_near": 1.0,
+      "K8_far": 1.0,
+      "K8_mixed": 1.0,
+      "K8_near": 1.0,
+      "K16_far": 1.0,
+      "K16_mixed": 1.0,
+      "K16_near": 1.0
+    }
+  },
+  "_notes": {
+    "attended_pairs": "per layer, summed over 4 heads, T=256 (dense = 4 x T(T+1)/2)",
+    "state_bytes": "per sequence, FP32: K/V of positions a decoder must keep, or (S, z) states",
+    "reachability": "value token at source+1 reachable from the query through 2 layers of the union of head patterns; window: 2(W-1)=126 max distance"
+  }
+}

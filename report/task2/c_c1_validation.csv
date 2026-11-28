@@ -1,0 +1,2 @@
+prompts,split vs full: max |Δlogit| (max over prompts),split vs full: median of max |Δlogit|,split vs full: argmax agreement (mean),within tolerance rate,tolerance,HF generate() match rate,keep-100% eviction path match rate,keep-100% post-prefill max |Δlogit|,keep-100% |ΔNLL| max,all reference logits finite
+180,0.3203125,0.105712890625,0.9986954559882482,0.9944444444444445,0.25,1.0,1.0,0.015625,0.0,True

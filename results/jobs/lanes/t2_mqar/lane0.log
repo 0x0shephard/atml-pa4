@@ -1,0 +1,179 @@
+generated stream K=4 mixed seed=6304 n=144000 in 80.2s
+generated stream K=16 mixed seed=6304 n=144000 in 202.7s
+generated stream K=4 near seed=6304 n=144000 in 46.8s
+generated stream K=4 mixed seed=6305 n=144000 in 79.0s
+generated stream K=16 mixed seed=6305 n=144000 in 207.1s
+generated stream K=4 near seed=6305 n=144000 in 45.8s
+generated stream K=16 near seed=6305 n=144000 in 87.7s
+generated stream K=4 mixed seed=6306 n=144000 in 75.0s
+generated stream K=16 mixed seed=6306 n=144000 in 205.2s
+generated stream K=4 near seed=6306 n=144000 in 27.4s
+== dense_K4_mixed_s6304
+  dense_K4_mixed_s6304 update 500 loss 2.4425 dev acc K4 mixed=0.2578125
+  dense_K4_mixed_s6304 update 1000 loss 1.6159 dev acc K4 mixed=0.359375
+  dense_K4_mixed_s6304 update 1500 loss 0.0039 dev acc K4 mixed=0.9990234375
+  dense_K4_mixed_s6304 update 2000 loss 0.0022 dev acc K4 mixed=1.0
+  dense_K4_mixed_s6304 update 3000 loss 0.0060 dev acc K4 mixed=1.0
+  dense_K4_mixed_s6304 update 4500 loss 0.0025 dev acc K4 mixed=1.0
+done dense_K4_mixed_s6304: test acc K4_mixed=1.0000 (57.6s train, 78.1 upd/s)
+== dense_K16_mixed_s6304
+  dense_K16_mixed_s6304 update 500 loss 4.0696 dev acc K16 mixed=0.05810546875
+  dense_K16_mixed_s6304 update 1000 loss 3.6830 dev acc K16 mixed=0.06396484375
+  dense_K16_mixed_s6304 update 1500 loss 3.4756 dev acc K16 mixed=0.06396484375
+  dense_K16_mixed_s6304 update 2000 loss 3.3557 dev acc K16 mixed=0.066650390625
+  dense_K16_mixed_s6304 update 3000 loss 3.0900 dev acc K16 mixed=0.0693359375
+  dense_K16_mixed_s6304 update 4500 loss 2.9128 dev acc K16 mixed=0.06884765625
+done dense_K16_mixed_s6304: test acc K16_mixed=0.0665 (63.4s train, 70.9 upd/s)
+== window_K4_near_s6304
+  window_K4_near_s6304 update 500 loss 1.8728 dev acc K4 near=0.2734375
+  window_K4_near_s6304 update 1000 loss 0.0104 dev acc K4 near=0.998046875
+  window_K4_near_s6304 update 1500 loss 0.0020 dev acc K4 near=1.0
+  window_K4_near_s6304 update 2000 loss 0.0011 dev acc K4 near=1.0
+  window_K4_near_s6304 update 3000 loss 0.0006 dev acc K4 near=1.0
+  window_K4_near_s6304 update 4500 loss 0.0004 dev acc K4 near=1.0
+done window_K4_near_s6304: test acc K4_near=1.0000 (71.6s train, 62.8 upd/s)
+== window_K16_near_s6304
+  window_K16_near_s6304 update 500 loss 3.6850 dev acc K16 near=0.079345703125
+  window_K16_near_s6304 update 1000 loss 0.7541 dev acc K16 near=0.839599609375
+  window_K16_near_s6304 update 1500 loss 0.0041 dev acc K16 near=0.99951171875
+  window_K16_near_s6304 update 2000 loss 0.0030 dev acc K16 near=0.99951171875
+  window_K16_near_s6304 update 3000 loss 0.0005 dev acc K16 near=1.0
+  window_K16_near_s6304 update 4500 loss 0.0002 dev acc K16 near=1.0
+done window_K16_near_s6304: test acc K16_near=1.0000 (72.7s train, 61.9 upd/s)
+== linear_K4_mixed_s6304
+  linear_K4_mixed_s6304 update 500 loss 4.1589 dev acc K4 mixed=0.0107421875
+  linear_K4_mixed_s6304 update 1000 loss 1.7656 dev acc K4 mixed=0.2490234375
+  linear_K4_mixed_s6304 update 1500 loss 1.5467 dev acc K4 mixed=0.2529296875
+  linear_K4_mixed_s6304 update 2000 loss 1.4992 dev acc K4 mixed=0.2607421875
+  linear_K4_mixed_s6304 update 3000 loss 1.4897 dev acc K4 mixed=0.255859375
+  linear_K4_mixed_s6304 update 4500 loss 1.4386 dev acc K4 mixed=0.2431640625
+done linear_K4_mixed_s6304: test acc K4_mixed=0.2515 (73.3s train, 61.4 upd/s)
+== linear_K16_mixed_s6304
+  linear_K16_mixed_s6304 update 500 loss 4.1721 dev acc K16 mixed=0.0126953125
+  linear_K16_mixed_s6304 update 1000 loss 4.1670 dev acc K16 mixed=0.019775390625
+  linear_K16_mixed_s6304 update 1500 loss 3.4647 dev acc K16 mixed=0.064208984375
+  linear_K16_mixed_s6304 update 2000 loss 3.1363 dev acc K16 mixed=0.062255859375
+  linear_K16_mixed_s6304 update 3000 loss 2.8802 dev acc K16 mixed=0.06005859375
+  linear_K16_mixed_s6304 update 4500 loss 2.8395 dev acc K16 mixed=0.05810546875
+done linear_K16_mixed_s6304: test acc K16_mixed=0.0620 (73.8s train, 60.9 upd/s)
+== localdil_K16_mixed_s6304
+  localdil_K16_mixed_s6304 update 500 loss 4.1721 dev acc K16 mixed=0.012939453125
+  localdil_K16_mixed_s6304 update 1000 loss 4.1210 dev acc K16 mixed=0.05224609375
+  localdil_K16_mixed_s6304 update 1500 loss 3.8690 dev acc K16 mixed=0.06298828125
+  localdil_K16_mixed_s6304 update 2000 loss 3.7506 dev acc K16 mixed=0.064697265625
+  localdil_K16_mixed_s6304 update 3000 loss 3.5131 dev acc K16 mixed=0.060546875
+  localdil_K16_mixed_s6304 update 4500 loss 3.3318 dev acc K16 mixed=0.06298828125
+done localdil_K16_mixed_s6304: test acc K16_mixed=0.0616 (75.3s train, 59.8 upd/s)
+== dense_K4_mixed_s6305
+  dense_K4_mixed_s6305 update 500 loss 2.6021 dev acc K4 mixed=0.2568359375
+  dense_K4_mixed_s6305 update 1000 loss 1.6775 dev acc K4 mixed=0.3115234375
+  dense_K4_mixed_s6305 update 1500 loss 0.0072 dev acc K4 mixed=0.9990234375
+  dense_K4_mixed_s6305 update 2000 loss 0.0016 dev acc K4 mixed=0.9990234375
+  dense_K4_mixed_s6305 update 3000 loss 0.0019 dev acc K4 mixed=1.0
+  dense_K4_mixed_s6305 update 4500 loss 0.0004 dev acc K4 mixed=1.0
+done dense_K4_mixed_s6305: test acc K4_mixed=1.0000 (64.4s train, 69.9 upd/s)
+== dense_K16_mixed_s6305
+  dense_K16_mixed_s6305 update 500 loss 4.0202 dev acc K16 mixed=0.062255859375
+  dense_K16_mixed_s6305 update 1000 loss 3.6412 dev acc K16 mixed=0.0615234375
+  dense_K16_mixed_s6305 update 1500 loss 3.4108 dev acc K16 mixed=0.061767578125
+  dense_K16_mixed_s6305 update 2000 loss 3.1960 dev acc K16 mixed=0.058837890625
+  dense_K16_mixed_s6305 update 3000 loss 0.0339 dev acc K16 mixed=0.997802734375
+  dense_K16_mixed_s6305 update 4500 loss 0.0011 dev acc K16 mixed=0.999755859375
+done dense_K16_mixed_s6305: test acc K16_mixed=0.9999 (65.0s train, 69.2 upd/s)
+== window_K4_near_s6305
+  window_K4_near_s6305 update 500 loss 1.8647 dev acc K4 near=0.271484375
+  window_K4_near_s6305 update 1000 loss 0.0086 dev acc K4 near=0.99609375
+  window_K4_near_s6305 update 1500 loss 0.0020 dev acc K4 near=1.0
+  window_K4_near_s6305 update 2000 loss 0.0011 dev acc K4 near=1.0
+  window_K4_near_s6305 update 3000 loss 0.0006 dev acc K4 near=1.0
+  window_K4_near_s6305 update 4500 loss 0.0003 dev acc K4 near=1.0
+done window_K4_near_s6305: test acc K4_near=1.0000 (72.6s train, 61.9 upd/s)
+== window_K16_near_s6305
+  window_K16_near_s6305 update 500 loss 3.5781 dev acc K16 near=0.0771484375
+  window_K16_near_s6305 update 1000 loss 2.3516 dev acc K16 near=0.36962890625
+  window_K16_near_s6305 update 1500 loss 0.0025 dev acc K16 near=0.999755859375
+  window_K16_near_s6305 update 2000 loss 0.0011 dev acc K16 near=0.999267578125
+  window_K16_near_s6305 update 3000 loss 0.0005 dev acc K16 near=1.0
+  window_K16_near_s6305 update 4500 loss 0.0002 dev acc K16 near=1.0
+done window_K16_near_s6305: test acc K16_near=0.9999 (73.3s train, 61.4 upd/s)
+== linear_K4_mixed_s6305
+  linear_K4_mixed_s6305 update 500 loss 4.1876 dev acc K4 mixed=0.0107421875
+  linear_K4_mixed_s6305 update 1000 loss 1.8266 dev acc K4 mixed=0.2587890625
+  linear_K4_mixed_s6305 update 1500 loss 1.6037 dev acc K4 mixed=0.2587890625
+  linear_K4_mixed_s6305 update 2000 loss 1.5012 dev acc K4 mixed=0.2822265625
+  linear_K4_mixed_s6305 update 3000 loss 1.4592 dev acc K4 mixed=0.248046875
+  linear_K4_mixed_s6305 update 4500 loss 1.4474 dev acc K4 mixed=0.2548828125
+done linear_K4_mixed_s6305: test acc K4_mixed=0.2498 (73.4s train, 61.3 upd/s)
+== linear_K16_mixed_s6305
+  linear_K16_mixed_s6305 update 500 loss 4.1720 dev acc K16 mixed=0.015380859375
+  linear_K16_mixed_s6305 update 1000 loss 3.9988 dev acc K16 mixed=0.06103515625
+  linear_K16_mixed_s6305 update 1500 loss 3.2321 dev acc K16 mixed=0.062255859375
+  linear_K16_mixed_s6305 update 2000 loss 3.0513 dev acc K16 mixed=0.059326171875
+  linear_K16_mixed_s6305 update 3000 loss 2.9101 dev acc K16 mixed=0.059326171875
+  linear_K16_mixed_s6305 update 4500 loss 2.8460 dev acc K16 mixed=0.05810546875
+done linear_K16_mixed_s6305: test acc K16_mixed=0.0629 (73.9s train, 60.9 upd/s)
+== localdil_K16_mixed_s6305
+  localdil_K16_mixed_s6305 update 500 loss 4.1722 dev acc K16 mixed=0.01513671875
+  localdil_K16_mixed_s6305 update 1000 loss 4.0552 dev acc K16 mixed=0.059814453125
+  localdil_K16_mixed_s6305 update 1500 loss 3.8336 dev acc K16 mixed=0.062744140625
+  localdil_K16_mixed_s6305 update 2000 loss 3.6764 dev acc K16 mixed=0.06396484375
+  localdil_K16_mixed_s6305 update 3000 loss 3.4496 dev acc K16 mixed=0.064453125
+  localdil_K16_mixed_s6305 update 4500 loss 3.2634 dev acc K16 mixed=0.063720703125
+done localdil_K16_mixed_s6305: test acc K16_mixed=0.0611 (75.4s train, 59.7 upd/s)
+== dense_K4_mixed_s6306
+  dense_K4_mixed_s6306 update 500 loss 2.3442 dev acc K4 mixed=0.248046875
+  dense_K4_mixed_s6306 update 1000 loss 1.7665 dev acc K4 mixed=0.2568359375
+  dense_K4_mixed_s6306 update 1500 loss 0.0116 dev acc K4 mixed=0.99609375
+  dense_K4_mixed_s6306 update 2000 loss 0.0031 dev acc K4 mixed=0.9990234375
+  dense_K4_mixed_s6306 update 3000 loss 0.0008 dev acc K4 mixed=1.0
+  dense_K4_mixed_s6306 update 4500 loss 0.0004 dev acc K4 mixed=1.0
+done dense_K4_mixed_s6306: test acc K4_mixed=1.0000 (64.4s train, 69.9 upd/s)
+== dense_K16_mixed_s6306
+  dense_K16_mixed_s6306 update 500 loss 4.0256 dev acc K16 mixed=0.062744140625
+  dense_K16_mixed_s6306 update 1000 loss 3.6868 dev acc K16 mixed=0.056884765625
+  dense_K16_mixed_s6306 update 1500 loss 3.4982 dev acc K16 mixed=0.0634765625
+  dense_K16_mixed_s6306 update 2000 loss 3.3128 dev acc K16 mixed=0.06005859375
+  dense_K16_mixed_s6306 update 3000 loss 3.0577 dev acc K16 mixed=0.061767578125
+  dense_K16_mixed_s6306 update 4500 loss 2.9195 dev acc K16 mixed=0.063720703125
+done dense_K16_mixed_s6306: test acc K16_mixed=0.0623 (65.0s train, 69.3 upd/s)
+== window_K4_near_s6306
+  window_K4_near_s6306 update 500 loss 1.9378 dev acc K4 near=0.271484375
+  window_K4_near_s6306 update 1000 loss 0.0180 dev acc K4 near=0.994140625
+  window_K4_near_s6306 update 1500 loss 0.0024 dev acc K4 near=1.0
+  window_K4_near_s6306 update 2000 loss 0.0012 dev acc K4 near=1.0
+  window_K4_near_s6306 update 3000 loss 0.0006 dev acc K4 near=1.0
+  window_K4_near_s6306 update 4500 loss 0.0003 dev acc K4 near=1.0
+done window_K4_near_s6306: test acc K4_near=1.0000 (72.8s train, 61.8 upd/s)
+== window_K16_near_s6306
+  window_K16_near_s6306 update 500 loss 3.6434 dev acc K16 near=0.076416015625
+  window_K16_near_s6306 update 1000 loss 0.1071 dev acc K16 near=0.986083984375
+  window_K16_near_s6306 update 1500 loss 0.0019 dev acc K16 near=0.999755859375
+  window_K16_near_s6306 update 2000 loss 0.0015 dev acc K16 near=1.0
+  window_K16_near_s6306 update 3000 loss 0.0007 dev acc K16 near=1.0
+  window_K16_near_s6306 update 4500 loss 0.0002 dev acc K16 near=1.0
+done window_K16_near_s6306: test acc K16_near=1.0000 (73.3s train, 61.4 upd/s)
+== linear_K4_mixed_s6306
+  linear_K4_mixed_s6306 update 500 loss 4.1644 dev acc K4 mixed=0.0185546875
+  linear_K4_mixed_s6306 update 1000 loss 1.6926 dev acc K4 mixed=0.2333984375
+  linear_K4_mixed_s6306 update 1500 loss 1.5727 dev acc K4 mixed=0.2578125
+  linear_K4_mixed_s6306 update 2000 loss 1.4838 dev acc K4 mixed=0.279296875
+  linear_K4_mixed_s6306 update 3000 loss 1.4430 dev acc K4 mixed=0.2392578125
+  linear_K4_mixed_s6306 update 4500 loss 1.1817 dev acc K4 mixed=0.44921875
+done linear_K4_mixed_s6306: test acc K4_mixed=0.4604 (73.5s train, 61.2 upd/s)
+== linear_K16_mixed_s6306
+  linear_K16_mixed_s6306 update 500 loss 4.1728 dev acc K16 mixed=0.015869140625
+  linear_K16_mixed_s6306 update 1000 loss 4.1533 dev acc K16 mixed=0.015380859375
+  linear_K16_mixed_s6306 update 1500 loss 3.4001 dev acc K16 mixed=0.0595703125
+  linear_K16_mixed_s6306 update 2000 loss 3.1107 dev acc K16 mixed=0.065185546875
+  linear_K16_mixed_s6306 update 3000 loss 2.9424 dev acc K16 mixed=0.0615234375
+  linear_K16_mixed_s6306 update 4500 loss 2.8428 dev acc K16 mixed=0.06298828125
+done linear_K16_mixed_s6306: test acc K16_mixed=0.0630 (74.0s train, 60.8 upd/s)
+== localdil_K16_mixed_s6306
+  localdil_K16_mixed_s6306 update 500 loss 4.1728 dev acc K16 mixed=0.016357421875
+  localdil_K16_mixed_s6306 update 1000 loss 4.0820 dev acc K16 mixed=0.05517578125
+  localdil_K16_mixed_s6306 update 1500 loss 3.8306 dev acc K16 mixed=0.06689453125
+  localdil_K16_mixed_s6306 update 2000 loss 3.7161 dev acc K16 mixed=0.060546875
+  localdil_K16_mixed_s6306 update 3000 loss 3.5164 dev acc K16 mixed=0.06396484375
+  localdil_K16_mixed_s6306 update 4500 loss 3.3165 dev acc K16 mixed=0.060546875
+done localdil_K16_mixed_s6306: test acc K16_mixed=0.0623 (75.2s train, 59.8 upd/s)
+wrote /kaggle/working/pa4/results/task2/B/theory.json

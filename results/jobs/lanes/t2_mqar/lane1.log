@@ -1,0 +1,215 @@
+generated stream K=8 mixed seed=6304 n=144000 in 125.6s
+generated stream K=16 near seed=6304 n=144000 in 92.0s
+generated stream K=8 near seed=6304 n=144000 in 61.7s
+generated stream K=16 mixed seed=6304 n=144000 in 204.9s
+generated stream K=8 mixed seed=6305 n=144000 in 126.9s
+generated stream K=16 near seed=6305 n=144000 in 85.8s
+generated stream K=8 near seed=6305 n=144000 in 59.8s
+generated stream K=8 mixed seed=6306 n=144000 in 123.6s
+generated stream K=16 near seed=6306 n=144000 in 92.3s
+generated stream K=8 near seed=6306 n=144000 in 60.6s
+== dense_K8_mixed_s6304
+  dense_K8_mixed_s6304 update 500 loss 3.7304 dev acc K8 mixed=0.126953125
+  dense_K8_mixed_s6304 update 1000 loss 2.7017 dev acc K8 mixed=0.130859375
+  dense_K8_mixed_s6304 update 1500 loss 0.0324 dev acc K8 mixed=0.99853515625
+  dense_K8_mixed_s6304 update 2000 loss 0.0026 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6304 update 3000 loss 0.0009 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6304 update 4500 loss 0.0004 dev acc K8 mixed=1.0
+done dense_K8_mixed_s6304: test acc K8_mixed=1.0000 (60.5s train, 74.4 upd/s)
+== dense_K16_near_s6304
+  dense_K16_near_s6304 update 500 loss 3.8487 dev acc K16 near=0.068603515625
+  dense_K16_near_s6304 update 1000 loss 3.4047 dev acc K16 near=0.086181640625
+  dense_K16_near_s6304 update 1500 loss 0.0073 dev acc K16 near=0.9990234375
+  dense_K16_near_s6304 update 2000 loss 0.0015 dev acc K16 near=0.999755859375
+  dense_K16_near_s6304 update 3000 loss 0.0029 dev acc K16 near=1.0
+  dense_K16_near_s6304 update 4500 loss 0.0003 dev acc K16 near=1.0
+done dense_K16_near_s6304: test acc K16_near=1.0000 (62.3s train, 72.2 upd/s)
+== window_K8_near_s6304
+  window_K8_near_s6304 update 500 loss 2.9267 dev acc K8 near=0.13818359375
+  window_K8_near_s6304 update 1000 loss 0.0280 dev acc K8 near=0.99853515625
+  window_K8_near_s6304 update 1500 loss 0.0022 dev acc K8 near=1.0
+  window_K8_near_s6304 update 2000 loss 0.0016 dev acc K8 near=1.0
+  window_K8_near_s6304 update 3000 loss 0.0005 dev acc K8 near=1.0
+  window_K8_near_s6304 update 4500 loss 0.0003 dev acc K8 near=1.0
+done window_K8_near_s6304: test acc K8_near=1.0000 (72.6s train, 62.0 upd/s)
+== window_K16_mixed_s6304
+  window_K16_mixed_s6304 update 500 loss 4.1722 dev acc K16 mixed=0.012451171875
+  window_K16_mixed_s6304 update 1000 loss 4.1677 dev acc K16 mixed=0.021484375
+  window_K16_mixed_s6304 update 1500 loss 4.0975 dev acc K16 mixed=0.039794921875
+  window_K16_mixed_s6304 update 2000 loss 4.0063 dev acc K16 mixed=0.042236328125
+  window_K16_mixed_s6304 update 3000 loss 3.9481 dev acc K16 mixed=0.039794921875
+  window_K16_mixed_s6304 update 4500 loss 3.9107 dev acc K16 mixed=0.041748046875
+done window_K16_mixed_s6304: test acc K16_mixed=0.0404 (75.0s train, 60.0 upd/s)
+== linear_K8_mixed_s6304
+  linear_K8_mixed_s6304 update 500 loss 4.1845 dev acc K8 mixed=0.01318359375
+  linear_K8_mixed_s6304 update 1000 loss 2.9817 dev acc K8 mixed=0.123046875
+  linear_K8_mixed_s6304 update 1500 loss 2.3884 dev acc K8 mixed=0.1220703125
+  linear_K8_mixed_s6304 update 2000 loss 2.2297 dev acc K8 mixed=0.12109375
+  linear_K8_mixed_s6304 update 3000 loss 2.1816 dev acc K8 mixed=0.1220703125
+  linear_K8_mixed_s6304 update 4500 loss 2.1192 dev acc K8 mixed=0.13623046875
+done linear_K8_mixed_s6304: test acc K8_mixed=0.1334 (74.1s train, 60.7 upd/s)
+== localdil_K4_mixed_s6304
+  localdil_K4_mixed_s6304 update 500 loss 4.1564 dev acc K4 mixed=0.0107421875
+  localdil_K4_mixed_s6304 update 1000 loss 2.6669 dev acc K4 mixed=0.2470703125
+  localdil_K4_mixed_s6304 update 1500 loss 1.9045 dev acc K4 mixed=0.2373046875
+  localdil_K4_mixed_s6304 update 2000 loss 1.8079 dev acc K4 mixed=0.2275390625
+  localdil_K4_mixed_s6304 update 3000 loss 1.5547 dev acc K4 mixed=0.25
+  localdil_K4_mixed_s6304 update 4500 loss 1.5185 dev acc K4 mixed=0.2353515625
+done localdil_K4_mixed_s6304: test acc K4_mixed=0.2629 (74.1s train, 60.8 upd/s)
+== gated_K16_mixed_s6304
+  gated_K16_mixed_s6304 update 500 loss 4.1742 dev acc K16 mixed=0.01318359375
+  gated_K16_mixed_s6304 update 1000 loss 3.8570 dev acc K16 mixed=0.065185546875
+  gated_K16_mixed_s6304 update 1500 loss 3.2245 dev acc K16 mixed=0.058837890625
+  gated_K16_mixed_s6304 update 2000 loss 3.0161 dev acc K16 mixed=0.066650390625
+  gated_K16_mixed_s6304 update 3000 loss 2.8401 dev acc K16 mixed=0.062255859375
+  gated_K16_mixed_s6304 update 4500 loss 2.8235 dev acc K16 mixed=0.067626953125
+done gated_K16_mixed_s6304: test acc K16_mixed=0.0618 (77.7s train, 57.9 upd/s)
+== dense_K8_mixed_s6305
+  dense_K8_mixed_s6305 update 500 loss 3.5451 dev acc K8 mixed=0.125
+  dense_K8_mixed_s6305 update 1000 loss 2.6748 dev acc K8 mixed=0.1279296875
+  dense_K8_mixed_s6305 update 1500 loss 0.0139 dev acc K8 mixed=0.9990234375
+  dense_K8_mixed_s6305 update 2000 loss 0.0031 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6305 update 3000 loss 0.0008 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6305 update 4500 loss 0.0005 dev acc K8 mixed=1.0
+done dense_K8_mixed_s6305: test acc K8_mixed=0.9999 (64.8s train, 69.4 upd/s)
+== dense_K16_near_s6305
+  dense_K16_near_s6305 update 500 loss 3.7917 dev acc K16 near=0.07177734375
+  dense_K16_near_s6305 update 1000 loss 3.1585 dev acc K16 near=0.110595703125
+  dense_K16_near_s6305 update 1500 loss 0.0032 dev acc K16 near=0.999755859375
+  dense_K16_near_s6305 update 2000 loss 0.0048 dev acc K16 near=0.999755859375
+  dense_K16_near_s6305 update 3000 loss 0.0010 dev acc K16 near=0.999755859375
+  dense_K16_near_s6305 update 4500 loss 0.0003 dev acc K16 near=1.0
+done dense_K16_near_s6305: test acc K16_near=1.0000 (63.3s train, 71.1 upd/s)
+== window_K8_near_s6305
+  window_K8_near_s6305 update 500 loss 2.8364 dev acc K8 near=0.14111328125
+  window_K8_near_s6305 update 1000 loss 0.0328 dev acc K8 near=0.99365234375
+  window_K8_near_s6305 update 1500 loss 0.0031 dev acc K8 near=1.0
+  window_K8_near_s6305 update 2000 loss 0.0010 dev acc K8 near=1.0
+  window_K8_near_s6305 update 3000 loss 0.0005 dev acc K8 near=1.0
+  window_K8_near_s6305 update 4500 loss 0.0003 dev acc K8 near=1.0
+done window_K8_near_s6305: test acc K8_near=1.0000 (73.0s train, 61.7 upd/s)
+== window_K16_mixed_s6305
+  window_K16_mixed_s6305 update 500 loss 4.1723 dev acc K16 mixed=0.01513671875
+  window_K16_mixed_s6305 update 1000 loss 4.1488 dev acc K16 mixed=0.0224609375
+  window_K16_mixed_s6305 update 1500 loss 4.0460 dev acc K16 mixed=0.03857421875
+  window_K16_mixed_s6305 update 2000 loss 4.0297 dev acc K16 mixed=0.039306640625
+  window_K16_mixed_s6305 update 3000 loss 3.9527 dev acc K16 mixed=0.043212890625
+  window_K16_mixed_s6305 update 4500 loss 3.9369 dev acc K16 mixed=0.03564453125
+done window_K16_mixed_s6305: test acc K16_mixed=0.0416 (75.0s train, 60.0 upd/s)
+== linear_K8_mixed_s6305
+  linear_K8_mixed_s6305 update 500 loss 4.1741 dev acc K8 mixed=0.01806640625
+  linear_K8_mixed_s6305 update 1000 loss 2.8339 dev acc K8 mixed=0.12451171875
+  linear_K8_mixed_s6305 update 1500 loss 2.3423 dev acc K8 mixed=0.12060546875
+  linear_K8_mixed_s6305 update 2000 loss 2.2273 dev acc K8 mixed=0.13330078125
+  linear_K8_mixed_s6305 update 3000 loss 2.1354 dev acc K8 mixed=0.125
+  linear_K8_mixed_s6305 update 4500 loss 2.1172 dev acc K8 mixed=0.12890625
+done linear_K8_mixed_s6305: test acc K8_mixed=0.1257 (74.0s train, 60.8 upd/s)
+== localdil_K4_mixed_s6305
+  localdil_K4_mixed_s6305 update 500 loss 4.1755 dev acc K4 mixed=0.015625
+  localdil_K4_mixed_s6305 update 1000 loss 2.3374 dev acc K4 mixed=0.2607421875
+  localdil_K4_mixed_s6305 update 1500 loss 1.9882 dev acc K4 mixed=0.2529296875
+  localdil_K4_mixed_s6305 update 2000 loss 1.8645 dev acc K4 mixed=0.248046875
+  localdil_K4_mixed_s6305 update 3000 loss 1.5992 dev acc K4 mixed=0.2548828125
+  localdil_K4_mixed_s6305 update 4500 loss 1.5000 dev acc K4 mixed=0.2626953125
+done localdil_K4_mixed_s6305: test acc K4_mixed=0.2654 (74.1s train, 60.7 upd/s)
+== gated_K16_mixed_s6305
+  gated_K16_mixed_s6305 update 500 loss 4.1722 dev acc K16 mixed=0.01611328125
+  gated_K16_mixed_s6305 update 1000 loss 3.7790 dev acc K16 mixed=0.0634765625
+  gated_K16_mixed_s6305 update 1500 loss 3.2256 dev acc K16 mixed=0.059326171875
+  gated_K16_mixed_s6305 update 2000 loss 2.9860 dev acc K16 mixed=0.055419921875
+  gated_K16_mixed_s6305 update 3000 loss 2.8525 dev acc K16 mixed=0.06591796875
+  gated_K16_mixed_s6305 update 4500 loss 2.8071 dev acc K16 mixed=0.06298828125
+done gated_K16_mixed_s6305: test acc K16_mixed=0.0630 (77.5s train, 58.0 upd/s)
+== dense_K8_mixed_s6306
+  dense_K8_mixed_s6306 update 500 loss 3.6072 dev acc K8 mixed=0.1171875
+  dense_K8_mixed_s6306 update 1000 loss 2.5815 dev acc K8 mixed=0.1201171875
+  dense_K8_mixed_s6306 update 1500 loss 0.0104 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6306 update 2000 loss 0.0129 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6306 update 3000 loss 0.0008 dev acc K8 mixed=1.0
+  dense_K8_mixed_s6306 update 4500 loss 0.0003 dev acc K8 mixed=1.0
+done dense_K8_mixed_s6306: test acc K8_mixed=1.0000 (64.8s train, 69.5 upd/s)
+== dense_K16_near_s6306
+  dense_K16_near_s6306 update 500 loss 3.7951 dev acc K16 near=0.070556640625
+  dense_K16_near_s6306 update 1000 loss 3.2639 dev acc K16 near=0.095458984375
+  dense_K16_near_s6306 update 1500 loss 0.0034 dev acc K16 near=0.99853515625
+  dense_K16_near_s6306 update 2000 loss 0.0014 dev acc K16 near=0.99951171875
+  dense_K16_near_s6306 update 3000 loss 0.0007 dev acc K16 near=0.999755859375
+  dense_K16_near_s6306 update 4500 loss 0.0003 dev acc K16 near=1.0
+done dense_K16_near_s6306: test acc K16_near=1.0000 (63.4s train, 71.0 upd/s)
+== window_K8_near_s6306
+  window_K8_near_s6306 update 500 loss 2.7886 dev acc K8 near=0.13720703125
+  window_K8_near_s6306 update 1000 loss 0.0231 dev acc K8 near=0.99658203125
+  window_K8_near_s6306 update 1500 loss 0.0025 dev acc K8 near=1.0
+  window_K8_near_s6306 update 2000 loss 0.0009 dev acc K8 near=1.0
+  window_K8_near_s6306 update 3000 loss 0.0004 dev acc K8 near=1.0
+  window_K8_near_s6306 update 4500 loss 0.0003 dev acc K8 near=1.0
+done window_K8_near_s6306: test acc K8_near=1.0000 (72.9s train, 61.7 upd/s)
+== window_K16_mixed_s6306
+  window_K16_mixed_s6306 update 500 loss 4.1728 dev acc K16 mixed=0.015625
+  window_K16_mixed_s6306 update 1000 loss 4.1526 dev acc K16 mixed=0.02197265625
+  window_K16_mixed_s6306 update 1500 loss 4.1024 dev acc K16 mixed=0.042724609375
+  window_K16_mixed_s6306 update 2000 loss 4.0009 dev acc K16 mixed=0.040283203125
+  window_K16_mixed_s6306 update 3000 loss 3.9580 dev acc K16 mixed=0.0380859375
+  window_K16_mixed_s6306 update 4500 loss 3.8988 dev acc K16 mixed=0.0400390625
+done window_K16_mixed_s6306: test acc K16_mixed=0.0417 (75.0s train, 60.0 upd/s)
+== linear_K8_mixed_s6306
+  linear_K8_mixed_s6306 update 500 loss 4.1762 dev acc K8 mixed=0.01708984375
+  linear_K8_mixed_s6306 update 1000 loss 2.9238 dev acc K8 mixed=0.11279296875
+  linear_K8_mixed_s6306 update 1500 loss 2.3506 dev acc K8 mixed=0.13427734375
+  linear_K8_mixed_s6306 update 2000 loss 2.2589 dev acc K8 mixed=0.12109375
+  linear_K8_mixed_s6306 update 3000 loss 2.1443 dev acc K8 mixed=0.1220703125
+  linear_K8_mixed_s6306 update 4500 loss 0.0652 dev acc K8 mixed=0.9765625
+done linear_K8_mixed_s6306: test acc K8_mixed=0.9810 (74.0s train, 60.8 upd/s)
+== localdil_K4_mixed_s6306
+  localdil_K4_mixed_s6306 update 500 loss 4.1623 dev acc K4 mixed=0.0185546875
+  localdil_K4_mixed_s6306 update 1000 loss 2.4522 dev acc K4 mixed=0.2607421875
+  localdil_K4_mixed_s6306 update 1500 loss 1.9145 dev acc K4 mixed=0.25390625
+  localdil_K4_mixed_s6306 update 2000 loss 1.7159 dev acc K4 mixed=0.234375
+  localdil_K4_mixed_s6306 update 3000 loss 1.5796 dev acc K4 mixed=0.2353515625
+  localdil_K4_mixed_s6306 update 4500 loss 1.5011 dev acc K4 mixed=0.2822265625
+done localdil_K4_mixed_s6306: test acc K4_mixed=0.2795 (74.1s train, 60.7 upd/s)
+== gated_K16_mixed_s6306
+  gated_K16_mixed_s6306 update 500 loss 4.1714 dev acc K16 mixed=0.015625
+  gated_K16_mixed_s6306 update 1000 loss 3.7975 dev acc K16 mixed=0.059814453125
+  gated_K16_mixed_s6306 update 1500 loss 3.2992 dev acc K16 mixed=0.059326171875
+  gated_K16_mixed_s6306 update 2000 loss 3.0014 dev acc K16 mixed=0.062744140625
+  gated_K16_mixed_s6306 update 3000 loss 2.8365 dev acc K16 mixed=0.06298828125
+  gated_K16_mixed_s6306 update 4500 loss 2.8107 dev acc K16 mixed=0.0595703125
+done gated_K16_mixed_s6306: test acc K16_mixed=0.0616 (77.6s train, 58.0 upd/s)
+sweep T=256 dense/sdpa_causal: ok 1.8186555003012472
+sweep T=256 window/mask: ok 2.22475299983671
+sweep T=256 window/blocked: ok 2.505180999833101
+sweep T=256 localdil/mask: ok 2.2286569999323547
+sweep T=256 localdil/blocked: ok 3.609012500191966
+sweep T=256 linear/chunked: ok 2.392980499962505
+sweep T=256 linear/cumsum: ok 3.349127000092267
+sweep T=256 linear/quadratic: ok 1.8972555001255387
+sweep T=256 gated/chunked: ok 2.556737500071904
+sweep T=1024 dense/sdpa_causal: ok 5.924500999981319
+sweep T=1024 window/mask: ok 9.179941000184044
+sweep T=1024 window/blocked: ok 4.865638499950364
+sweep T=1024 localdil/mask: ok 9.26005950009312
+sweep T=1024 localdil/blocked: ok 5.409467500157916
+sweep T=1024 linear/chunked: ok 5.761053000014726
+sweep T=1024 linear/cumsum: ok 12.526192999757768
+sweep T=1024 linear/quadratic: ok 13.054932499699134
+sweep T=1024 gated/chunked: ok 5.7138245001624455
+sweep T=4096 dense/sdpa_causal: ok 51.862404500070625
+sweep T=4096 window/mask: ok 102.00643249982022
+sweep T=4096 window/blocked: ok 20.790010499922573
+sweep T=4096 localdil/mask: ok 101.63474449996102
+sweep T=4096 localdil/blocked: ok 21.3760500000717
+sweep T=4096 linear/chunked: ok 24.024145500106897
+sweep T=4096 linear/cumsum: ok 50.00538350009265
+sweep T=4096 linear/quadratic: ok 162.705952999886
+sweep T=4096 gated/chunked: ok 24.860846000137826
+sweep T=8192 dense/sdpa_causal: ok 179.8931164998976
+sweep T=8192 window/mask: ok 399.4178440000269
+sweep T=8192 window/blocked: ok 42.37401249997674
+sweep T=8192 localdil/mask: ok 404.0627404999668
+sweep T=8192 localdil/blocked: ok 44.48641449994284
+sweep T=8192 linear/chunked: ok 50.88287700004912
+sweep T=8192 linear/cumsum: ok 103.78686950002702
+sweep T=8192 linear/quadratic: oom None
+sweep T=8192 gated/chunked: ok 51.745640000035564
+wrote /kaggle/working/pa4/results/task2/B/sweep/summary.json

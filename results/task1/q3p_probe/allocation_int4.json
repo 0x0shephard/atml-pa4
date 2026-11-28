@@ -1,0 +1,204 @@
+{
+  "unit_bits": [
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 3,
+      "down_in": 3
+    },
+    {
+      "attn_in": 2,
+      "o_in": 8,
+      "mlp_in": 3,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 2,
+      "mlp_in": 4,
+      "down_in": 8
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 3,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 3,
+      "mlp_in": 4,
+      "down_in": 3
+    },
+    {
+      "attn_in": 3,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 3,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 3,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 3,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 3
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 3,
+      "down_in": 3
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 8,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 4,
+      "mlp_in": 4,
+      "down_in": 4
+    },
+    {
+      "attn_in": 4,
+      "o_in": 8,
+      "mlp_in": 4,
+      "down_in": 8
+    },
+    {
+      "attn_in": 4,
+      "o_in": 8,
+      "mlp_in": 4,
+      "down_in": 4
+    }
+  ],
+  "predicted_sum_delta_nll": 0.039747854034963837,
+  "eligible_bytes": 685805568,
+  "counts": {
+    "attn_in": {
+      "2": 1,
+      "3": 1,
+      "4": 20,
+      "8": 6
+    },
+    "o_in": {
+      "2": 1,
+      "3": 3,
+      "4": 21,
+      "8": 3
+    },
+    "mlp_in": {
+      "2": 0,
+      "3": 5,
+      "4": 23,
+      "8": 0
+    },
+    "down_in": {
+      "2": 0,
+      "3": 4,
+      "4": 22,
+      "8": 2
+    }
+  },
+  "budget_eligible_bytes": 685805568,
+  "reference": "uniform Q2 INT4",
+  "unit": "AWQ scaling group (q/k/v, o, gate/up, down) per block",
+  "objective": "min sum of isolated dev-set delta NLL (exact multiple-choice knapsack DP)"
+}

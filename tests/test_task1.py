@@ -122,3 +122,39 @@ class MixedPrecision(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GroupMixedPrecision(unittest.TestCase):
+    def test_dp_matches_brute_force(self):
+        import itertools
+        from task1_compress.model_utils import GROUPS
+        from task1_compress.run import Q3_BITS, allocate_group_bits
+        rng = np.random.default_rng(3)
+        groups = list(GROUPS)
+        sizes = {"attn_in": 3, "o_in": 2, "mlp_in": 7, "down_in": 5}
+        group_bytes = {g: {b: sizes[g] * 8 * b + 4 for b in Q3_BITS} for g in groups}
+        sens = [{"block": 0, "delta_nll": {g: {str(b): float(rng.random() * (9 - b) ** 2) for b in Q3_BITS}
+                                            for g in groups}}]
+        budget = sum(group_bytes[g][3] for g in groups)
+        alloc = allocate_group_bits(sens, group_bytes, budget)
+        best = min(sum(sens[0]["delta_nll"][g][str(b)] for g, b in zip(groups, combo))
+                   for combo in itertools.product(Q3_BITS, repeat=4)
+                   if sum(group_bytes[g][b] for g, b in zip(groups, combo)) <= budget)
+        self.assertAlmostEqual(alloc["predicted_sum_delta_nll"], best, places=9)
+        self.assertLessEqual(alloc["eligible_bytes"], budget)
+
+    def test_single_group_quantization_keeps_rest_fp16(self):
+        model = tiny()
+        seqs = torch.randint(0, 300, (4, 32))
+        inputs, kwargs = capture_inputs(model, seqs, 4)
+        block = model.model.layers[0]
+        y0 = run_block(block, inputs[0], kwargs)
+        stats = collect_block_stats(block, inputs, kwargs)
+        gate0 = block.mlp.gate_proj.weight.clone()
+        bits = {n: (8 if n == "mlp.down_proj" else None) for names in __import__(
+            "task1_compress.model_utils", fromlist=["GROUPS"]).GROUPS.values() for n in names}
+        rec = quantize_block(block, stats, bits, awq=True)
+        self.assertTrue(torch.equal(block.mlp.gate_proj.weight, gate0))
+        self.assertIsNone(rec["projections"]["mlp.up_proj"]["bits"])
+        y1 = run_block(block, inputs[0], kwargs)
+        self.assertLess(float((y1 - y0).norm() / y0.norm()), 1e-2)

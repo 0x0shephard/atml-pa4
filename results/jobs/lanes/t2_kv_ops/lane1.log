@@ -1,0 +1,112 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795824374.329055     106 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+model dims {'n_layers': 28, 'n_kv_heads': 2, 'head_dim': 128, 'n_heads': 12} device cuda
+warm-up prompt done in 4.4s
+[1/90] KV-2048-start-0-01 L_ctx=2641 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (6s)
+[2/90] KV-2048-start-0-03 L_ctx=2644 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (12s)
+[3/90] KV-2048-start-0-05 L_ctx=2644 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (18s)
+[4/90] KV-2048-start-0-07 L_ctx=2639 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (24s)
+[5/90] KV-2048-start-0-09 L_ctx=2649 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (30s)
+[6/90] KV-2048-start-2-01 L_ctx=2635 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (36s)
+[7/90] KV-2048-start-2-03 L_ctx=2629 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (42s)
+[8/90] KV-2048-start-2-05 L_ctx=2631 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (48s)
+[9/90] KV-2048-start-2-07 L_ctx=2631 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (54s)
+[10/90] KV-2048-start-2-09 L_ctx=2626 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (60s)
+[11/90] KV-2048-start-8-01 L_ctx=2613 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (67s)
+[12/90] KV-2048-start-8-03 L_ctx=2617 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (73s)
+[13/90] KV-2048-start-8-05 L_ctx=2608 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (80s)
+[14/90] KV-2048-start-8-07 L_ctx=2611 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (87s)
+[15/90] KV-2048-start-8-09 L_ctx=2614 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (93s)
+[16/90] KV-2048-middle-0-01 L_ctx=2633 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (100s)
+[17/90] KV-2048-middle-0-03 L_ctx=2641 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (106s)
+[18/90] KV-2048-middle-0-05 L_ctx=2639 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (113s)
+[19/90] KV-2048-middle-0-07 L_ctx=2643 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (119s)
+[20/90] KV-2048-middle-0-09 L_ctx=2637 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (125s)
+[21/90] KV-2048-middle-2-01 L_ctx=2632 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (132s)
+[22/90] KV-2048-middle-2-03 L_ctx=2629 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (138s)
+[23/90] KV-2048-middle-2-05 L_ctx=2628 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (144s)
+[24/90] KV-2048-middle-2-07 L_ctx=2631 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (150s)
+[25/90] KV-2048-middle-2-09 L_ctx=2636 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (157s)
+[26/90] KV-2048-middle-8-01 L_ctx=2614 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (164s)
+[27/90] KV-2048-middle-8-03 L_ctx=2614 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (170s)
+[28/90] KV-2048-middle-8-05 L_ctx=2613 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (177s)
+[29/90] KV-2048-middle-8-07 L_ctx=2620 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (184s)
+[30/90] KV-2048-middle-8-09 L_ctx=2611 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 0} c1_hf=True (190s)
+[31/90] KV-2048-end-0-01 L_ctx=2634 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (196s)
+[32/90] KV-2048-end-0-03 L_ctx=2641 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (203s)
+[33/90] KV-2048-end-0-05 L_ctx=2636 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (209s)
+[34/90] KV-2048-end-0-07 L_ctx=2644 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (215s)
+[35/90] KV-2048-end-0-09 L_ctx=2641 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (222s)
+[36/90] KV-2048-end-2-01 L_ctx=2635 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (228s)
+[37/90] KV-2048-end-2-03 L_ctx=2626 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (235s)
+[38/90] KV-2048-end-2-05 L_ctx=2633 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (241s)
+[39/90] KV-2048-end-2-07 L_ctx=2630 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (248s)
+[40/90] KV-2048-end-2-09 L_ctx=2627 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (254s)
+[41/90] KV-2048-end-8-01 L_ctx=2614 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (261s)
+[42/90] KV-2048-end-8-03 L_ctx=2607 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (267s)
+[43/90] KV-2048-end-8-05 L_ctx=2614 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (274s)
+[44/90] KV-2048-end-8-07 L_ctx=2620 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (280s)
+[45/90] KV-2048-end-8-09 L_ctx=2615 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (286s)
+[46/90] KV-4096-start-0-01 L_ctx=5227 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (301s)
+[47/90] KV-4096-start-0-03 L_ctx=5222 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (315s)
+[48/90] KV-4096-start-0-05 L_ctx=5231 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (330s)
+[49/90] KV-4096-start-0-07 L_ctx=5226 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (345s)
+[50/90] KV-4096-start-0-09 L_ctx=5219 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (360s)
+[51/90] KV-4096-start-2-01 L_ctx=5219 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (375s)
+[52/90] KV-4096-start-2-03 L_ctx=5218 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (389s)
+[53/90] KV-4096-start-2-05 L_ctx=5219 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (404s)
+[54/90] KV-4096-start-2-07 L_ctx=5221 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (419s)
+[55/90] KV-4096-start-2-09 L_ctx=5230 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (433s)
+[56/90] KV-4096-start-8-01 L_ctx=5204 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (448s)
+[57/90] KV-4096-start-8-03 L_ctx=5199 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (462s)
+[58/90] KV-4096-start-8-05 L_ctx=5197 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (477s)
+[59/90] KV-4096-start-8-07 L_ctx=5202 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (491s)
+[60/90] KV-4096-start-8-09 L_ctx=5203 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (506s)
+[61/90] KV-4096-middle-0-01 L_ctx=5225 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (521s)
+[62/90] KV-4096-middle-0-03 L_ctx=5243 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (536s)
+[63/90] KV-4096-middle-0-05 L_ctx=5220 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (550s)
+[64/90] KV-4096-middle-0-07 L_ctx=5230 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (565s)
+[65/90] KV-4096-middle-0-09 L_ctx=5231 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (580s)
+[66/90] KV-4096-middle-2-01 L_ctx=5220 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (594s)
+[67/90] KV-4096-middle-2-03 L_ctx=5224 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (609s)
+[68/90] KV-4096-middle-2-05 L_ctx=5217 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (624s)
+[69/90] KV-4096-middle-2-07 L_ctx=5224 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (638s)
+[70/90] KV-4096-middle-2-09 L_ctx=5220 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (653s)
+[71/90] KV-4096-middle-8-01 L_ctx=5198 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (668s)
+[72/90] KV-4096-middle-8-03 L_ctx=5204 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (682s)
+[73/90] KV-4096-middle-8-05 L_ctx=5209 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (697s)
+[74/90] KV-4096-middle-8-07 L_ctx=5197 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (711s)
+[75/90] KV-4096-middle-8-09 L_ctx=5195 L_q=34 exact={'fp16_full': 1, 'evict_sink_recent': 0, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (726s)
+[76/90] KV-4096-end-0-01 L_ctx=5221 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (741s)
+[77/90] KV-4096-end-0-03 L_ctx=5231 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (756s)
+[78/90] KV-4096-end-0-05 L_ctx=5234 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (770s)
+[79/90] KV-4096-end-0-07 L_ctx=5230 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (785s)
+[80/90] KV-4096-end-0-09 L_ctx=5224 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (800s)
+[81/90] KV-4096-end-2-01 L_ctx=5217 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (814s)
+[82/90] KV-4096-end-2-03 L_ctx=5216 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (829s)
+[83/90] KV-4096-end-2-05 L_ctx=5226 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (844s)
+[84/90] KV-4096-end-2-07 L_ctx=5223 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (858s)
+[85/90] KV-4096-end-2-09 L_ctx=5216 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (873s)
+[86/90] KV-4096-end-8-01 L_ctx=5208 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (887s)
+[87/90] KV-4096-end-8-03 L_ctx=5206 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (902s)
+[88/90] KV-4096-end-8-05 L_ctx=5213 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (916s)
+[89/90] KV-4096-end-8-07 L_ctx=5210 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (931s)
+[90/90] KV-4096-end-8-09 L_ctx=5200 L_q=33 exact={'fp16_full': 1, 'evict_sink_recent': 1, 'evict_qaware': 1, 'int4_tokenwise': 0, 'int4_kivi': 1, 'hybrid_qaware_int2': 1} c1_hf=True (946s)
+aggregated 1080 rows over 180 prompts -> /kaggle/working/pa4/results/task2/C/summary.json
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795825363.504943     104 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+model dims {'n_layers': 28, 'n_kv_heads': 2, 'head_dim': 128, 'n_heads': 12} device cuda
+pack bench B=1 L=2048 int4_tokenwise: pack 24.54 ms, unpack 11.45 ms, step 49.62 vs fp16 39.28
+pack bench B=1 L=2048 int4_kivi: pack 25.04 ms, unpack 12.22 ms, step 50.70 vs fp16 39.28
+pack bench B=1 L=2048 int2_kivi: pack 25.16 ms, unpack 12.68 ms, step 50.65 vs fp16 39.28
+pack bench B=1 L=4096 int4_tokenwise: pack 31.90 ms, unpack 13.68 ms, step 60.73 vs fp16 46.57
+pack bench B=1 L=4096 int4_kivi: pack 31.65 ms, unpack 15.09 ms, step 62.09 vs fp16 46.57
+pack bench B=1 L=4096 int2_kivi: pack 31.19 ms, unpack 14.59 ms, step 61.60 vs fp16 46.57
+pack bench B=8 L=2048 int4_tokenwise: pack 119.10 ms, unpack 54.85 ms, step 168.43 vs fp16 113.35
+pack bench B=8 L=2048 int4_kivi: pack 120.56 ms, unpack 61.03 ms, step 175.15 vs fp16 113.35
+pack bench B=8 L=2048 int2_kivi: pack 119.63 ms, unpack 59.10 ms, step 174.25 vs fp16 113.35
+pack bench B=8 L=4096 int4_tokenwise: pack 240.56 ms, unpack 108.06 ms, step 343.73 vs fp16 235.82
+pack bench B=8 L=4096 int4_kivi: pack 241.68 ms, unpack 121.14 ms, step 357.37 vs fp16 235.82
+pack bench B=8 L=4096 int2_kivi: pack 235.33 ms, unpack 115.70 ms, step 350.26 vs fp16 235.82

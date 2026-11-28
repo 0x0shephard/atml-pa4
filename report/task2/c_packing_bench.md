@@ -1,0 +1,22 @@
+# Part C: packed-cache encode/decode benchmark (batch 1 and 8)
+
+Random standard-normal FP16 K/V, 10 timed repetitions after 3 warm-up (median ms, CUDA-synchronised). build DynamicCache from per-layer tensors (copy) + one-token forward; 'with_unpack' first unpacks + dequantizes every layer to FP16
+
+|   B |    L | layout         |   bits |   pack_ms |   unpack_dequant_ms |   decode_step_with_unpack_ms |   decode_step_fp16_ms |   decode_overhead_ms |   serialized_MiB |   formula_MiB | bytes_match_formula   |   peak_alloc_MiB |
+|----:|-----:|:---------------|-------:|----------:|--------------------:|-----------------------------:|----------------------:|---------------------:|-----------------:|--------------:|:----------------------|-----------------:|
+|   1 | 2048 | fp16           |     16 |    nan    |              nan    |                       nan    |                 39.28 |               nan    |            56    |        nan    |                       |             3106 |
+|   1 | 2048 | int4_tokenwise |      4 |     24.54 |               11.45 |                        49.62 |                 39.28 |                10.34 |            15.75 |         15.75 | True                  |             3177 |
+|   1 | 2048 | int4_kivi      |      4 |     25.04 |               12.22 |                        50.7  |                 39.28 |                11.43 |            15.75 |         15.75 | True                  |             3177 |
+|   1 | 2048 | int2_kivi      |      2 |     25.16 |               12.68 |                        50.65 |                 39.28 |                11.37 |             8.75 |          8.75 | True                  |             3170 |
+|   1 | 4096 | fp16           |     16 |    nan    |              nan    |                       nan    |                 46.57 |               nan    |           112    |        nan    |                       |             3258 |
+|   1 | 4096 | int4_tokenwise |      4 |     31.9  |               13.68 |                        60.73 |                 46.57 |                14.16 |            31.5  |         31.5  | True                  |             3401 |
+|   1 | 4096 | int4_kivi      |      4 |     31.65 |               15.09 |                        62.09 |                 46.57 |                15.52 |            31.5  |         31.5  | True                  |             3401 |
+|   1 | 4096 | int2_kivi      |      2 |     31.19 |               14.59 |                        61.6  |                 46.57 |                15.04 |            17.5  |         17.5  | True                  |             3387 |
+|   8 | 2048 | fp16           |     16 |    nan    |              nan    |                       nan    |                113.3  |               nan    |           448    |        nan    |                       |             4171 |
+|   8 | 2048 | int4_tokenwise |      4 |    119.1  |               54.85 |                       168.4  |                113.3  |                55.09 |           126    |        126    | True                  |             4745 |
+|   8 | 2048 | int4_kivi      |      4 |    120.6  |               61.03 |                       175.2  |                113.3  |                61.81 |           126    |        126    | True                  |             4745 |
+|   8 | 2048 | int2_kivi      |      2 |    119.6  |               59.1  |                       174.2  |                113.3  |                60.9  |            70    |         70    | True                  |             4689 |
+|   8 | 4096 | fp16           |     16 |    nan    |              nan    |                       nan    |                235.8  |               nan    |           896    |        nan    |                       |             5388 |
+|   8 | 4096 | int4_tokenwise |      4 |    240.6  |              108.1  |                       343.7  |                235.8  |               107.9  |           252    |        252    | True                  |             6536 |
+|   8 | 4096 | int4_kivi      |      4 |    241.7  |              121.1  |                       357.4  |                235.8  |               121.5  |           252    |        252    | True                  |             6536 |
+|   8 | 4096 | int2_kivi      |      2 |    235.3  |              115.7  |                       350.3  |                235.8  |               114.4  |           140    |        140    | True                  |             6424 |
