@@ -114,7 +114,7 @@ def fake_quant(x, bits, layout):
 
 
 def kv_budget_bytes(L, n_layers, n_kv_heads, head_dim, bits, batch=1):
-    """M_b(L) of the manual: 2 n_l H_kv d_h [ floor(L/64) (64 b/8 + 4) + 2 (L mod 64) ] per sequence; b=16 -> 4 n_l H_kv d_h L."""
+    """KV cache bytes M_b(L) = 2 n_l H_kv d_h [ floor(L/64) (64 b/8 + 4) + 2 (L mod 64) ] per sequence; b=16 -> 4 n_l H_kv d_h L."""
     channels = 2 * n_layers * n_kv_heads * head_dim
     if bits == 16:
         return batch * 2 * channels * L
